@@ -42,7 +42,7 @@ function traitsBlock(lang) {
   </table></div>`;
 }
 function laterBlock(lang) {
-  const l = L[lang]; const later = H.filter(h => h.generation >= 8 && h.rarity === 'Mythic');
+  const l = L[lang]; const later = H.filter(h => h.generation >= 9 && h.rarity === 'Mythic'); // Gen 8 is hand-written in the pages
   if (!later.length) return '';
   const gens = [...new Set(later.map(h => h.generation))].sort();
   const rows = later.map(h => { const g = h.exclusive_gear;

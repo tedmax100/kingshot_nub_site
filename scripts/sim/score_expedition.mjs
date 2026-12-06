@@ -23,8 +23,8 @@ const share = (targets, comp, enemy) => {
 const cap = s => s[0].toUpperCase() + s.slice(1);
 function uptime(sk, e) {
   const t = sk.trigger ?? {}; const dsc = sk.description ?? '';
-  if (t.type === 'passive' || t.type === 'passive_global' || !t.type) return t.type === 'on_attack' ? CFG.annihilationUptime : 1;
-  if (t.type === 'on_attack') return CFG.annihilationUptime;
+  if (t.type === 'passive' || t.type === 'passive_global' || !t.type) return 1;
+  if (t.type === 'on_attack') return /terrif/i.test(dsc) ? CFG.annihilationUptime : 1; // only Terror-conditional skills depend on a proc
   if (t.type === 'proc') { const ch = last(e.proc_chance_upgrades) ?? (/(\d+)% chance/.exec(dsc)?.[1]); return ch ? +ch / 100 : 0.4; }
   if (t.type === 'periodic') {
     if (t.every_turns) return Math.min(1, (t.duration_turns ?? 1) / t.every_turns);

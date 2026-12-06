@@ -518,10 +518,10 @@
     "gen": 4,
     "rarity": "Mythic",
     "expedition": {
-      "bear_lead": 1.436,
+      "bear_lead": 1.635,
       "bear_joiner": 1,
-      "pvp_rally_lead": 2.355,
-      "pvp_garrison_lead": 2.035,
+      "pvp_rally_lead": 2.848,
+      "pvp_garrison_lead": 2.161,
       "pvp_joiner": 1.289
     },
     "conquest": {
@@ -868,10 +868,10 @@
     "gen": 8,
     "rarity": "Mythic",
     "expedition": {
-      "bear_lead": 2.991,
+      "bear_lead": 3.49,
       "bear_joiner": 1.25,
-      "pvp_rally_lead": 1.946,
-      "pvp_garrison_lead": 1.446,
+      "pvp_rally_lead": 2.081,
+      "pvp_garrison_lead": 1.457,
       "pvp_joiner": 1.25
     },
     "conquest": {
