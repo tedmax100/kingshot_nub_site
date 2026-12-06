@@ -1,0 +1,891 @@
+{
+  "olive": {
+    "name": "Olive",
+    "gen": 1,
+    "rarity": "Rare",
+    "expedition": {
+      "bear_lead": 1.09,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.034,
+      "pvp_garrison_lead": 1.011,
+      "pvp_joiner": 1
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 3
+    }
+  },
+  "forrest": {
+    "name": "Forrest",
+    "gen": 1,
+    "rarity": "Rare",
+    "expedition": {
+      "bear_lead": 1.011,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.056,
+      "pvp_garrison_lead": 1.068,
+      "pvp_joiner": 1
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    }
+  },
+  "edwin": {
+    "name": "Edwin",
+    "gen": 1,
+    "rarity": "Rare",
+    "expedition": {
+      "bear_lead": 1.011,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.023,
+      "pvp_garrison_lead": 1.034,
+      "pvp_joiner": 1
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    }
+  },
+  "seth": {
+    "name": "Seth",
+    "gen": 1,
+    "rarity": "Rare",
+    "expedition": {
+      "bear_lead": 1.011,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.056,
+      "pvp_garrison_lead": 1.068,
+      "pvp_joiner": 1
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 4
+    }
+  },
+  "diana": {
+    "name": "Diana",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.11,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.041,
+      "pvp_garrison_lead": 1.014,
+      "pvp_joiner": 1
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "quinn": {
+    "name": "Quinn",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.425,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.316,
+      "pvp_garrison_lead": 1.272,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    }
+  },
+  "chenko": {
+    "name": "Chenko",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.272,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.294,
+      "pvp_garrison_lead": 1.316,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 3,
+      "arena_conquest": 4
+    }
+  },
+  "howard": {
+    "name": "Howard",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.018,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.088,
+      "pvp_garrison_lead": 1.51,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    }
+  },
+  "gordon": {
+    "name": "Gordon",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.272,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.294,
+      "pvp_garrison_lead": 1.316,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    }
+  },
+  "fahd": {
+    "name": "Fahd",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.018,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.035,
+      "pvp_garrison_lead": 1.23,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 2
+    }
+  },
+  "amane": {
+    "name": "Amane",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.425,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.316,
+      "pvp_garrison_lead": 1.088,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 3
+    }
+  },
+  "yeonwoo": {
+    "name": "Yeonwoo",
+    "gen": 1,
+    "rarity": "Epic",
+    "expedition": {
+      "bear_lead": 1.425,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.316,
+      "pvp_garrison_lead": 1.088,
+      "pvp_joiner": 1.25
+    },
+    "conquest": null,
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 5
+    }
+  },
+  "jabel": {
+    "name": "Jabel",
+    "gen": 1,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.602,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.641,
+      "pvp_garrison_lead": 1.487,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.537,
+      "win_now": 0.413
+    },
+    "site_rating": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "saul": {
+    "name": "Saul",
+    "gen": 1,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.5,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.344,
+      "pvp_garrison_lead": 1.347,
+      "pvp_joiner": 1.265
+    },
+    "conquest": {
+      "win_era": 0.517,
+      "win_now": 0.43
+    },
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    }
+  },
+  "helga": {
+    "name": "Helga",
+    "gen": 1,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.794,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.969,
+      "pvp_garrison_lead": 1.537,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.533,
+      "win_now": 0.39
+    },
+    "site_rating": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    }
+  },
+  "amadeus": {
+    "name": "Amadeus",
+    "gen": 1,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 2.168,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 2.442,
+      "pvp_garrison_lead": 1.443,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.647,
+      "win_now": 0.503
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "zoe": {
+    "name": "Zoe",
+    "gen": 2,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.738,
+      "bear_joiner": 1.08,
+      "pvp_rally_lead": 1.941,
+      "pvp_garrison_lead": 1.428,
+      "pvp_joiner": 1.08
+    },
+    "conquest": {
+      "win_era": 0.607,
+      "win_now": 0.477
+    },
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    }
+  },
+  "hilde": {
+    "name": "Hilde",
+    "gen": 2,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.777,
+      "bear_joiner": 1.15,
+      "pvp_rally_lead": 1.829,
+      "pvp_garrison_lead": 1.769,
+      "pvp_joiner": 1.15
+    },
+    "conquest": {
+      "win_era": 0.55,
+      "win_now": 0.447
+    },
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "marlin": {
+    "name": "Marlin",
+    "gen": 2,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 2.275,
+      "bear_joiner": 1.2,
+      "pvp_rally_lead": 1.999,
+      "pvp_garrison_lead": 1.276,
+      "pvp_joiner": 1.2
+    },
+    "conquest": {
+      "win_era": 0.457,
+      "win_now": 0.422
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "eric": {
+    "name": "Eric",
+    "gen": 3,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.036,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.181,
+      "pvp_garrison_lead": 2.146,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.763,
+      "win_now": 0.513
+    },
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    }
+  },
+  "jaeger": {
+    "name": "Jaeger",
+    "gen": 3,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.533,
+      "bear_joiner": 1.08,
+      "pvp_rally_lead": 1.317,
+      "pvp_garrison_lead": 1.487,
+      "pvp_joiner": 1.08
+    },
+    "conquest": {
+      "win_era": 0.693,
+      "win_now": 0.517
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    }
+  },
+  "petra": {
+    "name": "Petra",
+    "gen": 3,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.813,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.877,
+      "pvp_garrison_lead": 1.482,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.69,
+      "win_now": 0.447
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "alcar": {
+    "name": "Alcar",
+    "gen": 4,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.436,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2.355,
+      "pvp_garrison_lead": 2.035,
+      "pvp_joiner": 1.289
+    },
+    "conquest": {
+      "win_era": 0.727,
+      "win_now": 0.563
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "rosa": {
+    "name": "Rosa",
+    "gen": 4,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 2.345,
+      "bear_joiner": 1.2,
+      "pvp_rally_lead": 1.713,
+      "pvp_garrison_lead": 1.303,
+      "pvp_joiner": 1.2
+    },
+    "conquest": {
+      "win_era": 0.687,
+      "win_now": 0.527
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 2,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    }
+  },
+  "margot": {
+    "name": "Margot",
+    "gen": 4,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.373,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.502,
+      "pvp_garrison_lead": 1.548,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.757,
+      "win_now": 0.527
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "long-fei": {
+    "name": "Long Fei",
+    "gen": 5,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.583,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.917,
+      "pvp_garrison_lead": 2.146,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.89,
+      "win_now": 0.587
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "vivian": {
+    "name": "Vivian",
+    "gen": 5,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 2.548,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.945,
+      "pvp_garrison_lead": 1.347,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.66,
+      "win_now": 0.577
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "thrud": {
+    "name": "Thrud",
+    "gen": 5,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.637,
+      "bear_joiner": 1.135,
+      "pvp_rally_lead": 1.737,
+      "pvp_garrison_lead": 1.634,
+      "pvp_joiner": 1.136
+    },
+    "conquest": {
+      "win_era": 0.617,
+      "win_now": 0.587
+    },
+    "site_rating": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "yang": {
+    "name": "Yang",
+    "gen": 6,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 3.226,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 2.198,
+      "pvp_garrison_lead": 1.205,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.757,
+      "win_now": 0.543
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "triton": {
+    "name": "Triton",
+    "gen": 6,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.388,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.739,
+      "pvp_garrison_lead": 2.237,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.813,
+      "win_now": 0.627
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "sophia": {
+    "name": "Sophia",
+    "gen": 6,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.575,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.788,
+      "pvp_garrison_lead": 1.654,
+      "pvp_joiner": 1.19
+    },
+    "conquest": {
+      "win_era": 0.607,
+      "win_now": 0.507
+    },
+    "site_rating": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "ava": {
+    "name": "Ava",
+    "gen": 7,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.787,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.962,
+      "pvp_garrison_lead": 1.408,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.753,
+      "win_now": 0.643
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "charles": {
+    "name": "Charles",
+    "gen": 7,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.081,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.407,
+      "pvp_garrison_lead": 2.201,
+      "pvp_joiner": 1
+    },
+    "conquest": {
+      "win_era": 0.877,
+      "win_now": 0.843
+    },
+    "site_rating": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    }
+  },
+  "wee-and-woo": {
+    "name": "Wee & Woo",
+    "gen": 7,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 3.132,
+      "bear_joiner": 1.265,
+      "pvp_rally_lead": 2.294,
+      "pvp_garrison_lead": 1.348,
+      "pvp_joiner": 1.265
+    },
+    "conquest": {
+      "win_era": 0.73,
+      "win_now": 0.663
+    },
+    "site_rating": {
+      "bear_lead": 4,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "diego": {
+    "name": "Diego",
+    "gen": 8,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.715,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2.325,
+      "pvp_garrison_lead": 2.328,
+      "pvp_joiner": 1.265
+    },
+    "conquest": {
+      "win_era": 0.86,
+      "win_now": 0.813
+    },
+    "site_rating": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    }
+  },
+  "liz": {
+    "name": "Liz",
+    "gen": 8,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 1.475,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.718,
+      "pvp_garrison_lead": 1.777,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.76,
+      "win_now": 0.74
+    },
+    "site_rating": {
+      "bear_lead": 3,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  },
+  "luna": {
+    "name": "Luna",
+    "gen": 8,
+    "rarity": "Mythic",
+    "expedition": {
+      "bear_lead": 2.991,
+      "bear_joiner": 1.25,
+      "pvp_rally_lead": 1.946,
+      "pvp_garrison_lead": 1.446,
+      "pvp_joiner": 1.25
+    },
+    "conquest": {
+      "win_era": 0.733,
+      "win_now": 0.69
+    },
+    "site_rating": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    }
+  }
+}

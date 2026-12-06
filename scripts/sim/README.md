@@ -1,0 +1,16 @@
+# Hero scoring simulators (experimental)
+
+`node scripts/sim/run_all.mjs` -> `data/sim_scores.json`. Skill model: `skill_model.mjs` (hand-encoded from skill text).
+
+## Expedition — `score_expedition.mjs`  (usable)
+Analytic expected-multiplier model: same-kind buffs add, different kinds multiply; proc/periodic uptime; troop-mix coverage;
+stat term from `expedition_stats`. Roles: bear_lead, bear_joiner, pvp_rally_lead, pvp_garrison_lead, pvp_joiner.
+Validation (Spearman vs the site's editorial ratings, 37 heroes): bear_lead 0.83, bear_joiner 0.94, pvp_rally_lead 0.81,
+pvp_garrison_lead 0.79, pvp_joiner 0.55. Assumptions: `CFG` (troop mixes, S0=800, uptime rules).
+
+## Conquest/Arena — `conquest_sim.mjs`, `score_conquest.mjs`  (NOT validated; do not publish rankings)
+5v5 Monte-Carlo with cooldowns/CC/AoE/targeting. The game publishes NO cooldowns, damage formula, attack speed or escort rules,
+so these are guesses (`CFG`, `cd` fields). `calibrate.mjs` sweeps them: ranking is moderately stable across parameters
+(rho 0.75-0.9) but correlates ~0 (-0.2..0.2) with the site's arena rating in every configuration. Treat it as a toy for
+"what would X do under these assumptions", not as a rating. To improve it we need in-game measurements
+(skill cooldowns, damage formula, escort handling).
