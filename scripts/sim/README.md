@@ -18,5 +18,4 @@ so these are guesses (`CFG`, `cd` fields). `calibrate.mjs` sweeps them: ranking 
 ## Lineup scoring — `scoreTrio(heroes, role)` in `score_expedition.mjs`
 Scores a whole 3-hero march (one Infantry + one Cavalry + one Archer; skills of all three combined: same kind adds, different kinds multiply).
 Use only for LARGE gaps. Check against the community-tested picks on the page: the model prefers Zoe over Alcar as Bear infantry,
-while community testing says Alcar is better, so differences under ~10% are within model error. Gen 8 picks on the page were only
-changed where the gap was >=7% AND the site's own outlook agreed (Diego > Long Fei, Luna > Yang).
+while community testing says Alcar is better, so differences under ~10% are within model error. Gen 8 picks on the page were only changed where the gap was large AND the site's own outlook agreed (Luna > Yang). NOTE: an earlier version claimed Diego > Long Fei for Bear using the wrong baseline - the F2P Bear infantry is Zoe, and the model rates Zoe above Diego (9.25 vs 8.04 with Yang + Ava).
