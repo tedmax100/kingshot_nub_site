@@ -58,6 +58,17 @@ export function scoreHero(h) {
   { const c = collect(first, 'joiner', 'pvp'); R.pvp_joiner = Math.max(mOff(c.off), mDef(c.def)); }
   return R;
 }
+// Score a whole 3-hero march (skills of all three combined: same kind adds, different kinds multiply).
+// role: 'bear' (rally leader, Bear Hunt) | 'pvp_rally' | 'garrison'
+export function scoreTrio(heroes, role = 'bear') {
+  const mode = role === 'bear' ? 'bear' : role === 'garrison' ? 'garrison' : 'pvp';
+  const ctx = role === 'garrison' ? 'garrison' : 'rally';
+  const skills = heroes.flatMap(h => [...(h.expedition_skills ?? []), ...(h.exclusive_gear?.expedition_skill ? [h.exclusive_gear.expedition_skill] : [])]);
+  const { off, def } = collect(skills, ctx, mode);
+  const stat = heroes.reduce((a, h) => a + (CFG.comp[mode][h.type] ?? 0) * (last(h.expedition_stats) ?? 0), 0);
+  const st = (CFG.S0 + stat) / CFG.S0;
+  return role === 'garrison' ? Math.pow(mDef(def) * st, CFG.garrisonDefWeight) * Math.pow(mOff(off) * st, 1 - CFG.garrisonDefWeight) : mOff(off) * st;
+}
 export function scoreAll() { return Object.fromEntries(H.map(h => [h.id, { name: h.name, gen: h.generation, rarity: h.rarity, ...scoreHero(h) }])); }
 if (import.meta.url === `file://${process.argv[1]}`) {
   const S = scoreAll(); const roles = ['bear_lead', 'bear_joiner', 'pvp_rally_lead', 'pvp_garrison_lead', 'pvp_joiner'];

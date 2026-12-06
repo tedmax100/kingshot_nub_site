@@ -14,3 +14,9 @@ so these are guesses (`CFG`, `cd` fields). `calibrate.mjs` sweeps them: ranking 
 (rho 0.75-0.9) but correlates ~0 (-0.2..0.2) with the site's arena rating in every configuration. Treat it as a toy for
 "what would X do under these assumptions", not as a rating. To improve it we need in-game measurements
 (skill cooldowns, damage formula, escort handling).
+
+## Lineup scoring — `scoreTrio(heroes, role)` in `score_expedition.mjs`
+Scores a whole 3-hero march (one Infantry + one Cavalry + one Archer; skills of all three combined: same kind adds, different kinds multiply).
+Use only for LARGE gaps. Check against the community-tested picks on the page: the model prefers Zoe over Alcar as Bear infantry,
+while community testing says Alcar is better, so differences under ~10% are within model error. Gen 8 picks on the page were only
+changed where the gap was >=7% AND the site's own outlook agreed (Diego > Long Fei, Luna > Yang).
