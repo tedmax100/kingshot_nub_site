@@ -1,0 +1,15 @@
+{
+  "_comment": "zh-TW translations of expedition/widget skill descriptions, keyed by English skill name. %{n1}/%{n2} are filled from Lv5 data by scripts/build_hero_tables.mjs. Skills missing here fall back to the English text on the zh page.",
+  "Defensive Guidance": "全隊防禦 +%{n1}%、生命 +%{n2}%。",
+  "Piercing Aura": "全隊攻擊有 50% 機率造成 %{n1}% 額外傷害。",
+  "Cold Frost": "全隊致命性 +%{n1}%。",
+  "Extraordinary": "守軍防禦 +%{n1}%（僅防守時生效）。",
+  "Alloyed Agent": "每回合有 %{n1}% 機率使全隊致命性 +50%。",
+  "Vitalis Potion": "全隊生命 +%{n1}%。",
+  "Horsemaster": "騎兵攻擊有 50% 機率造成 %{n1}% 額外傷害。",
+  "Power Mix": "守軍致命性 +%{n1}%（僅防守時生效）。",
+  "Driving Light": "全隊攻擊 +%{n1}%。",
+  "Woodland Vengeance": "每 2 回合使敵方全隊攻擊 -%{n1}%，持續 1 回合。",
+  "Arrowflash": "弓兵每次攻擊，對目標額外造成 %{n1}% 傷害。",
+  "Moonlit Splendor": "發起集結時，集結隊伍攻擊 +%{n1}%（僅集結發起者生效）。"
+}
