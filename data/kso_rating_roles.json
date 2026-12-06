@@ -1,0 +1,30 @@
+[
+  {
+    "key": "bear_lead",
+    "label": "Bear Rally Lead"
+  },
+  {
+    "key": "bear_joiner",
+    "label": "Bear Joiner"
+  },
+  {
+    "key": "pvp_rally_lead",
+    "label": "PvP Rally Lead"
+  },
+  {
+    "key": "pvp_garrison_lead",
+    "label": "PvP Garrison Lead"
+  },
+  {
+    "key": "pvp_joiner",
+    "label": "PvP Joiner"
+  },
+  {
+    "key": "solo_march_combat",
+    "label": "Solo March Combat"
+  },
+  {
+    "key": "arena_conquest",
+    "label": "Arena/Conquest"
+  }
+]

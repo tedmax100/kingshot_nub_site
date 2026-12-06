@@ -1,0 +1,7359 @@
+[
+  {
+    "id": "olive",
+    "name": "Olive",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Rare",
+    "conquest": {
+      "attack": 1752,
+      "defense": 2220,
+      "health": 10822,
+      "skills": [
+        {
+          "name": "Rain of Arrows",
+          "description": "Olive launches a hail of arrows, dealing Attack*%{n1}% Area of Effect Damage around the target.",
+          "upgrades": [
+            180,
+            198,
+            216,
+            234,
+            252
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Target Lock",
+          "description": "Olive paints a bullseye on a target, raising damage inflicted on the target by %{n1}% for this attack.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      11.36,
+      12.42,
+      13.47,
+      14.53,
+      15.59,
+      16.65,
+      18.55,
+      20.03,
+      21.51,
+      22.99,
+      24.47,
+      25.95,
+      28.62,
+      30.69,
+      32.76,
+      34.83,
+      36.9,
+      38.98,
+      42.71,
+      45.61,
+      48.51,
+      51.41,
+      54.31,
+      57.22,
+      62.44,
+      66.5,
+      70.56,
+      74.63,
+      78.69,
+      82.75,
+      90.07
+    ],
+    "expedition_skills": [
+      {
+        "name": "Green Thumb",
+        "description": "Olive' unmatched baking skills increase the Town's Mill Output by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "city_building_output_up",
+            "targets": [
+              "mill"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Forager's Luck",
+        "description": "Olive's expertise in logistics increases her Bread Gathering Speed in the Wilderness by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "resource_gathering_speed_up",
+            "targets": [
+              "food"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forrest",
+    "name": "Forrest",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Rare",
+    "conquest": {
+      "attack": 1106,
+      "defense": 2220,
+      "health": 21644,
+      "skills": [
+        {
+          "name": "Axe Whirl",
+          "description": "Forrest's axe pirouette deals damage of Attack*%{n1}% per 0.5s to nearby enemies for 3s.",
+          "upgrades": [
+            80,
+            88,
+            96,
+            104,
+            110
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Razor Sharp",
+          "description": "Forrest's sharpened axe deals %{n1}% more damage per second.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      11.36,
+      12.42,
+      13.47,
+      14.53,
+      15.59,
+      16.65,
+      18.55,
+      20.03,
+      21.51,
+      22.99,
+      24.47,
+      25.95,
+      28.62,
+      30.69,
+      32.76,
+      34.83,
+      36.9,
+      38.98,
+      42.71,
+      45.61,
+      48.51,
+      51.41,
+      54.31,
+      57.22,
+      62.44,
+      66.5,
+      70.56,
+      74.63,
+      78.69,
+      82.75,
+      90.07
+    ],
+    "expedition_skills": [
+      {
+        "name": "Woodland Inheritor",
+        "description": "Forrest's expert lumberjack skills increase the Town's Sawmill Output by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "city_building_output_up",
+            "targets": [
+              "sawmill"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Master Woodcutter",
+        "description": "Forrest utilizes his logging expertise, increasing Wood Gathering Speed in the Wilderness by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "resource_gathering_speed_up",
+            "targets": [
+              "wood"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "edwin",
+    "name": "Edwin",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Rare",
+    "conquest": {
+      "attack": 1442,
+      "defense": 2220,
+      "health": 14430,
+      "skills": [
+        {
+          "name": "Shrapnel Load",
+          "description": "Edwin throws out a homemade explosive, dealing Attack *%{n1}% Area of Effect Damage to the target and its nearby enemies.",
+          "upgrades": [
+            140,
+            154,
+            168,
+            182,
+            196
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Detonate",
+          "description": "Edwin's explosives have a %{n1}% chance of stunning the targets for %{n2}s.",
+          "upgrades": [
+            10,
+            15,
+            15,
+            20,
+            20
+          ],
+          "unit": "% chance",
+          "secondary": {
+            "label": "Stun Time",
+            "upgrades": [
+              0.5,
+              0.5,
+              1,
+              1,
+              1.5
+            ],
+            "unit": "s"
+          }
+        }
+      ]
+    },
+    "expedition_stats": [
+      11.36,
+      12.42,
+      13.47,
+      14.53,
+      15.59,
+      16.65,
+      18.55,
+      20.03,
+      21.51,
+      22.99,
+      24.47,
+      25.95,
+      28.62,
+      30.69,
+      32.76,
+      34.83,
+      36.9,
+      38.98,
+      42.71,
+      45.61,
+      48.51,
+      51.41,
+      54.31,
+      57.22,
+      62.44,
+      66.5,
+      70.56,
+      74.63,
+      78.69,
+      82.75,
+      90.07
+    ],
+    "expedition_skills": [
+      {
+        "name": "Demolitions Expert",
+        "description": "Edwin uses his knowledge of minerals, increasing the Town's Quarry Output by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "city_building_output_up",
+            "targets": [
+              "quarry"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Stone Mining",
+        "description": "Edwin's expert quarrying techniques increases his Stone Mining Speed in the Wilderness by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "resource_gathering_speed_up",
+            "targets": [
+              "stone"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seth",
+    "name": "Seth",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Rare",
+    "conquest": {
+      "attack": 1106,
+      "defense": 2220,
+      "health": 21644,
+      "skills": [
+        {
+          "name": "Hammer Burn",
+          "description": "Seth swings his hammer forward in a devastating arc, dealing Attack*%{n1}% damage.",
+          "upgrades": [
+            200,
+            220,
+            240,
+            260,
+            280
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Armor Enhancement",
+          "description": "Seth upgrades his armor to reduce damage taken by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      11.36,
+      12.42,
+      13.47,
+      14.53,
+      15.59,
+      16.65,
+      18.55,
+      20.03,
+      21.51,
+      22.99,
+      24.47,
+      25.95,
+      28.62,
+      30.69,
+      32.76,
+      34.83,
+      36.9,
+      38.98,
+      42.71,
+      45.61,
+      48.51,
+      51.41,
+      54.31,
+      57.22,
+      62.44,
+      66.5,
+      70.56,
+      74.63,
+      78.69,
+      82.75,
+      90.07
+    ],
+    "expedition_skills": [
+      {
+        "name": "Burnished Iron",
+        "description": "Seth passes on his passion for iron mining to everyone, increasing the Town's Iron Output by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "city_building_output_up",
+            "targets": [
+              "iron_mine"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Craftsmanship",
+        "description": "Seth has a special bond with Iron, increasing his Iron Mining Speed in the Wilderness by %{n1}%.",
+        "category": "economy",
+        "trigger": {
+          "type": "passive_global"
+        },
+        "effects": [
+          {
+            "type": "resource_gathering_speed_up",
+            "targets": [
+              "iron"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diana",
+    "name": "Diana",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 2157,
+      "defense": 2220,
+      "health": 13320,
+      "skills": [
+        {
+          "name": "Incendiary Arrows",
+          "description": "Diana fires an Incendiary Shot, dealing Attack*%{n1}% damage to the target and Attack*%{n2}% damage to nearby enemies.",
+          "effects": [
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                210,
+                230,
+                250,
+                270,
+                290
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Area of Effect Damage Up",
+              "upgrades": [
+                70,
+                77,
+                84,
+                91,
+                98
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Sharpshooter",
+          "description": "Increases Attack Speed by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Deadly Strike",
+          "description": "With a sharp eye for vulnerabilities, Diana increases her Crit Rate by %{n1}%.",
+          "upgrades": [
+            7,
+            10,
+            13,
+            16,
+            20
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      13.88,
+      15.18,
+      16.47,
+      17.76,
+      19.05,
+      20.35,
+      22.67,
+      24.48,
+      26.29,
+      28.1,
+      29.91,
+      31.72,
+      34.98,
+      37.51,
+      40.04,
+      42.58,
+      45.11,
+      47.64,
+      52.2,
+      55.75,
+      59.29,
+      62.84,
+      66.39,
+      69.93,
+      76.32,
+      81.28,
+      86.25,
+      91.21,
+      96.18,
+      101.15,
+      110.08
+    ],
+    "expedition_skills": [
+      {
+        "name": "Iron Constitution",
+        "description": "The unique arts of the wilderness rangers reduce Governor Stamina Cost by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "stamina_cost_down",
+            "upgrades": [
+              10,
+              12,
+              15,
+              18,
+              20
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      },
+      {
+        "name": "Quick Paced",
+        "description": "Diana takes care of tough enemies with ease, increasing Hunting March Speed by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "march_speed_up",
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      }
+    ]
+  },
+  {
+    "id": "quinn",
+    "name": "Quinn",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 2157,
+      "defense": 2220,
+      "health": 13320,
+      "skills": [
+        {
+          "name": "Headshot",
+          "description": "The upgraded Crossbow deals Attack *%{n1}% damage.",
+          "upgrades": [
+            400,
+            440,
+            480,
+            520,
+            560
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Quick Shot",
+          "description": "Years of training increases Quinn's Attack Speed by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Natural Selection",
+          "description": "Quinn's expert survival skills increase his damage dealt by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Sixth Sense",
+        "description": "Senses for dangers ahead, reducing damage taken by %{n1}% for all troops.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Precision Shot",
+        "description": "Quinn grants all soldiers a 50% chance of dealing %{n1}% more damage when attacking.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chenko",
+    "name": "Chenko",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 1776,
+      "defense": 2220,
+      "health": 17760,
+      "skills": [
+        {
+          "name": "Burst Fire",
+          "description": "Unleashes a rapid barrage, dealing Attack*%{n1}% damage to enemies in front every 0.5s for 2s.",
+          "upgrades": [
+            55,
+            60,
+            65,
+            70,
+            75
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Defense Upgrade",
+          "description": "Chenko upgrades her armor, increasing Defense by %{n1}%.",
+          "upgrades": [
+            25,
+            37.5,
+            50,
+            62.5,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Weapon Upgrade",
+          "description": "Chenko's upgraded weapon boosts Attack by %{n1}%.",
+          "upgrades": [
+            8,
+            12,
+            16,
+            20,
+            24
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Stand of Arms",
+        "description": "Chenko implements advanced weaponry for our soldiers, increasing the total Squads' Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Shield Wall",
+        "description": "Enhances troop armor with a keen engineering eye, reducing damage taken by %{n1}% for all troops.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "howard",
+    "name": "Howard",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 1361,
+      "defense": 2220,
+      "health": 26640,
+      "skills": [
+        {
+          "name": "Shielded Strike",
+          "description": "Howard gives an enemy a solid whack with his heavy shield, knocking the target back while dealing Attack*%{n1}% Area of Effect damage.",
+          "upgrades": [
+            200,
+            220,
+            240,
+            260,
+            280
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Joint Defense",
+          "description": "Howard leads the effort to fortify defenses, increasing Defense by %{n1}% for all heroes.",
+          "upgrades": [
+            5,
+            7.5,
+            10,
+            12.5,
+            15
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Shield Block",
+          "description": "Howard trades in his shield for an upgraded model, reducing damage taken by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Defenders' Edge",
+        "description": "Howard guards our troops with his shield, reducing damage taken by %{n1}% for all troops.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Weaken",
+        "description": "Howard's intimidating presence reduces the total Enemy Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "enemy_attack_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gordon",
+    "name": "Gordon",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 1776,
+      "defense": 2220,
+      "health": 17760,
+      "skills": [
+        {
+          "name": "BBQ Feast",
+          "description": "Gordon prepares a lavish feast, restoring Health by Attack*%{n1}% to all troops and increasing Attack by %{n2}% for all troops for 4s.",
+          "effects": [
+            {
+              "label": "Heal Up",
+              "upgrades": [
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Attack Up",
+              "upgrades": [
+                5,
+                5.5,
+                6,
+                6.5,
+                7
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Culinary Chaos",
+          "description": "Gordon's life in a chaotic kitchen reduces his damage taken by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Emergency Snack",
+          "description": "Gordon's regular snacking restores Health equal to Attack*%{n1}% every 5s.",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Super Nutrients",
+        "description": "Gordon's culinary masterpieces invigorate our soldiers, increasing total Squads' Health by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Trash Talk",
+        "description": "Beyond delicious meals, Gordon's trash talk increases the total Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fahd",
+    "name": "Fahd",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 1776,
+      "defense": 2220,
+      "health": 17760,
+      "skills": [
+        {
+          "name": "Sandstorm",
+          "description": "The blinding sandstorm reduces all Enemy Squads' Attack by %{n1}% for 2s.",
+          "upgrades": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Eagle Wings",
+          "description": "After unleashing the \"Sandstorm\", Fahd's eagle directs allies' attack, increasing his and nearby friendly Squads' Attack by %{n1}% for 2s.",
+          "upgrades": [
+            15,
+            20,
+            25,
+            30,
+            35
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Dune General",
+          "description": "The harsh desert has given Fahd a strong sense for when to pounce, increasing his Attack Speed by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Desert Eclipse",
+        "description": "A rising cloud of sand is terrible for visibility, reducing Enemy Squad's Damage Dealt by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "enemy_damage_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Pathfinder",
+        "description": "Fahd has always been a pathfinder for his warriors, increasing Solo Hunting March Speed by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "march_speed_up",
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      }
+    ]
+  },
+  {
+    "id": "amane",
+    "name": "Amane",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 2157,
+      "defense": 2220,
+      "health": 13320,
+      "skills": [
+        {
+          "name": "Sakura Blossom",
+          "description": "Amane summons a protective enchantment, increasing all Hero and Escorts' Attack by %{n1}% and Attack Speed by %{n2}% for 4s.",
+          "effects": [
+            {
+              "label": "Attack Up",
+              "upgrades": [
+                1.5,
+                2,
+                2.5,
+                3,
+                3.5
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Attack Speed Up",
+              "upgrades": [
+                2.5,
+                3,
+                3.5,
+                4,
+                4.5
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Fire Sigil",
+          "description": "Amane lobs a fiery sigil against the enemy, dealing Attack*%{n1}% damage.",
+          "upgrades": [
+            150,
+            165,
+            180,
+            195,
+            210
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Divine Melody",
+          "description": "The dance of the umbrella is the dance of the Blade. Every 3 basic attacks increases Amane's Attack Speed by %{n1}% until the end of the battle.",
+          "upgrades": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "Tri-Phalanx",
+        "description": "Amane's trademark formation increases all Squads' total Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Exorcism",
+        "description": "Amane's skill at warding off evil increases Infirmary Healing Speed by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "healing_speed_up",
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      }
+    ]
+  },
+  {
+    "id": "yeonwoo",
+    "name": "Yeonwoo",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "conquest": {
+      "attack": 2157,
+      "defense": 2220,
+      "health": 13320,
+      "skills": [
+        {
+          "name": "Petalbloom",
+          "description": "Yeonwoo arcs Petalbloom outward in three waves, dealing Attack *100%, Attack *%{n1}%, and Attack *%{n2}% damage respectively, with the third being area of effect damage.",
+          "effects": [
+            {
+              "label": "2nd Wave Damage Up",
+              "upgrades": [
+                125,
+                137.5,
+                150,
+                162.5,
+                175
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "3rd Wave Damage Up",
+              "upgrades": [
+                150,
+                165,
+                180,
+                195,
+                210
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Falling Swallow",
+          "description": "The Falling Swallow technique weaves confusion in enemy ranks, dealing Attack*%{n1}% damage and reducing target Attack Speed by %{n2}% for 2s.",
+          "effects": [
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                100,
+                110,
+                120,
+                130,
+                140
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Enemy Attack Speed Down",
+              "upgrades": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Twin Fangs",
+          "description": "Yeonwoo's unusual duel form is devilishly difficult to defend against, increasing Attack by %{n1}%.",
+          "upgrades": [
+            8,
+            12,
+            16,
+            20,
+            24
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      17.67,
+      19.32,
+      20.96,
+      22.61,
+      24.25,
+      25.9,
+      28.86,
+      31.16,
+      33.46,
+      35.77,
+      38.07,
+      40.37,
+      44.52,
+      47.74,
+      50.96,
+      54.19,
+      57.41,
+      60.64,
+      66.44,
+      70.95,
+      75.46,
+      79.98,
+      84.49,
+      89.01,
+      97.13,
+      103.45,
+      109.77,
+      116.09,
+      122.41,
+      128.73,
+      140.11
+    ],
+    "expedition_skills": [
+      {
+        "name": "On Guard",
+        "description": "\"My blade and I are one\". Yeonwoo's sword skills increases all Squads' total Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Well-Traveled",
+        "description": "Yeonwoo's travels have secured a technological edge, increasing Research Speed by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "research_speed_up",
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      }
+    ]
+  },
+  {
+    "id": "jabel",
+    "name": "Jabel",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2220,
+      "defense": 2220,
+      "health": 22200,
+      "skills": [
+        {
+          "name": "Gallant Throw",
+          "description": "Throws a spear that pierces defenses, dealing Attack*%{n1}% area of effect damage and pinning the targets for 1.5s.",
+          "upgrades": [
+            180,
+            198,
+            216,
+            234,
+            252
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Brave the Storm",
+          "description": "A true knight bravely confronts enemies, dealing Attack*%{n1}% damage to the target.",
+          "upgrades": [
+            150,
+            165,
+            180,
+            195,
+            210
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Persistence",
+          "description": "Adversity ignites endless potential, increasing Attack Speed by %{n1}% when Health is below 50%.",
+          "upgrades": [
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      25.25,
+      27.6,
+      29.95,
+      32.3,
+      34.65,
+      37,
+      41.23,
+      44.52,
+      47.81,
+      51.1,
+      54.39,
+      57.68,
+      63.6,
+      68.2,
+      72.81,
+      77.42,
+      82.02,
+      86.63,
+      94.92,
+      101.37,
+      107.81,
+      114.26,
+      120.71,
+      127.16,
+      138.77,
+      147.79,
+      156.82,
+      165.85,
+      174.88,
+      183.91,
+      200.16
+    ],
+    "expedition_skills": [
+      {
+        "name": "Rally Flag",
+        "description": "Jabel, with her banner-like red armor, has a %{n1}% chance of reducing damage taken by 50% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Hero's Domain",
+        "description": "Jabel, a fearless knight, grants all squads a 50% chance of dealing %{n1}% more damage when attacking.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Youthful Rage",
+        "description": "Jabel's valiant spirit inspires everyone, increasing Squads' Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Banner of Faith",
+      "stats": {
+        "power": 225000,
+        "hero_attack": 450,
+        "hero_defense": 450,
+        "hero_health": 4500,
+        "escort_attack": 150,
+        "escort_defense": 150,
+        "escort_health": 1500,
+        "troop_lethality": 50,
+        "troop_health": 50
+      },
+      "conquest_skill": {
+        "name": "Crimson Spirit",
+        "description": "Jabel's will to win helps to breakthrough her limitations, increasing damage dealt by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Divine Strength",
+        "description": "Based on steadfast faith, Defender Troops' Lethality is increased by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "saul",
+    "name": "Saul",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2697,
+      "defense": 2220,
+      "health": 16650,
+      "skills": [
+        {
+          "name": "Rapid Fire",
+          "description": "Delivers multiple hits, each dealing Attack*%{n1}% damage each and stunning the target for 2s.",
+          "upgrades": [
+            55,
+            60,
+            65,
+            70,
+            75
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Final Prayer",
+          "description": "When Health is below 50%, Saul's Defense is increased by %{n1}%.",
+          "upgrades": [
+            50,
+            75,
+            100,
+            125,
+            150
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Superior Techniques",
+          "description": "Increases Attack Speed by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      25.25,
+      27.6,
+      29.95,
+      32.3,
+      34.65,
+      37,
+      41.23,
+      44.52,
+      47.81,
+      51.1,
+      54.39,
+      57.68,
+      63.6,
+      68.2,
+      72.81,
+      77.42,
+      82.02,
+      86.63,
+      94.92,
+      101.37,
+      107.81,
+      114.26,
+      120.71,
+      127.16,
+      138.77,
+      147.79,
+      156.82,
+      165.85,
+      174.88,
+      183.91,
+      200.16
+    ],
+    "expedition_skills": [
+      {
+        "name": "Taskforce Training",
+        "description": "As a member of the task force, Saul's unique training program is highly empowering, increasing the total Squads' Defense and Health by %{n1}% and %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Resourceful",
+        "description": "Saul's efficient construction management increases Construction Speed by %{n1}%, and his proficiency in maximizing resource utilization reduces Construction Costs by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "construction_speed",
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "construction_cost_down",
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          }
+        ],
+        "combat_relevant": false
+      },
+      {
+        "name": "Positional Battler",
+        "description": "Saul masterfully manipulates the battlefield, increasing the total Squads' Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Rabbitgear Cannon",
+      "stats": {
+        "power": 225000,
+        "hero_attack": 546,
+        "hero_defense": 450,
+        "hero_health": 3375,
+        "escort_attack": 182,
+        "escort_defense": 150,
+        "escort_health": 1125,
+        "troop_lethality": 50,
+        "troop_health": 50
+      },
+      "conquest_skill": {
+        "name": "Fearless Advance",
+        "description": "Saul's burst of strong determination under extreme situation increases his attack by %{n1}%.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Defend to Attack",
+        "description": "Increases Defender Troops Attack by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "helga",
+    "name": "Helga",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 1873,
+      "defense": 2220,
+      "health": 36630,
+      "skills": [
+        {
+          "name": "Antler Assault",
+          "description": "Performs an antler charge, dealing Attack*%{n1}% area of effect damage, knocking the targets back, and stunning them for 1s.",
+          "upgrades": [
+            160,
+            176,
+            192,
+            208,
+            224
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Spear Charge",
+          "description": "Deals Attack*%{n1}% damage to the target.",
+          "upgrades": [
+            150,
+            165,
+            180,
+            195,
+            210
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Fury",
+          "description": "When taking damage, there is a 10% chance of increasing Attack by %{n1}% for 3s. Stacks up to 5 times.",
+          "upgrades": [
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      25.25,
+      27.6,
+      29.95,
+      32.3,
+      34.65,
+      37,
+      41.23,
+      44.52,
+      47.81,
+      51.1,
+      54.39,
+      57.68,
+      63.6,
+      68.2,
+      72.81,
+      77.42,
+      82.02,
+      86.63,
+      94.92,
+      101.37,
+      107.81,
+      114.26,
+      120.71,
+      127.16,
+      138.77,
+      147.79,
+      156.82,
+      165.85,
+      174.88,
+      183.91,
+      200.16
+    ],
+    "expedition_skills": [
+      {
+        "name": "Oath of Guardian",
+        "description": "Helga has a %{n1}% chance of reducing damage taken by 50% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Echoes of Valhalla",
+        "description": "Helga blows the horn to motivate the squad, increasing the total Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Nature's Balance",
+        "description": "Helga invites everyone to embrace nature, increasing the total Squads' Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Bands of Tyre",
+      "stats": {
+        "power": 247500,
+        "hero_attack": 379,
+        "hero_defense": 495,
+        "hero_health": 7425,
+        "escort_attack": 126,
+        "escort_defense": 165,
+        "escort_health": 2475,
+        "troop_lethality": 55.5,
+        "troop_health": 55.5
+      },
+      "conquest_skill": {
+        "name": "Valiant Fury",
+        "description": "Fueled by fury, Helga increases her damage dealt by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Zeal",
+        "description": "Helga initiates the rally, increasing Rally Squad's Lethality by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    },
+    "talent": {
+      "name": "Power of the Deer",
+      "description": "The Legends of the Giant Deer and the Northlands will forever inspire the army, increasing the Attack and Defense of all Squads by 10%.",
+      "statLabel": "Attack & Defense",
+      "upgrades": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "unit": "%"
+    }
+  },
+  {
+    "id": "amadeus",
+    "name": "Amadeus",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2128,
+      "defense": 2220,
+      "health": 41624,
+      "skills": [
+        {
+          "name": "Combo Slash",
+          "description": "Amadeus casts enemies in the target area upward followed by three powerful slashes, each dealing Attack*%{n1}% damage.",
+          "upgrades": [
+            160,
+            176,
+            192,
+            208,
+            224
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Arcane Swordship",
+          "description": "Amadeus releases a burst of arcane energy with each sword slash, dealing Attack*%{n1}% damage to frontal foes.",
+          "upgrades": [
+            15,
+            17,
+            19,
+            21,
+            23
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Onslaught",
+          "description": "Amadeus is a master at pressing his advantage, increasing Attack by %{n1}% when Health is above 50%.",
+          "upgrades": [
+            16,
+            24,
+            32,
+            40,
+            48
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      32.82,
+      35.88,
+      38.93,
+      41.99,
+      45.04,
+      48.1,
+      53.59,
+      57.87,
+      62.15,
+      66.43,
+      70.7,
+      74.98,
+      82.68,
+      88.66,
+      94.65,
+      100.64,
+      106.62,
+      112.61,
+      123.39,
+      131.78,
+      140.15,
+      148.53,
+      156.92,
+      165.3,
+      180.4,
+      192.12,
+      203.86,
+      215.6,
+      227.34,
+      239.08,
+      260.2
+    ],
+    "expedition_skills": [
+      {
+        "name": "Battle Ready",
+        "description": "Young ranger Amadeus excels in boosting morale, increasing the total Squads' Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Way of the Blade",
+        "description": "Amadeus imparts the secrets of swordsmanship, increasing the total Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Unrighteous Strike",
+        "description": "Amadeus' unique swordplay has a %{n1}% chance of increasing damage dealt by 50% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Aegis of Fate",
+      "stats": {
+        "power": 281250,
+        "hero_attack": 431,
+        "hero_defense": 562,
+        "hero_health": 8437,
+        "escort_attack": 143,
+        "escort_defense": 187,
+        "escort_health": 2812,
+        "troop_lethality": 62.5,
+        "troop_health": 62.5
+      },
+      "conquest_skill": {
+        "name": "Double Parry",
+        "description": "Amadeus is a skillful parrier, reducing damage taken by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Discernment",
+        "description": "Amadeus attacks in a sword-tailored formation, increasing Rally Squad's Attack by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    },
+    "talent": {
+      "name": "Born Leader",
+      "description": "A ruthless leader inspires strength, boosting Lethality and Health for all soldiers by 15%.",
+      "statLabel": "Lethality & Health",
+      "upgrades": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "unit": "%"
+    }
+  },
+  {
+    "id": "zoe",
+    "name": "Zoe",
+    "type": "Infantry",
+    "generation": 2,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2043,
+      "defense": 2664,
+      "health": 39960,
+      "skills": [
+        {
+          "name": "Shield Strike",
+          "description": "Zoe's unpredictable attacks easily enweb foes, dealing Attack*%{n1}% damage every 0.5s and amplifying damage taken by the target by %{n2}% for 2s.",
+          "effects": [
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                60,
+                66,
+                72,
+                78,
+                84
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Enemy Damage Taken Up",
+              "upgrades": [
+                10,
+                15,
+                20,
+                25,
+                30
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Agony Rush",
+          "description": "Zoe requires pain to reach peak physical performance. Zoe immediately regains %{n1}% of max Health under 50% Health. Can only activate once per battle.",
+          "upgrades": [
+            20,
+            25,
+            30,
+            35,
+            40
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Holy Might",
+          "description": "Zoe inspires her fellow warriors to battle, boosting your heroes' Attack Speed by %{n1}%.",
+          "upgrades": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      30.3,
+      33.12,
+      35.94,
+      38.76,
+      41.58,
+      44.4,
+      49.47,
+      53.42,
+      57.37,
+      61.32,
+      65.26,
+      69.21,
+      76.32,
+      81.84,
+      87.37,
+      92.9,
+      98.42,
+      103.95,
+      113.9,
+      121.64,
+      129.37,
+      137.11,
+      144.85,
+      152.59,
+      166.52,
+      177.34,
+      188.18,
+      199.02,
+      209.85,
+      220.69,
+      240.19
+    ],
+    "expedition_skills": [
+      {
+        "name": "Sundering Wound",
+        "description": "Your squads' attacks gain a 20% chance of inflicting Sunder, dealing %{n1}% damage per turn for 3 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true,
+          "duration_turns": 3
+        },
+        "effects": [
+          {
+            "type": "dot_damage",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 20,
+            "upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Charisma",
+        "description": "Zoe is a gifted female orator, and her rousing battle speeches increase the total Squad's Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Infinite Arsenal",
+        "description": "Zoe strikes the enemy so completely and utterly that your squads' attacks gain a 50% chance of amplifying enemy squads' damage taken by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "enemy_damage_taken_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "The Unrighteous",
+      "stats": {
+        "power": 270000,
+        "hero_attack": 414,
+        "hero_defense": 540,
+        "hero_health": 8100,
+        "escort_attack": 138,
+        "escort_defense": 180,
+        "escort_health": 2700,
+        "troop_lethality": 60,
+        "troop_health": 60
+      },
+      "conquest_skill": {
+        "name": "Death Or Glory",
+        "description": "Zoe's inner demon is awakened only by pain. Gaining %{n1}% increased Attack until the end of battle once \"Agony Rush\" is triggered.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Dark Lady",
+        "description": "Zoe is a relentlessly demanding garrison commander, increasing Defender Squads' Attack by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "hilde",
+    "name": "Hilde",
+    "type": "Cavalry",
+    "generation": 2,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2664,
+      "defense": 2220,
+      "health": 26640,
+      "skills": [
+        {
+          "name": "Rejuvenating Plea",
+          "description": "Immediately restores Health equal to her Attack*%{n1}% to all friendly heroes.",
+          "upgrades": [
+            200,
+            220,
+            240,
+            260,
+            280
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Redeemer",
+          "description": "Injury is no match for Hilde's redeeming invocations. Immediately restores Health equal to her Attack*%{n1}% to the weakest friendly hero.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Intimidation",
+          "description": "Psychological warfare is an age-old tactic. Disables the enemy target for 1s while dealing Attack*%{n1}% damage.",
+          "upgrades": [
+            140,
+            154,
+            168,
+            182,
+            196
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      30.3,
+      33.12,
+      35.94,
+      38.76,
+      41.58,
+      44.4,
+      49.47,
+      53.42,
+      57.37,
+      61.32,
+      65.26,
+      69.21,
+      76.32,
+      81.84,
+      87.37,
+      92.9,
+      98.42,
+      103.95,
+      113.9,
+      121.64,
+      129.37,
+      137.11,
+      144.85,
+      152.59,
+      166.52,
+      177.34,
+      188.18,
+      199.02,
+      209.85,
+      220.69,
+      240.19
+    ],
+    "expedition_skills": [
+      {
+        "name": "Noble Path",
+        "description": "Hilde's exhaustive discipline develops soldiers into true weapons, increasing the total Squads' Attack and Defense by %{n1}% and %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Elixir of Strength",
+        "description": "Hilde uses her secret tonic to enhance the warriors' strength, granting all squads' attack a 25% chance of dealing %{n1}% damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 25,
+            "upgrades": [
+              120,
+              140,
+              160,
+              180,
+              200
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Trial by Fire",
+        "description": "Hilde's devout prayer has a %{n1}% chance of reducing damage taken by 50% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Revelation",
+      "stats": {
+        "power": 270000,
+        "hero_attack": 540,
+        "hero_defense": 540,
+        "hero_health": 5400,
+        "escort_attack": 180,
+        "escort_defense": 180,
+        "escort_health": 1800,
+        "troop_lethality": 60,
+        "troop_health": 60
+      },
+      "conquest_skill": {
+        "name": "Holy Invocation",
+        "description": "Soldiers swear by Hilde's everyday miracles, increasing her healing effects by %{n1}%.",
+        "upgrades": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Fortitude",
+        "description": "Hilde's pious confidence in her cause is infectious, increasing Defender Squads' Health by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "marlin",
+    "name": "Marlin",
+    "type": "Archer",
+    "generation": 2,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 3235,
+      "defense": 2220,
+      "health": 19980,
+      "skills": [
+        {
+          "name": "Tidal Rush",
+          "description": "Marlin is a tidal force on the battlefield, literally and figuratively, when he unleashes a pulse dealing %{n1}% Area of Effect damage and immobilizing the enemy for 1.5s.",
+          "upgrades": [
+            200,
+            220,
+            240,
+            260,
+            280
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Fermented Blow",
+          "description": "Marlin's deadly airborne concoction deals Attack*%{n1}% Area of Effect damage.",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Lucky Hit",
+          "description": "Good fortune inevitably follows bad. Marlin stuns targets for %{n2}s after every %{n1} strikes.",
+          "upgrades": [
+            8,
+            7,
+            7,
+            6,
+            5
+          ],
+          "unit": " strikes",
+          "secondary": {
+            "label": "Stun Time",
+            "upgrades": [
+              0.2,
+              0.2,
+              0.4,
+              0.4,
+              0.5
+            ],
+            "unit": "s"
+          }
+        }
+      ]
+    },
+    "expedition_stats": [
+      30.3,
+      33.12,
+      35.94,
+      38.76,
+      41.58,
+      44.4,
+      49.47,
+      53.42,
+      57.37,
+      61.32,
+      65.26,
+      69.21,
+      76.32,
+      81.84,
+      87.37,
+      92.9,
+      98.42,
+      103.95,
+      113.9,
+      121.64,
+      129.37,
+      137.11,
+      144.85,
+      152.59,
+      166.52,
+      177.34,
+      188.18,
+      199.02,
+      209.85,
+      220.69,
+      240.19
+    ],
+    "expedition_skills": [
+      {
+        "name": "Wild Card",
+        "description": "Marlin, being unpredictable, has a %{n1}% chance of increasing damage dealt by 50% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Rumhead",
+        "description": "\"Stiff rum can drown 'most any battlefield sorrow\". Marlin grants all squads a 20% chance of reducing the total Enemy Squads' Lethality by %{n1}% for 2 turns when attacking.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "on_attack": true,
+          "duration_turns": 2
+        },
+        "effects": [
+          {
+            "type": "enemy_lethality_down",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 20,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Dynamo",
+        "description": "Grants your squads' attack a 50% chance of increasing damage dealt by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Mistweaver",
+      "stats": {
+        "power": 270000,
+        "hero_attack": 655,
+        "hero_defense": 540,
+        "hero_health": 4050,
+        "escort_attack": 218,
+        "escort_defense": 180,
+        "escort_health": 1350,
+        "troop_lethality": 60,
+        "troop_health": 60
+      },
+      "conquest_skill": {
+        "name": "Servant of Wine",
+        "description": "There's no battlefield pick-me-up like Marlin's special brew, healing your weakest hero by Attack*%{n1}% with each basic attack.",
+        "upgrades": [
+          5,
+          7.5,
+          10,
+          12.5,
+          15
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Admiral of the Line",
+        "description": "A true admiral leads from the front. Increases Rally Squad's Lethality by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "eric",
+    "name": "Eric",
+    "type": "Infantry",
+    "generation": 3,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 2554,
+      "defense": 3330,
+      "health": 49950,
+      "skills": [
+        {
+          "name": "Ground Shock",
+          "description": "Eric imperils the ground with an almighty smash of his blessed hammer, dealing Attack* %{n1}% damage to the target ahead while reducing targets' Attack Speed by 50% for 4s.",
+          "upgrades": [
+            120,
+            132,
+            144,
+            156,
+            168
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Veterancy",
+          "description": "Battle blows and armor scars are naught but glory for a paladin. Attacks against Eric have a %{n1}% chance of increasing Defense by %{n2}% for 2s. Max 5 stacks.",
+          "effects": [
+            {
+              "label": "Probability Up",
+              "upgrades": [
+                8,
+                10,
+                12,
+                14,
+                16
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Defense Up",
+              "upgrades": [
+                8,
+                11,
+                14,
+                17,
+                20
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Hammer of Justice",
+          "description": "Eric casts his warhammer into the ground, dealing Attack* %{n1}% damage in a fan-shaped arc with a 30% chance of stunning the targets for 1s.",
+          "upgrades": [
+            80,
+            88,
+            96,
+            104,
+            112
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      36.61,
+      40.02,
+      43.42,
+      46.83,
+      50.24,
+      53.65,
+      59.78,
+      64.55,
+      69.32,
+      74.09,
+      78.86,
+      83.63,
+      92.22,
+      98.89,
+      105.57,
+      112.25,
+      118.92,
+      125.61,
+      137.63,
+      146.98,
+      156.32,
+      165.67,
+      175.02,
+      184.38,
+      201.21,
+      214.29,
+      227.38,
+      240.48,
+      253.57,
+      266.66,
+      290.23
+    ],
+    "expedition_skills": [
+      {
+        "name": "Holy Warrior",
+        "description": "The purity of Eric's faith can cause even his enemies to stumble, reducing total Enemy Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "enemy_attack_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Conviction",
+        "description": "Conviction is a shield for the righteous, reducing Squads' Damage Taken by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Exhortation",
+        "description": "An inspiring leader can unlock new reserves of vitality. Eric increases total Squads' Health by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Anvil of Truth",
+      "stats": {
+        "power": 315000,
+        "hero_attack": 482,
+        "hero_defense": 630,
+        "hero_health": 9450,
+        "escort_attack": 161,
+        "escort_defense": 210,
+        "escort_health": 3150,
+        "troop_lethality": 70,
+        "troop_health": 70
+      },
+      "conquest_skill": {
+        "name": "Blessed Hammer",
+        "description": "Eric trusts not himself but his blessed warhammer, increasing damage by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Vanguard",
+        "description": "A paladin must always lead by example from the front. Eric increases Defender Squad Defense by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "jaeger",
+    "name": "Jaeger",
+    "type": "Archer",
+    "generation": 3,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 4045,
+      "defense": 3330,
+      "health": 24974,
+      "skills": [
+        {
+          "name": "Fatal Attraction",
+          "description": "Like a siren's deadly song, Jaeger deals Attack* %{n1}% damage to enemies in the target area and stuns them for 2s.",
+          "upgrades": [
+            160,
+            176,
+            192,
+            208,
+            224
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Game of Chance",
+          "description": "Jaeger's deadliest performances are also his most unpredictable. If successful, Jaeger deals Attack* %{n1}% damage or else restores target's Health equal to his Attack* 50%.",
+          "upgrades": [
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Rumormonger",
+          "description": "A wandering bard's knows how to take advantage of loose lips, increasing Enemy Damage Taken by %{n1}% for 3s.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      36.61,
+      40.02,
+      43.42,
+      46.83,
+      50.24,
+      53.65,
+      59.78,
+      64.55,
+      69.32,
+      74.09,
+      78.86,
+      83.63,
+      92.22,
+      98.89,
+      105.57,
+      112.25,
+      118.92,
+      125.61,
+      137.63,
+      146.98,
+      156.32,
+      165.67,
+      175.02,
+      184.38,
+      201.21,
+      214.29,
+      227.38,
+      240.48,
+      253.57,
+      266.66,
+      290.23
+    ],
+    "expedition_skills": [
+      {
+        "name": "The Tempest",
+        "description": "Jaeger's triumphant music is a fine tool of intimidation, granting a 20% chance of increasing Squads' damage dealt by %{n1}% for 3 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true,
+          "duration_turns": 3
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 20,
+            "upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "The Resistance",
+        "description": "Music focuses the soldier's mind. Jaeger grants all squads a 20% chance of reducing the total Enemy Squads' Lethality by %{n1}% for 2 turns when attacking.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "on_attack": true,
+          "duration_turns": 2
+        },
+        "effects": [
+          {
+            "type": "enemy_lethality_down",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 20,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "The Celebration",
+        "description": "A rousing song unlocks new reserves of strength. Increases total Squads' Health by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Wanderwail",
+      "stats": {
+        "power": 315000,
+        "hero_attack": 764,
+        "hero_defense": 630,
+        "hero_health": 4725,
+        "escort_attack": 254,
+        "escort_defense": 210,
+        "escort_health": 1575,
+        "troop_lethality": 70,
+        "troop_health": 70
+      },
+      "conquest_skill": {
+        "name": "Sound of Silence",
+        "description": "\"Hush now and watch the master work\".\nJaeger silences and prevents the target from using skills for %{n1}s (skills already cast are not affected), dealing Attack* %{n2}% damage.",
+        "upgrades": [
+          3,
+          3.5,
+          4,
+          4.5,
+          5
+        ],
+        "unit": "s silence",
+        "secondary": {
+          "label": "Damage Up",
+          "upgrades": [
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "unit": "%"
+        }
+      },
+      "expedition_skill": {
+        "name": "Hymn to Survival",
+        "description": "No ease or luxury can be enjoyed unless the lives of soldiers are well-guarded. Jaeger increases Defender Squads' Health by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "type": "Cavalry",
+    "generation": 3,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 3330,
+      "defense": 3330,
+      "health": 33300,
+      "skills": [
+        {
+          "name": "Dichotomy",
+          "description": "Petra throws a tarot card at an enemy, dealing Attack* %{n1}% damage and inflicting one of the following effects: reducing the target's Attack by 20% for 2s or stunning the target for 1.5s.",
+          "upgrades": [
+            270,
+            297,
+            324,
+            351,
+            378
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Change of Fate",
+          "description": "Petra curses an enemy, dealing floating damage based on a base value of Petra's Attack* %{n1}%. The final damage is a random amount between 5% and 600% of that base value.",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Turn Card",
+          "description": "Petra reverses misfortune by healing a friendly hero with the lowest percentage of Health remaining based on a base value of Petra's Attack* %{n1}%. The final Health restored is a random amount ranging between 5% and 400% of that base value.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      36.61,
+      40.02,
+      43.42,
+      46.83,
+      50.24,
+      53.65,
+      59.78,
+      64.55,
+      69.32,
+      74.09,
+      78.86,
+      83.63,
+      92.22,
+      98.89,
+      105.57,
+      112.25,
+      118.92,
+      125.61,
+      137.63,
+      146.98,
+      156.32,
+      165.67,
+      175.02,
+      184.38,
+      201.21,
+      214.29,
+      227.38,
+      240.48,
+      253.57,
+      266.66,
+      290.23
+    ],
+    "expedition_skills": [
+      {
+        "name": "Evil Eye",
+        "description": "Grants all Squads' Attack a 50% chance of cursing the target, increasing Enemy Squad's Damage Taken by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "enemy_damage_taken_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "The Favor",
+        "description": "Petra is known as a lucky fortune-teller to her soldiers, granting a 50% chance of increasing Squads' Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "The Shield",
+        "description": "Petra's divination navigates bad outcomes with a 40% chance of reducing damage taken by %{n1}% for all squads.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 40,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Fate's Writ",
+      "stats": {
+        "power": 315000,
+        "hero_attack": 630,
+        "hero_defense": 630,
+        "hero_health": 6300,
+        "escort_attack": 210,
+        "escort_defense": 210,
+        "escort_health": 2100,
+        "troop_lethality": 70,
+        "troop_health": 70
+      },
+      "conquest_skill": {
+        "name": "Weighted Deck",
+        "description": "Petra has become more skilled at weighting the cards of fate in her favor, increasing the upper and lower limit of her fluctuating skills by %{n1}%.",
+        "upgrades": [
+          30,
+          60,
+          90,
+          120,
+          150
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Cosmic Eye",
+        "description": "\"Strike!\" The cards never fail to inform Petra of the right time to act.\nPetra increases Rally Squads' Attack by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "alcar",
+    "name": "Alcar",
+    "type": "Infantry",
+    "generation": 4,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 3150,
+      "defense": 4106,
+      "health": 61604,
+      "skills": [
+        {
+          "name": "Glorious Mark",
+          "description": "A Praetorian's glory is his strength. Alcar enters an invulnerable state (unable to move or cast skills, immune to control effects) and reduces Damage Taken by %{n1}% for nearby friendly squads for 2s.",
+          "upgrades": [
+            30,
+            40,
+            50,
+            60,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Boneshatter",
+          "description": "Alcar spears a line of enemies, dealing Attack*%{n1}% damage and increases the Damage Taken for enemies hit by 20% for 2s.",
+          "upgrades": [
+            70,
+            77,
+            84,
+            91,
+            98
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Second Wind",
+          "description": "Alcar's loyalty to the old ways give him strength. \"Glorious Mark\" restores Attack*%{n1}% Health every second for 5s.",
+          "upgrades": [
+            30,
+            33,
+            36,
+            39,
+            42
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      46.71,
+      51.06,
+      55.4,
+      59.75,
+      64.1,
+      68.45,
+      76.27,
+      82.36,
+      88.44,
+      94.53,
+      100.62,
+      106.7,
+      117.66,
+      126.17,
+      134.69,
+      143.22,
+      151.73,
+      160.26,
+      175.6,
+      187.53,
+      199.44,
+      211.38,
+      223.31,
+      235.24,
+      256.72,
+      273.41,
+      290.11,
+      306.82,
+      323.52,
+      340.23,
+      370.29
+    ],
+    "expedition_skills": [
+      {
+        "name": "Rescuing Hands",
+        "description": "Alcar's utter dedication to keeping his men safe is well-proved. Reduces Infantry and Archer's Damage Taken by %{n1}% every 5 turns for 2 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_turns": 5,
+          "duration_turns": 2
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "infantry",
+              "archer"
+            ],
+            "upgrades": [
+              14,
+              28,
+              42,
+              56,
+              70
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Praetorian Will",
+        "description": "The fighting belligerence of a Praetorian is something for others to study. Increases Infantry Damage Dealt by %{n1}% and Cavalry and Archer's Damage Dealt by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "infantry"
+            ],
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "damage_up",
+            "targets": [
+              "cavalry",
+              "archer"
+            ],
+            "upgrades": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Carpe Diem",
+        "description": "Years of training have taught Alcar how to exploit enemy weakness, increasing Infantry Damage Dealt per attack by %{n1}% and target Damage Taken by %{n2}% for 1 turn.",
+        "category": "combat",
+        "trigger": {
+          "type": "on_attack",
+          "duration_turns": 1
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "infantry"
+            ],
+            "upgrades": [
+              12,
+              24,
+              36,
+              48,
+              60
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "enemy_damage_taken_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Praetorian Guard",
+      "stats": {
+        "power": 416250,
+        "hero_attack": 638,
+        "hero_defense": 832,
+        "hero_health": 12487,
+        "escort_attack": 212,
+        "escort_defense": 277,
+        "escort_health": 4162,
+        "troop_lethality": 92.5,
+        "troop_health": 92.5
+      },
+      "conquest_skill": {
+        "name": "Flagbearer",
+        "description": "Glory is best shared. Glory Mark increases friendly Squads' Attack by %{n1}% for 2.5s.",
+        "upgrades": [
+          30,
+          33,
+          36,
+          39,
+          42
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Vow of Honor",
+        "description": "There is power in the steadfast vow. Alcar increases Defender Squads' Health by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rosa",
+    "name": "Rosa",
+    "type": "Archer",
+    "generation": 4,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 4989,
+      "defense": 4106,
+      "health": 30802,
+      "skills": [
+        {
+          "name": "Battle Focus",
+          "description": "A voluptuous figure, Rosa is used to drawing battlefield attention. Rosa clears all debuffs (control effects, etc.) for all squads and increases their Attack by %{n1}% for %{n2}s, during which they remain immune to debuffs.",
+          "upgrades": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "unit": "%",
+          "secondary": {
+            "label": "Effect Duration",
+            "upgrades": [
+              3,
+              3.5,
+              4,
+              4.5,
+              5
+            ],
+            "unit": "s"
+          }
+        },
+        {
+          "name": "Flutterfang",
+          "description": "Rosa spins her fan blade out with dazzling ferocity, dealing Attack*%{n1}% damage to enemies in its path.",
+          "upgrades": [
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Swoon Chakra",
+          "description": "Rosa's dancing is a wonderful distraction from the tyranny of the battlefield, reducing' Attack Speed by %{n1}% and healing effects by %{n2}% for all enemy squads.",
+          "effects": [
+            {
+              "label": "Enemy Attack Speed Down",
+              "upgrades": [
+                1,
+                1.5,
+                2,
+                2.5,
+                3
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Reduces enemy healing",
+              "upgrades": [
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    },
+    "expedition_stats": [
+      46.71,
+      51.06,
+      55.4,
+      59.75,
+      64.1,
+      68.45,
+      76.27,
+      82.36,
+      88.44,
+      94.53,
+      100.62,
+      106.7,
+      117.66,
+      126.17,
+      134.69,
+      143.22,
+      151.73,
+      160.26,
+      175.6,
+      187.53,
+      199.44,
+      211.38,
+      223.31,
+      235.24,
+      256.72,
+      273.41,
+      290.11,
+      306.82,
+      323.52,
+      340.23,
+      370.29
+    ],
+    "expedition_skills": [
+      {
+        "name": "Chaos Gambit",
+        "description": "Well-placed chaos is prologue to success. Rosa grants a 40% chance of increasing all Squads' Damage Dealt by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 40,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Enchanting Dance",
+        "description": "Rosa's captivating dance reduces all Enemy Squad's Damage Dealt by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "enemy_damage_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Golden Rhythm",
+        "description": "A dance of distraction is the perfect complement to archer fire, increasing Archers' total Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "archer"
+            ],
+            "upgrades": [
+              6,
+              12,
+              18,
+              24,
+              30
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Aeolian",
+      "stats": {
+        "power": 416250,
+        "hero_attack": 1010,
+        "hero_defense": 832,
+        "hero_health": 6243,
+        "escort_attack": 336,
+        "escort_defense": 277,
+        "escort_health": 2081,
+        "troop_lethality": 92.5,
+        "troop_health": 92.5
+      },
+      "conquest_skill": {
+        "name": "Night Reverie",
+        "description": "Upon casting Battle Focus, Rosa increases her Attack by %{n1}% until the end of the battle.",
+        "upgrades": [
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Perihelion",
+        "description": "Rosa's performances greatly increase your soldiers' willingness to fight, increasing Rally Squad's Lethality by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "margot",
+    "name": "Margot",
+    "type": "Cavalry",
+    "generation": 4,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 4106,
+      "defense": 4106,
+      "health": 41070,
+      "skills": [
+        {
+          "name": "Ambush",
+          "description": "Margot ambushes an enemy with bombs, dealing Attack*%{n1}% Area of Effect damage.",
+          "upgrades": [
+            300,
+            330,
+            360,
+            390,
+            420
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Parry",
+          "description": "Swords can be used offensively and defensively. Margot has %{n1}% chance of parrying, avoiding all damage from enemy attacks.",
+          "upgrades": [
+            5,
+            10,
+            15,
+            20,
+            25
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Stiletto",
+          "description": "Margot head-gouges the enemy (heroes first), dealing Attack*%{n1}% damage and immobilizing them for 1.5s.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      46.71,
+      51.06,
+      55.4,
+      59.75,
+      64.1,
+      68.45,
+      76.27,
+      82.36,
+      88.44,
+      94.53,
+      100.62,
+      106.7,
+      117.66,
+      126.17,
+      134.69,
+      143.22,
+      151.73,
+      160.26,
+      175.6,
+      187.53,
+      199.44,
+      211.38,
+      223.31,
+      235.24,
+      256.72,
+      273.41,
+      290.11,
+      306.82,
+      323.52,
+      340.23,
+      370.29
+    ],
+    "expedition_skills": [
+      {
+        "name": "Warbringer",
+        "description": "Margot is a destructive princess of war, increasing total Squad's Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Subterfuge",
+        "description": "Within Margot's haphazard positioning lies careful strategy. Her presence grants all Squads a %{n1}% chance of dodging Normal Attacks.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "dodge_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Sleight Hand",
+        "description": "Margot's Cavalry have a 25% chance of performing an extra attack, dealing %{n1}% damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_attack_damage",
+            "targets": [
+              "cavalry"
+            ],
+            "proc_chance_fixed": 25,
+            "upgrades": [
+              120,
+              140,
+              160,
+              180,
+              200
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Revel Fang",
+      "stats": {
+        "power": 416250,
+        "hero_attack": 832,
+        "hero_defense": 832,
+        "hero_health": 8325,
+        "escort_attack": 277,
+        "escort_defense": 277,
+        "escort_health": 2775,
+        "troop_lethality": 92.5,
+        "troop_health": 92.5
+      },
+      "conquest_skill": {
+        "name": "Indefensible",
+        "description": "\"You can't duck both blades\". Margot has a 40% chance of launching a second attack with each Normal Attack, dealing Attack*%{n1} damage.",
+        "upgrades": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "unit": "% dmg"
+      },
+      "expedition_skill": {
+        "name": "Pugilist",
+        "description": "Margot never lets her guard down on the battlements even for a moment, increasing Defender Squads' Lethality by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "long-fei",
+    "name": "Long Fei",
+    "type": "Infantry",
+    "generation": 5,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 3780,
+      "defense": 4928,
+      "health": 73926,
+      "skills": [
+        {
+          "name": "Ambrosia",
+          "description": "Long Fei becomes one with the battlefield upon drinking his signature ambrosia, gaining %{n1}% Attack Speed and Immunity to control effects for 4s.",
+          "upgrades": [
+            80,
+            90,
+            100,
+            110,
+            120
+          ],
+          "unit": "% spd"
+        },
+        {
+          "name": "Above And Beyond",
+          "description": "The overconfidence of Long Fei's enemies is their weakness. Damage taken by Long Fei reduces by %{n1}% when under 50% health.",
+          "upgrades": [
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Mountain Mover",
+          "description": "The warriors of the ancient way have taught Long Fei many secrets to survival. Long Fei gains %{n1}% Attack when under 50% health.",
+          "upgrades": [
+            16,
+            24,
+            32,
+            40,
+            48
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      56.05,
+      61.27,
+      66.48,
+      71.7,
+      76.92,
+      82.14,
+      91.53,
+      98.83,
+      106.13,
+      113.44,
+      120.74,
+      128.04,
+      141.19,
+      151.4,
+      161.63,
+      171.87,
+      182.08,
+      192.31,
+      210.72,
+      225.04,
+      239.33,
+      253.65,
+      267.97,
+      282.29,
+      308.06,
+      328.09,
+      348.14,
+      368.18,
+      388.23,
+      408.28,
+      444.35
+    ],
+    "expedition_skills": [
+      {
+        "name": "Mighty Paragon",
+        "description": "Long Fei's courage in the teeth of the enemy points the way toward the warrior within, granting a 40% chance of reducing damage taken by all squads by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 40,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Celestial Sustenance",
+        "description": "The sweet nectar of Long Fei's potions have born fruit in soldiers' vitality, increasing total Squad's Defense by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Art of War",
+        "description": "\"All warfare is based on deception\". Long Fei's war wisdom is ingrained in his soldiers, granting all squads' attacks a 25% chance of dealing %{n1}% damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "bonus_damage",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 25,
+            "upgrades": [
+              120,
+              140,
+              160,
+              180,
+              200
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Immortal's Flask",
+      "stats": {
+        "power": 499500,
+        "hero_attack": 765,
+        "hero_defense": 999,
+        "hero_health": 14985,
+        "escort_attack": 255,
+        "escort_defense": 333,
+        "escort_health": 4995,
+        "troop_lethality": 111,
+        "troop_health": 111
+      },
+      "conquest_skill": {
+        "name": "Strong Brew",
+        "description": "Extends Ambrosia by 1.5s and restores Long Fei's health by %{n1}% of damage dealt.",
+        "upgrades": [
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "unit": "% heal"
+      },
+      "expedition_skill": {
+        "name": "Strategic Strike",
+        "description": "\"Appear unable when able; appear inactive when active.\" Long Fei's war wisdom increases Defender Squads' Attack by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "vivian",
+    "name": "Vivian",
+    "type": "Archer",
+    "generation": 5,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 5987,
+      "defense": 4928,
+      "health": 36962,
+      "skills": [
+        {
+          "name": "Gilded Barrage",
+          "description": "Vivian fires a coin bullet at the enemy back row (heroes first), dealing Attack*%{n1}% Area of Effect damage and reducing the targets' Attack Speed by 50% for 2 seconds.",
+          "upgrades": [
+            180,
+            198,
+            216,
+            234,
+            252
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Lucky Strike",
+          "description": "Luck can turn the tide. Vivian fires at an enemy (heroes first), dealing Attack*%{n1}% damage with a 50% chance of dealing double damage.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Priceless Shot",
+          "description": "Vivian unleashes a devastating hail of massive coin bullets, dealing Attack*%{n1}% damage per second to enemies within range for 3s.",
+          "upgrades": [
+            35,
+            38.5,
+            42,
+            45.5,
+            49
+          ],
+          "unit": "% per sec"
+        }
+      ]
+    },
+    "expedition_stats": [
+      56.05,
+      61.27,
+      66.48,
+      71.7,
+      76.92,
+      82.14,
+      91.53,
+      98.83,
+      106.13,
+      113.44,
+      120.74,
+      128.04,
+      141.19,
+      151.4,
+      161.63,
+      171.87,
+      182.08,
+      192.31,
+      210.72,
+      225.04,
+      239.33,
+      253.65,
+      267.97,
+      282.29,
+      308.06,
+      328.09,
+      348.14,
+      368.18,
+      388.23,
+      408.28,
+      444.35
+    ],
+    "expedition_skills": [
+      {
+        "name": "Crouching Tiger",
+        "description": "Vivian is a patient commander willing to wait for just the right moment to strike. All squads' attacks increase enemy damage taken by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "enemy_damage_taken_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Focus Fire",
+        "description": "Vivian's sharp focus exposes enemy weaknesses, granting all squads' attack %{n1}% extra damage after every four attacks, and causes the target to receive %{n2}% extra damage for its next attack received.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_attacks": 4
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "enemy_damage_taken_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Trap of Greed",
+        "description": "Vivian equips her Archers with custom coin traps, her Archers deals %{n1}% extra damage to Enemy Squad on the next attack of every 4 attacks.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_attacks": 4
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "archer"
+            ],
+            "upgrades": [
+              12,
+              24,
+              36,
+              48,
+              60
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Lucky Spinner",
+      "stats": {
+        "power": 499500,
+        "hero_attack": 1212,
+        "hero_defense": 999,
+        "hero_health": 7492,
+        "escort_attack": 404,
+        "escort_defense": 333,
+        "escort_health": 2497,
+        "troop_lethality": 111,
+        "troop_health": 111
+      },
+      "conquest_skill": {
+        "name": "Refined Gunplay",
+        "description": "Vivian's refined shooting style lets her deal Attack*%{n1}% damage to a random enemy each time she casts a skill (heroes first).",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Money Driven",
+        "description": "Big rewards fuel great bravery, increasing Defender Squad Defense by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "thrud",
+    "name": "Thrud",
+    "type": "Cavalry",
+    "generation": 5,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 4928,
+      "defense": 4928,
+      "health": 49284,
+      "skills": [
+        {
+          "name": "Axe Flurry",
+          "description": "Thrud hurls five axes at random targets (heroes first), dealing Attack*%{n1}% Area of Effect damage.",
+          "upgrades": [
+            60,
+            66,
+            72,
+            78,
+            84
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Brutal Throw",
+          "description": "Thrud throws a spinning axe, dealing Attack*%{n1}% damage to enemies within range and stunning them for 1.5s.",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Feast of the Pack",
+          "description": "Thrud lets out a primal howl, increasing all squads' attack by %{n1}%.",
+          "upgrades": [
+            3,
+            3.5,
+            4,
+            4.5,
+            5
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      56.05,
+      61.27,
+      66.48,
+      71.7,
+      76.92,
+      82.14,
+      91.53,
+      98.83,
+      106.13,
+      113.44,
+      120.74,
+      128.04,
+      141.19,
+      151.4,
+      161.63,
+      171.87,
+      182.08,
+      192.31,
+      210.72,
+      225.04,
+      239.33,
+      253.65,
+      267.97,
+      282.29,
+      308.06,
+      328.09,
+      348.14,
+      368.18,
+      388.23,
+      408.28,
+      444.35
+    ],
+    "expedition_skills": [
+      {
+        "name": "Battle Hunger",
+        "description": "Thrud's battle fever inspires her Infantry and Archers, reducing their damage taken by %{n1}% and increasing their damage dealt by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "infantry",
+              "archer"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "damage_up",
+            "targets": [
+              "infantry",
+              "archer"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Reckless Charge",
+        "description": "No plans. No finesse. Just brutally charging into battle. Thrud's Cavalry has a 20% chance of dealing %{n1}% extra damage to Enemy Squad on attack.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "cavalry"
+            ],
+            "proc_chance_fixed": 20,
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Ancestral Guidance",
+        "description": "Ancestral spirits guide the brave to Valhalla. For every 4 attacks made by Cavalry, all squads' damage dealt is increased by %{n1}% and damage taken is reduced by %{n2}% for 2 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_attacks": 4,
+          "duration_turns": 2
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Bloodfang",
+      "stats": {
+        "power": 499500,
+        "hero_attack": 999,
+        "hero_defense": 999,
+        "hero_health": 9990,
+        "escort_attack": 333,
+        "escort_defense": 333,
+        "escort_health": 3330,
+        "troop_lethality": 111,
+        "troop_health": 111
+      },
+      "conquest_skill": {
+        "name": "Berserker's Edge",
+        "description": "While releasing Axe Flurry, Thrud has a %{n1}% chance of stunning the targets for %{n2}s.",
+        "upgrades": [
+          25,
+          27.5,
+          30,
+          32.5,
+          35
+        ],
+        "unit": "% chance",
+        "secondary": {
+          "label": "Stun Time",
+          "upgrades": [
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1
+          ],
+          "unit": "s"
+        }
+      },
+      "expedition_skill": {
+        "name": "Wolf-Kissed",
+        "description": "Thrud lives up to her title, \"Wolf-Kissed.\" Increases Rally Squad's Lethality by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "yang",
+    "name": "Yang",
+    "type": "Archer",
+    "generation": 6,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 7200,
+      "defense": 5926,
+      "health": 44454,
+      "skills": [
+        {
+          "name": "Kin Throw",
+          "description": "Yang delivers a rip-roaring Frostkin in a straight line against enemies, dealing Attack *%{n1}% area of effect damage plus the same amount on its return path.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Combo",
+          "description": "Yang's special firearm has a %{n1}% chance of inflicting a combo shot, dealing another round of damage to enemies.",
+          "upgrades": [
+            15,
+            20,
+            25,
+            30,
+            35
+          ],
+          "unit": "% chance"
+        },
+        {
+          "name": "Deadshot",
+          "description": "Any bullet can inflict the critical blow to a hunter's prey when aimed just right. Yang enjoys a %{n1}% Crit Rate when dealing damage.",
+          "upgrades": [
+            3,
+            6,
+            9,
+            12,
+            15
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      68.17,
+      74.52,
+      80.86,
+      87.21,
+      93.55,
+      99.9,
+      111.32,
+      120.2,
+      129.08,
+      137.97,
+      146.85,
+      155.73,
+      171.72,
+      184.14,
+      196.58,
+      209.03,
+      221.45,
+      233.9,
+      256.28,
+      273.69,
+      291.08,
+      308.5,
+      325.91,
+      343.33,
+      374.67,
+      399.03,
+      423.41,
+      447.79,
+      472.17,
+      496.55,
+      540.43
+    ],
+    "expedition_skills": [
+      {
+        "name": "Avalanche",
+        "description": "An avalanche for Yang is just another weapon in her arsenal, resulting in an additional strike against a target by all Squads every 4 turns for %{n1}% damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_turns": 4
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Ice Zone",
+        "description": "Years of arctic adversity have taught Yang to seize advantages, granting Yang's archers a 40% chance of dealing %{n1}% extra damage to the target for each attack.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "archer"
+            ],
+            "proc_chance_fixed": 40,
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Ambush",
+        "description": "Yang is an advanced thinker who can easily grasp the principles of almost any phenomena, granting a %{n1}% chance of increasing Squad's Damage Dealt by 50%.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Frostkin",
+      "stats": {
+        "power": 600750,
+        "hero_attack": 1457,
+        "hero_defense": 1201,
+        "hero_health": 9011,
+        "escort_attack": 485,
+        "escort_defense": 400,
+        "escort_health": 3003,
+        "troop_lethality": 133.5,
+        "troop_health": 133.5
+      },
+      "conquest_skill": {
+        "name": "Quick Draw",
+        "description": "Yang's impressive muscle memory enables a five-shot barrage, dealing Attack *%{n1}% damage to a random enemy. If the target is an Escort, there is a %{n2}% chance of instantly knocking them down.",
+        "upgrades": [
+          40,
+          44,
+          48,
+          52,
+          56
+        ],
+        "unit": "%",
+        "secondary": {
+          "label": "Knockdown Chance",
+          "upgrades": [
+            40,
+            55,
+            70,
+            85,
+            100
+          ],
+          "unit": "%"
+        }
+      },
+      "expedition_skill": {
+        "name": "Offensive Defense",
+        "description": "Yang puts the maxim that the best defense is a good offense to good use, increasing Rally Squad's Lethality by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "triton",
+    "name": "Triton",
+    "type": "Infantry",
+    "generation": 6,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 4546,
+      "defense": 5926,
+      "health": 88910,
+      "skills": [
+        {
+          "name": "Tidewill",
+          "description": "Triton surrounds himself with a barrier of waves that surges forward, gaining invulnerability for 2s before dealing Attack *%{n1}% Area of Effect damage.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Regal Wrath",
+          "description": "Triton channels the rage of the ruler within, increasing Attack by %{n1}% and Defense by %{n2}% for 4s.",
+          "effects": [
+            {
+              "label": "Attack Up",
+              "upgrades": [
+                8,
+                12,
+                16,
+                20,
+                24
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Defense Up",
+              "upgrades": [
+                16,
+                24,
+                32,
+                40,
+                48
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Striking Hit",
+          "description": "Triton lashes the disobedient with shattering violence, dealing Attack *%{n1}% damage to a random enemy with every normal attack.",
+          "upgrades": [
+            20,
+            22,
+            24,
+            26,
+            28
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      68.17,
+      74.52,
+      80.86,
+      87.21,
+      93.55,
+      99.9,
+      111.32,
+      120.2,
+      129.08,
+      137.97,
+      146.85,
+      155.73,
+      171.72,
+      184.14,
+      196.58,
+      209.03,
+      221.45,
+      233.9,
+      256.28,
+      273.69,
+      291.08,
+      308.5,
+      325.91,
+      343.33,
+      374.67,
+      399.03,
+      423.41,
+      447.79,
+      472.17,
+      496.55,
+      540.43
+    ],
+    "expedition_skills": [
+      {
+        "name": "Command of Power",
+        "description": "Acceptance of Triton's authority enables the fruits to be shared thereof, increasing total Squads' Defense by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Warfare of Power",
+        "description": "The power of warfare lies in shared fearlessness in the face of battle, increasing total Squads' skill damage dealt by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "skill_damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              6,
+              12,
+              18,
+              24,
+              30
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Oath of Power",
+        "description": "Great power stems from a willingness to keep oaths, increasing Infantry Health by %{n1}% as well as Cavalry and Archer Health by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "infantry"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "health_up",
+            "targets": [
+              "cavalry",
+              "archer"
+            ],
+            "upgrades": [
+              6,
+              12,
+              18,
+              24,
+              30
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Tidal Scepter",
+      "stats": {
+        "power": 600750,
+        "hero_attack": 921,
+        "hero_defense": 1201,
+        "hero_health": 18022,
+        "escort_attack": 307,
+        "escort_defense": 400,
+        "escort_health": 6007,
+        "troop_lethality": 133.5,
+        "troop_health": 133.5
+      },
+      "conquest_skill": {
+        "name": "Magnetic Reformation",
+        "description": "An artifice of ancient modification, the scepter grants Triton %{n1}% increased damage.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Whale Call",
+        "description": "Triton's ancient whale-calls echo through the barricades, filling soldiers with unshakable resolve and increasing Defender Squad Defense by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "sophia",
+    "name": "Sophia",
+    "type": "Cavalry",
+    "generation": 6,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 5926,
+      "defense": 5926,
+      "health": 59274,
+      "skills": [
+        {
+          "name": "Puppet Master",
+          "description": "Sophia's subtle rose-magic saps enemy soldiers' resolve, dealing Attack *%{n1}% Area of Effect damage to enemies and confuses them for 1s. Confused enemies attacks all surrounding targets, friend and foe.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Scalding Mark",
+          "description": "Sophia attacks with her enchanted rose, dealing Attack *%{n1}% damage to targets and applies Scalding Mark, increasing target's damage taken by %{n2}% for 4s.",
+          "effects": [
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                50,
+                55,
+                60,
+                65,
+                70
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Enemy Damage Taken Up",
+              "upgrades": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Scalding Mark - Lash",
+          "description": "Scalding Marks boost Sophia's Attack by %{n1}% and allows her to Lash afflicted targets, dealing %{n2}% increased damage.",
+          "effects": [
+            {
+              "label": "Attack Up",
+              "upgrades": [
+                8,
+                12,
+                16,
+                20,
+                24
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    },
+    "expedition_stats": [
+      68.17,
+      74.52,
+      80.86,
+      87.21,
+      93.55,
+      99.9,
+      111.32,
+      120.2,
+      129.08,
+      137.97,
+      146.85,
+      155.73,
+      171.72,
+      184.14,
+      196.58,
+      209.03,
+      221.45,
+      233.9,
+      256.28,
+      273.69,
+      291.08,
+      308.5,
+      325.91,
+      343.33,
+      374.67,
+      399.03,
+      423.41,
+      447.79,
+      472.17,
+      496.55,
+      540.43
+    ],
+    "expedition_skills": [
+      {
+        "name": "Arcane Pact",
+        "description": "The arcane pact grants Sophia the protection of night, and a %{n1}% chance of reducing Squad's Damage Taken by 50% every turn.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 40,
+            "upgrades": [
+              8,
+              16,
+              24,
+              32,
+              40
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Terror - Deathblow",
+        "description": "Sophia radiates a fearsome aura that has a chance to inflict Terror on enemy targets. Enemy targets suffer the effects of Terror every 2 turns and will receive %{n1}% increased Cavalry damage on the following turn. Terror lasts 1 turn.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_turns": 2
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "cavalry"
+            ],
+            "upgrades": [
+              40,
+              80,
+              120,
+              160,
+              200
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Terror - Annihilation",
+        "description": "Terror increases fragility. All Squads deal %{n1}% increased damage to Terrified targets.",
+        "category": "combat",
+        "trigger": {
+          "type": "on_attack"
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              15,
+              30,
+              45,
+              60,
+              75
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Scarlet Rose",
+      "stats": {
+        "power": 600750,
+        "hero_attack": 1201,
+        "hero_defense": 1201,
+        "hero_health": 12015,
+        "escort_attack": 400,
+        "escort_defense": 400,
+        "escort_health": 4005,
+        "troop_lethality": 133.5,
+        "troop_health": 133.5
+      },
+      "conquest_skill": {
+        "name": "Eyes of Obedience",
+        "description": "\"Loyalty to your Queen is your one and only purpose.\" Sophia's attacks have a %{n1}% chance of confusing the target for 1s. Confused enemies attacks all surrounding targets, friend and foe.",
+        "upgrades": [
+          2,
+          3.5,
+          5,
+          6.5,
+          8
+        ],
+        "unit": "% chance"
+      },
+      "expedition_skill": {
+        "name": "Queen of Night",
+        "description": "Sophia draws upon her avatar as Queen of the Night to enhance soldiers' Attack, increasing Defender Squad's Lethality by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ava",
+    "name": "Ava",
+    "type": "Cavalry",
+    "generation": 7,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 7126,
+      "defense": 7126,
+      "health": 71262,
+      "skills": [
+        {
+          "name": "Color Bomb",
+          "description": "Some of the most visible colors can be the most poisonous. Ava's color bomb envelops an area, dealing Attack*%{n1}% damage to nearby enemies every 0.5s for 3s.",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Corruption Bomb",
+          "description": "Ava's pigment poisons the target, dealing Attack*%{n1}% damage every 0.5s and increasing the target's damage taken by %{n2}% for 2s.",
+          "secondary": {
+            "label": "Enemy Damage Taken Up",
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          },
+          "effects": [
+            {
+              "label": "Damage Up",
+              "upgrades": [
+                25,
+                27.5,
+                30,
+                32.5,
+                35
+              ],
+              "unit": "%"
+            },
+            {
+              "label": "Enemy Damage Taken Up",
+              "upgrades": [
+                5,
+                10,
+                15,
+                20,
+                25
+              ],
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "name": "Disguise Pigment",
+          "description": "The right color combo will confuse enemies, granting Ava %{n1}% increased Defense.",
+          "upgrades": [
+            25,
+            37.5,
+            50,
+            62.5,
+            75
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      82.06,
+      89.7,
+      97.33,
+      104.97,
+      112.61,
+      120.25,
+      133.99,
+      144.69,
+      155.38,
+      166.07,
+      176.76,
+      187.46,
+      206.7,
+      221.65,
+      236.63,
+      251.61,
+      266.56,
+      281.54,
+      308.49,
+      329.45,
+      350.38,
+      371.34,
+      392.3,
+      413.27,
+      451,
+      480.31,
+      509.66,
+      539.01,
+      568.36,
+      597.7,
+      650.52
+    ],
+    "expedition_skills": [
+      {
+        "name": "Dissolution",
+        "description": "An artist sees what others cannot. Ava's deconstructive gaze sees vulnerabilities, reducing total Enemy Squad's Defense by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "defense_down",
+            "targets": [
+              "enemy_squad"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Chiaroscuro",
+        "description": "Bright light and dark shadow can blind enemies who do not expect it. All enemy soldiers receive %{n1}% increased damage for 2 turns every 4 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_turns": 4
+        },
+        "effects": [
+          {
+            "type": "damage_taken_up",
+            "targets": [
+              "enemy_all"
+            ],
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Light and Cold",
+        "description": "Ava's weapons are like twin beacons for all to follow, increasing total Squad's Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "cavalry"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Chameleos",
+      "stats": {
+        "power": 722250,
+        "hero_attack": 1444,
+        "hero_defense": 1444,
+        "hero_health": 14445,
+        "escort_attack": 481,
+        "escort_defense": 481,
+        "escort_health": 4815,
+        "troop_lethality": 160.5,
+        "troop_health": 160.5
+      },
+      "conquest_skill": {
+        "name": "Irradiance",
+        "description": "Ava's pigment arsenal increases her damage dealt by %{n1}% and reduces the Attack of poisoned targets by 15%.",
+        "upgrades": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Color Storm",
+        "description": "Ava's unique color dispatching system increases Rally Squad's Lethality by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_initiator",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "charles",
+    "name": "Charles",
+    "type": "Infantry",
+    "generation": 7,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 5466,
+      "defense": 7126,
+      "health": 106892,
+      "skills": [
+        {
+          "name": "Vengeance",
+          "description": "Charles unleashes a Vengeance strike from the Angel of Justice against enemies in a fan-shaped area ahead, dealing Attack*%{n1}% damage and stunning targets for 1s while increasing his own Attack by %{n2}% for 2s.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%",
+          "secondary": {
+            "label": "Attack Up",
+            "upgrades": [
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "name": "Parting Gift",
+          "description": "Charles minefields the area after his mech's destruction, dealing Attack*%{n1}% Area of Effect damage to nearby enemies as a parting gift.",
+          "upgrades": [
+            200,
+            220,
+            240,
+            260,
+            280
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Nimble Soul",
+          "description": "Charles has always been gifted with lightning-fast reactions, granting a %{n1}% chance of reducing damage taken by 50%.",
+          "upgrades": [
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "unit": "% chance"
+        }
+      ]
+    },
+    "expedition_stats": [
+      82.06,
+      89.7,
+      97.33,
+      104.97,
+      112.61,
+      120.25,
+      133.99,
+      144.69,
+      155.38,
+      166.07,
+      176.76,
+      187.46,
+      206.7,
+      221.65,
+      236.63,
+      251.61,
+      266.56,
+      281.54,
+      308.49,
+      329.45,
+      350.38,
+      371.34,
+      392.3,
+      413.27,
+      451,
+      480.31,
+      509.66,
+      539.01,
+      568.36,
+      597.7,
+      650.52
+    ],
+    "expedition_skills": [
+      {
+        "name": "Intimidation",
+        "description": "The terrifying presence of the massive Angel of Justice on the battlefield reduces enemy Squad's Total Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_down",
+            "targets": [
+              "enemy_squad"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Iron Bodies",
+        "description": "Superior metal armor forging blunts the impact of conventional weapons, reducing Squad's Damage Taken by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_taken_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Great Justice",
+        "description": "The Angel of Justice comes outfitted with state-of-the-art battlefield medkits, increasing Squad's total Health by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Justice Fist",
+      "stats": {
+        "power": 722250,
+        "hero_attack": 1107,
+        "hero_defense": 1444,
+        "hero_health": 21667,
+        "escort_attack": 369,
+        "escort_defense": 481,
+        "escort_health": 7222,
+        "troop_lethality": 160.5,
+        "troop_health": 160.5
+      },
+      "conquest_skill": {
+        "name": "Mechanic",
+        "description": "Charles takes good care of Angel and restores a certain amount of health (%{n1}% of Max Health) when first under 50% Health while increasing Defense by %{n2}% until the end of battle. This skill can only be triggered once per battle.",
+        "trigger": "once_per_battle",
+        "effects": [
+          {
+            "label": "Heal Up",
+            "upgrades": [
+              15,
+              20,
+              25,
+              30,
+              35
+            ],
+            "unit": "%"
+          },
+          {
+            "label": "Defense Up",
+            "upgrades": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      "expedition_skill": {
+        "name": "Shock and Awe",
+        "description": "Charles knows how to make a roaring entrance worthy of the massive Angel of Justice mech, increasing Defender Squad's Health by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "wee-and-woo",
+    "name": "Wee & Woo",
+    "type": "Archer",
+    "generation": 7,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 8656,
+      "defense": 7126,
+      "health": 53446,
+      "skills": [
+        {
+          "name": "High Ground",
+          "description": "Wee & Woo follow the artillery principle of \"high ground, long shots\" to the letter, dealing Attack*%{n1}% Area of Effect damage.",
+          "upgrades": [
+            300,
+            330,
+            360,
+            390,
+            420
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Incendiaries",
+          "description": "Wee & Woo fire a special incendiary round from the Royal Foundry, dealing Attack*%{n1}% Area of Effect damage. The flaming crater in its wake also deals Attack*%{n2}% damage to nearby enemies every 0.5s for 2s.",
+          "upgrades": [
+            60,
+            66,
+            72,
+            78,
+            84
+          ],
+          "unit": "%",
+          "secondary": {
+            "label": "Crater Burn Damage",
+            "upgrades": [
+              17,
+              19,
+              21,
+              23,
+              25
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "name": "Frontal Support",
+          "description": "Article 30 of the artilleryman's code provides a role for non-essential personnel at the front when necessary, increasing Attack by %{n1}%.",
+          "upgrades": [
+            10,
+            14,
+            18,
+            22,
+            26
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      82.06,
+      89.7,
+      97.33,
+      104.97,
+      112.61,
+      120.25,
+      133.99,
+      144.69,
+      155.38,
+      166.07,
+      176.76,
+      187.46,
+      206.7,
+      221.65,
+      236.63,
+      251.61,
+      266.56,
+      281.54,
+      308.49,
+      329.45,
+      350.38,
+      371.34,
+      392.3,
+      413.27,
+      451,
+      480.31,
+      509.66,
+      539.01,
+      568.36,
+      597.7,
+      650.52
+    ],
+    "expedition_skills": [
+      {
+        "name": "Artillerymen",
+        "description": "The inclusion of the artillerymen has an overall helpful effect of increasing Squad's total Attack by %{n1}% and total Lethality by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Chain Shelling",
+        "description": "Wee & Woo's devastating back-to-back rounds tear shreds through the enemy lines, increasing Squad's Damage Dealt to Archer by %{n1}% and to Infantry by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "damage_up",
+            "targets": [
+              "enemy_archer"
+            ],
+            "upgrades": [
+              6,
+              12,
+              18,
+              24,
+              30
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "damage_up",
+            "targets": [
+              "enemy_infantry"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Boom Boom",
+        "description": "\"There's always someone in every cannon duo who can aim well.\" Wee & Woo's presence gives Squad's Attack a %{n1}% chance of dealing 50% extra damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Mortar",
+      "stats": {
+        "power": 722250,
+        "hero_attack": 1752,
+        "hero_defense": 1444,
+        "hero_health": 10833,
+        "escort_attack": 584,
+        "escort_defense": 481,
+        "escort_health": 3611,
+        "troop_lethality": 160.5,
+        "troop_health": 160.5
+      },
+      "conquest_skill": {
+        "name": "Zero Sympathy",
+        "description": "Truly, Wee & Woo's knowledge of modern ranged techniques has boosted morale. Wee & Woo also increase the Attack Speeds by %{n1}% for Heroes and Escorts for 5s.",
+        "upgrades": [
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Landmines",
+        "description": "Smart artillerymen always keep mines in reserve in case of unwelcome friends. Wee & Woo increase Defender Squad's Attack by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "diego",
+    "name": "Diego",
+    "type": "Infantry",
+    "generation": 8,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 6573,
+      "defense": 8568,
+      "health": 128538,
+      "skills": [
+        {
+          "name": "Undefendable",
+          "description": "Diego the swordmaster is an expert in the \"sword-shield\" technique, a physical barrier with protection equal to Attack*%{n1}%. The shield suffers damage before he does and lasts for 5s.",
+          "upgrades": [
+            220,
+            260,
+            300,
+            340,
+            380
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Blade Soul",
+          "description": "Diego's reputation on the battlefield precedes him, particularly amongst enemy heroes with the effect of reducing their Attack by %{n1}% while increasing his own (by %{n2}%*number of intimidated heroes) for 3s.",
+          "upgrades": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "unit": "%",
+          "secondary": {
+            "label": "Attack Up Coefficiency",
+            "upgrades": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "name": "Shadow Flicker",
+          "description": "A swordmaster knows how an enemy is going to act even before they do. Diego has a %{n1}% chance of dodging normal attacks with a %{n2}% chance of dealing a critical with his own attacks.",
+          "upgrades": [
+            3,
+            6,
+            9,
+            12,
+            15
+          ],
+          "unit": "% chance",
+          "secondary": {
+            "label": "Crit Rate",
+            "upgrades": [
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "unit": "%"
+          }
+        }
+      ]
+    },
+    "expedition_stats": [
+      98.47,
+      107.64,
+      116.8,
+      125.97,
+      135.13,
+      144.3,
+      160.79,
+      173.62,
+      186.45,
+      199.29,
+      212.12,
+      224.95,
+      248.04,
+      265.98,
+      283.95,
+      301.93,
+      319.87,
+      337.85,
+      370.18,
+      395.34,
+      420.45,
+      445.61,
+      470.76,
+      495.92,
+      541.2,
+      576.38,
+      611.59,
+      646.81,
+      682.03,
+      717.24,
+      780.62
+    ],
+    "expedition_skills": [
+      {
+        "name": "Defensive Guidance",
+        "description": "A good offense is a good defense. Diego increases total Squad's Defense by %{n1}% and total Health by %{n2}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              3,
+              6,
+              9,
+              12,
+              15
+            ],
+            "unit": "%"
+          },
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Piercing Aura",
+        "description": "Diego's pride in his craft is easily shared, granting Squad's Attack a 50% chance of dealing %{n1}% extra damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "all"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Cold Frost",
+        "description": "Even rank-and-file enemies cower in the face of Diego's awesome reputation, increasing total Squad's Lethality by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Meteor Blade",
+      "stats": {
+        "power": 868500,
+        "hero_attack": 1331,
+        "hero_defense": 1737,
+        "hero_health": 26055,
+        "escort_attack": 443,
+        "escort_defense": 579,
+        "escort_health": 8685,
+        "troop_lethality": 193,
+        "troop_health": 193
+      },
+      "conquest_skill": {
+        "name": "Doomblade",
+        "description": "Diego's meteor blade is a pathway to new abilities, granting extra shield protection equal to Attach*%{n1}% to \"Undefendable\" which reflects %{n2}% of damage received throughout.",
+        "upgrades": [
+          55,
+          65,
+          75,
+          85,
+          95
+        ],
+        "unit": "%",
+        "secondary": {
+          "label": "Damage Reflected",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      },
+      "expedition_skill": {
+        "name": "Extraordinary",
+        "description": "Diego is distrustful of elaborate defenses, and his basic approach actually increases Defender Squad's Defense by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "defense_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "liz",
+    "name": "Liz",
+    "type": "Cavalry",
+    "generation": 8,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 8568,
+      "defense": 8568,
+      "health": 85692,
+      "skills": [
+        {
+          "name": "Bubbletopia",
+          "description": "Liz flings a great gaseous bubble toward the enemy, disabling the target for 1.5s and dealing Attack*%{n1}% Area Damage to the target and nearby enemies.",
+          "upgrades": [
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Slow Medicine",
+          "description": "Liz launches an extremely special slowing concoction dealing Attack*%{n1}% damage to an enemy and reducing the Attack Speed of its surrounding enemies by 50% for 3s.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Quick Brew",
+          "description": "Liz drinks her own nimble potion, increasing her Attack Speed by %{n1}%.",
+          "upgrades": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      98.47,
+      107.64,
+      116.8,
+      125.97,
+      135.13,
+      144.3,
+      160.79,
+      173.62,
+      186.45,
+      199.29,
+      212.12,
+      224.95,
+      248.04,
+      265.98,
+      283.95,
+      301.93,
+      319.87,
+      337.85,
+      370.18,
+      395.34,
+      420.45,
+      445.61,
+      470.76,
+      495.92,
+      541.2,
+      576.38,
+      611.59,
+      646.81,
+      682.03,
+      717.24,
+      780.62
+    ],
+    "expedition_skills": [
+      {
+        "name": "Alloyed Agent",
+        "description": "\"My elixirs always work eventually. Just drink more!\" This enhanced brew has a %{n1}% chance of increasing total Squad's Lethality by 50% every turn.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "value_fixed": 50,
+            "proc_chance_upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Vitalis Potion",
+        "description": "Liz's powerful revitalizing mixture increases total Squad's Health by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "health_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Horsemaster",
+        "description": "Liz has cultivated an interest in horse feed, improvements to which gives Cavalry attacks a 50% chance of dealing %{n1}% extra damage.",
+        "category": "combat",
+        "trigger": {
+          "type": "proc",
+          "per_round": true
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "cavalry"
+            ],
+            "proc_chance_fixed": 50,
+            "upgrades": [
+              30,
+              60,
+              90,
+              120,
+              150
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Midas Staff",
+      "stats": {
+        "power": 868500,
+        "hero_attack": 1737,
+        "hero_defense": 1737,
+        "hero_health": 17370,
+        "escort_attack": 579,
+        "escort_defense": 579,
+        "escort_health": 5790,
+        "troop_lethality": 193,
+        "troop_health": 193
+      },
+      "conquest_skill": {
+        "name": "Bubble Splash",
+        "description": "Liz has improved bubble reactivity, increasing her Attack by %{n1}%. Bubbletopia now deals Attack*%{n2}% splash damage to nearby enemies when the control effect ends.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "unit": "%",
+        "secondary": {
+          "label": "Splash Damage",
+          "upgrades": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unit": "%"
+        }
+      },
+      "expedition_skill": {
+        "name": "Power Mix",
+        "description": "Liz uses Power Mix to increase L-MAO factor activity thus improving fighting spirit, increasing Defender Squad's Lethality by %{n1}%.",
+        "trigger": {
+          "type": "passive",
+          "context": "defender"
+        },
+        "effects": [
+          {
+            "type": "lethality_up",
+            "targets": [
+              "all"
+            ],
+            "context": "defender_only",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "luna",
+    "name": "Luna",
+    "type": "Archer",
+    "generation": 8,
+    "rarity": "Mythic",
+    "conquest": {
+      "attack": 10410,
+      "defense": 8568,
+      "health": 64268,
+      "skills": [
+        {
+          "name": "Starfall",
+          "description": "Luna channels the stars of heaven against a wicked enemy, dealing Attack*%{n1}% damage to enemies within range and stunning them for 1.5s.",
+          "upgrades": [
+            220,
+            240,
+            260,
+            280,
+            300
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "Arrow Storm",
+          "description": "Luna looses a particularly brutal arrow against an enemy, dealing Attack*%{n1}% damage to enemies within range.",
+          "upgrades": [
+            100,
+            110,
+            120,
+            130,
+            140
+          ],
+          "unit": "%"
+        },
+        {
+          "name": "One Hunt",
+          "description": "Luna's career exterminating the \"disciples of evil\" has done wonders for her skills, increasing her Attack by %{n1}% for each enemy defeated (max 15 stacks).",
+          "upgrades": [
+            0.5,
+            1,
+            1.5,
+            2,
+            2.5
+          ],
+          "unit": "%"
+        }
+      ]
+    },
+    "expedition_stats": [
+      98.47,
+      107.64,
+      116.8,
+      125.97,
+      135.13,
+      144.3,
+      160.79,
+      173.62,
+      186.45,
+      199.29,
+      212.12,
+      224.95,
+      248.04,
+      265.98,
+      283.95,
+      301.93,
+      319.87,
+      337.85,
+      370.18,
+      395.34,
+      420.45,
+      445.61,
+      470.76,
+      495.92,
+      541.2,
+      576.38,
+      611.59,
+      646.81,
+      682.03,
+      717.24,
+      780.62
+    ],
+    "expedition_skills": [
+      {
+        "name": "Driving Light",
+        "description": "Luna's lunar light drives away wickedness, increasing total Squad's Attack by %{n1}%.",
+        "category": "combat",
+        "trigger": {
+          "type": "passive"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Woodland Vengeance",
+        "description": "Luna's thirst for vengeance is a snare of ill-fortune against enemies, reducing enemy Squad's Attack by %{n1}% for 1 turn every 2 turns.",
+        "category": "combat",
+        "trigger": {
+          "type": "periodic",
+          "every_turns": 2,
+          "duration_turns": 1
+        },
+        "effects": [
+          {
+            "type": "enemy_attack_down",
+            "targets": [
+              "all"
+            ],
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Arrowflash",
+        "description": "Improvements in arrowheads have made their trajectory much less predictable, granting our archers an extra %{n1}% damage to the target with each attack.",
+        "category": "combat",
+        "trigger": {
+          "type": "on_attack"
+        },
+        "effects": [
+          {
+            "type": "extra_damage_up",
+            "targets": [
+              "archer"
+            ],
+            "upgrades": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "exclusive_gear": {
+      "name": "Envoy of Ancients",
+      "stats": {
+        "power": 868500,
+        "hero_attack": 2107,
+        "hero_defense": 1737,
+        "hero_health": 13027,
+        "escort_attack": 702,
+        "escort_defense": 579,
+        "escort_health": 4342,
+        "troop_lethality": 193,
+        "troop_health": 193
+      },
+      "conquest_skill": {
+        "name": "Stars' Glory",
+        "description": "The crashing wrath of stars summoned in time of need can be used to draw enemy fire. The resulting spirit has %{n1}% of Luna's initial Health and exists for 5s.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "unit": "%"
+      },
+      "expedition_skill": {
+        "name": "Moonlit Splendor",
+        "description": "The blessed bow of the ancients is a sure sign of Luna's forthcoming victory, increasing her Rally Squad's Attack by %{n1}% when initiating a rally.",
+        "trigger": {
+          "type": "passive",
+          "context": "rally"
+        },
+        "effects": [
+          {
+            "type": "attack_up",
+            "targets": [
+              "all"
+            ],
+            "context": "rally_initiator",
+            "upgrades": [
+              5,
+              7.5,
+              10,
+              12.5,
+              15
+            ],
+            "unit": "%"
+          }
+        ]
+      }
+    }
+  }
+]

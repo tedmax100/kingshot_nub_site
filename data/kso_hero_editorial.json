@@ -1,0 +1,964 @@
+[
+  {
+    "name": "Olive",
+    "one_line_strategy": "Boosts your food production and clear early conquest levels",
+    "flavor_text": "Her reign of terror in the arena was brief. Her shift at the mill never ends.",
+    "youtube_link": "https://youtu.be/QLzHh5yHUh0",
+    "strategic_summary": "Olive is an archer hero in Kingshot who serves a very specific early-game purpose before gradually transitioning into a permanent economy specialist. On the Expedition side, Olive is one of the most valuable heroes new players can acquire because both of her skills revolve around increasing food acquisition. Green Thumb boosts the amount of bread gathered for your city whenever Olive is present or not, while Forager's Luck increases the amount of food collected from mill resource tiles when she is physically included in a gathering march. This makes Olive an excellent long-term utility hero that continues providing economic value long after she leaves your combat roster (which will likely only be brief).\n\nBecause food is one of the earliest bottlenecks for city progression, Olive can significantly accelerate account growth for new players who consistently utilize her gathering bonuses. Do not attempt to use her on Bear Hunt as either a leader or joiner as her growth abilities will take up valuable slots that could go to other heroes with combat abilities.\n\nIn Conquest and Arena, Olive is surprisingly effective during the opening weeks of a kingdom thanks to her powerful Rain of Arrows ability, which provides one of the earliest area-of-effect attacks available in Kingshot. The skill can eliminate multiple escort troops at once and, when paired with her secondary damage buff, allows her to dominate early tactical battles and help players progress quickly through Conquest stages. However, her effectiveness drops off rapidly as Epic heroes become more accessible and eclipse her in both stats and abilities. Olive's skill multipliers primarily compensate for her lower base stats, but never elevate her beyond higher-rarity alternative heroes.\n\nExpect purple heroes like Diana to quickly surpass her in both hero attack and escort attack while also gaining access to stronger abilities. As a result, players can safely invest a few Conquest skill books into Olive for an early-game advantage to rapidly advance in Conquest stages (which increases account income). However, players should plan to transition her out of their combat team as soon as stronger Epic heroes become available, preserving her long-term role as a dedicated gathering specialist instead of a permanent combat hero.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Growth hero whose main role is to increase Bread production and gathering",
+      "Can help you make early gains in Conquest mode during the first week of a new Kingdom due to AoE ability",
+      "Quickly outclassed in combat, but long-term economic benefit",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 3
+    },
+    "has_data": true
+  },
+  {
+    "name": "Forrest",
+    "one_line_strategy": "Boosts your wood production and does little else.",
+    "flavor_text": "His axe gathered more wood than victories.",
+    "youtube_link": "https://youtu.be/QLzHh5yHUh0",
+    "strategic_summary": "Forrest is an infantry hero in Kingshot whose primary value comes from resource production rather than combat effectiveness. On the Expedition side, Forrest mirrors other growth heroes' economy-focused design by specializing in wood collection. Woodland Inheritor increases the amount of wood your city gains whether or not he is present, while Master Woodcutter improves gathering speed from mill resource tiles when he is included in a gathering march. Although these abilities will not directly impact your battlefield performance, they provide meaningful long-term account progression by accelerating one of the game's core resources.\n\nBecause wood is required for countless building upgrades and technology investments, Forrest remains a useful support hero throughout the life of an account, even if he never enters your combat roster. Players focused on efficient city growth should consistently utilize him for gathering whenever possible.\n\nIn Conquest and Arena modes, Forrest struggles to establish a meaningful role. His kit consists of Axe Whirl, an area-of-effect attack, and Razor Sharp, a passive damage increase that both push him toward an offensive playstyle. Unfortunately, this directly conflicts with the stats given to infantry heroes in Kingshot. The stat distribution creates a primary role for infantry to absorb damage and survive long enough for backline damage dealers to win the fight. Because Forrest must stand near opposing units to utilize his attacks, he frequently exposes himself to significant incoming damage without possessing the durability necessary to stay alive.\n\nAs a lower-rarity hero, his offensive multipliers are simply not strong enough to justify this high-risk approach, making him difficult to recommend even during the early game. While players may briefly experiment with him during their first few days, Forrest is ultimately best viewed as a dedicated gathering hero whose impressive beard contributes more to city development than battlefield victories.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Growth hero whose main role is to increase Wood production and gathering",
+      "Never finds a suitable role in Conquest/Arena mode due to mismatch of skills with already uncompetitive stats",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    },
+    "has_data": true
+  },
+  {
+    "name": "Edwin",
+    "one_line_strategy": "Boosts your stone production and does little else.",
+    "flavor_text": "He could build a kingdom from stone. He was never asked to defend it.",
+    "youtube_link": "https://youtu.be/QLzHh5yHUh0",
+    "strategic_summary": "The main function of Edwin is in Expedition mode, where he is strictly categorized by Kingshot as a growth hero providing permanent buffs to accelerate your city’s resource tempo. His expedition skills, Demolitions Expert and Stone Mining, are dedicated to increasing quarry mining output at home and boosting stone gathering speed in the wilderness. While these abilities are essential for bypassing the stone bottlenecks that often set back account progression, Edwin offers effectively zero combat utility for wilderness rallies or major events like Bear Hunt.\n\nStrategic players should prioritize building Edwin’s star level to at least 4 stars to maximize stone acquisition, but they should avoid using him in active expedition combat marches in favor of heroes that provide actual combat skills and higher bonuses to troop stats.\n\nFor Conquest and Arena mode, Edwin is a suboptimal cavalry class hero, and most players should avoid including him in their tactical formations. Despite having access to an AoE attack with Shrapnel Load and a stun ability with Detonate, his overall hero design is a mismatch for his rarity. His area damage is outclassed by other blue heroes like Olive, and his stun is too inconsistent at low levels to meaningfully change the outcome of a battle.\n\nBecause Edwin lacks the base stats to effectively deal damage while surviving the heat of tactical combat, he has no real place in a competitive lineup, even in the early game. Savvy governors should save their conquest skill books for better heroes and only invest in Edwin's tactical skills once they have sufficient resources to max him out for completion's sake.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Growth hero whose main role is to increase Stone production and gathering",
+      "Never finds a suitable role in Conquest/Arena mode due to mismatch of skills with already uncompetitive stats",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    },
+    "has_data": true
+  },
+  {
+    "name": "Seth",
+    "one_line_strategy": "Boosts your iron production and helpful as a second tank in early game Arena and Conquest",
+    "flavor_text": "When Howard fell, the Kingdom remembered Seth existed.",
+    "youtube_link": "https://youtu.be/QLzHh5yHUh0",
+    "strategic_summary": "The main function of Seth is in Expedition mode, where he is strictly categorized by Kingshot as a growth hero, providing permanent buffs that accelerate your city’s resource tempo. His expedition skills, Burnished Iron and Craftsmanship, are dedicated to increasing iron mining output at home (whether or not he is present) and boosting iron gathering speed in the wilderness (where he must be present to take advantage).\n\nWhile these abilities are essential for bypassing iron bottlenecks and increasing your account's efficiency, Seth offers zero combat utility for wilderness rallies or major events like Bear Hunt. Strategic players should build Seth’s star level to at least 4 stars to maximize iron acquisition but should ideally avoid using him in expedition combat marches in favor of heroes that provide actual combat skills and higher bonuses to troop stats.\n\nFor Conquest and Arena mode, Seth is an acceptable starting infantry class hero for new and free-to-play Kingshot players looking to advance during the first 40 to 50 days of a server. Despite being a blue rarity hero, Seth excels as a durable frontline tank whose Armor Enhancement skill significantly reduces incoming damage, ensuring your backline damage dealers have the uptime needed to win tactical battles. His main AoE attack provides decent damage, but it won't be enough to clear the opposing field.\n\nStill his overall hero design makes him a superior choice for 2nd slot tank in early-game formations, potentially even compared to heroes like Gordon, as Seth possesses a naturally larger health pool. This makes him a high-priority investment for players who are not heavy spenders but need a second tank option in the early days of playing to back up Howard. Eventually, free-to-play players will want to replace him with Zoe in Generation 2.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Growth hero whose main role is to increase Iron production and gathering",
+      "Surprisingly effective as a 2nd tank in early-game Conquest for free-to-play players",
+      "Eventually outclassed in combat even for free-to-play in Generation 2, but maintains long-term economic benefit",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Diana",
+    "one_line_strategy": "Saves stamina, speeds up marches, and can help with early game conquest",
+    "flavor_text": "The kingdom's greatest weapon was a travel agent.",
+    "youtube_link": "https://youtu.be/s9rLOjV291g",
+    "strategic_summary": "The main function of Diana is in Expedition mode, where she is arguably the most mandatory growth hero for new Kingshot players due to her ability to significantly accelerate account progression. Her expedition skills, Iron Constitution and Quick Paced, are dedicated to reducing the stamina cost of wilderness attacks and rallies by up to 20% and doubling march speed.\n\nThese unique abilities allow governors to convert stamina into a higher volume of resources, shards, and gear materials, making her essential for stamina-intensive events like Cesares Fury and Beast Slay event. However, it is important to note that Diana provides lower troop attack and defense bonuses compared to other purple heroes and offers zero actual combat utility for troop performance. Strategic players should build Diana’s star level immediately to maximize stamina efficiency but should replace her in combat-focused marches, such as Bear Hunt, in favor of heroes like Chenko or Yeonwoo who provide offensive troop buffs.\n\nFor Conquest and Arena mode, Diana is an excellent starting archer class hero whose early-game viability is primarily driven by the extreme accessibility of her shards. Her signature AoE skill, Incendiary Arrows, is effective at clearing out opposing escort troops, though players must navigate its frustratingly long cast time and poor targeting logic, which can result in wasted attacks on lone targets.\n\nBecause her shards are easily farmed through the Desert Trial event, she will often possess superior stats in the first 50 to 60 days of a server compared to other epic heroes who may still be at lower star levels. This makes her a high-priority investment for early tactical formations, where she is best positioned in the \"back left\" safety slot to maximize her uptime. Over time, however, she is typically outclassed by Quinn for single-target burst damage or Yeonwoo for more reliable area damage once their star levels catch up.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Unique Expedition hero that reduces stamina cost of solo marches and increases march speed to PvE targets",
+      "Easy to farm hero shards from Desert Trial event",
+      "Effective AoE damage dealer in early-game Conquest and Arena",
+      "Can be eclipsed by Yeonwoo in arena when harder-to-build Yeonwoo \"catches up\" to Diana in stars",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Quinn",
+    "one_line_strategy": "Most F2P-friendly early game combat archer with high single-target burst damage in Arena",
+    "flavor_text": "His battle plans rarely involved a second target.",
+    "youtube_link": "https://youtu.be/s9rLOjV291g",
+    "strategic_summary": "The character design of Quinn suggests a high-damage Kingshot archer specialist, but in Expedition mode his skill kit is actually somewhat balanced by a defensive skill placement. His first position skill, Sixth Sense, provides army-wide damage reduction, which is the ability he contributes as a rally joiner. While useful for survivability, it is less effective than the 25% health bonus provided by Gordon, another starter purple hero. The defensive nature of this first ability also makes him a poor Bear Hunt joiner hero. \n\nHowever, Quinn excels in solo wilderness marches and solo expeditions thanks to his secondary skill, Precision Shot, which offers a massive 50% chance for troops to deal 50% extra damage. This makes him the only purple archer hero with 2 combat abilities in expedition mode. He also comes with a superior 140.11% base archer troop attack and defense bonus when at max star level, which is higher than Diana. This carves out a role for Quinn as the best easily-farmable archer hero for Kingshot players who are unable to afford the resources needed to invest in Saul during generation 1 or don't want to invest in Saul for combat due to Marlin's arrival in Generation 2.\n\nFor Conquest and Arena mode, Quinn lives up to his character design as a top-priority glass cannon damage dealer designed to delete high-threat opposing targets with surgical precision. His signature ability, Headshot, boasts one of the highest damage multipliers in the game and is specifically designed to burn down a single opposing hero before they can cycle their ultimate abilities. He further boosts his steady damage output through Quick Shot, which grants a 30% attack speed increase, and Natural Selection, which provides a flat 30% damage buff to every attack.\n\nWhile he is often rotated with area-of-effect heroes like Diana or Yeonwoo depending on the opposing formation, Quinn is the superior choice whenever a battle requires a high-upside burst to neutralize a specific opposing threat. Because of this unique role in early game conquest, he remains a staple in tactical hero formations throughout Generation 1.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Only F2P-friendly archer hero (arguably besides Saul) with 2 combat expedition abilities",
+      "If F2P, expect to use him in solo marches and rally leading until later generations, ideally replacing him with Marlin",
+      "Good PvP Joiner ability, but frequently overrated",
+      "Best source of single-target burst damage in early game Conquest and Arena",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Chenko",
+    "one_line_strategy": "The must have joiner hero for any alliance content",
+    "flavor_text": "The difference between a bad Bear Hunt and a good Bear Hunt is approximately four Chenkos.",
+    "youtube_link": "https://youtu.be/s9rLOjV291g",
+    "strategic_summary": "Chenko is a mandatory Cavalry hero in Kingshot for Expedition mode and is widely considered a staple for every alliance member due to her elite rally-joining capabilities. Her primary expedition skill, Stand of Arms, provides a massive 25% army-wide lethality buff that is essential for maximizing damage in competitive events like Bear Hunt and when trying to dislodge tough garrison defenses.\n\nThis lethality bonus stacks additively when multiple players join a rally with Chenko or Yeonwoo, and multiplicatively with other skills like Amane's Tri-Phalanx, allowing alliances to achieve significant damage scaling through coordination. While she also offers army-wide damage reduction through her secondary skill, Shield Wall, her primary value lies in her ability to push an alliance's offensive output far beyond its base stats as a joiner, making her a high-priority build for any player focused on maximizing alliance event income.\n\nFor Conquest and Arena mode, Chenko serves as a powerful area-of-effect (AoE) damage dealer, though she requires precise positioning to be truly effective. Her signature ability, Burst Fire, unleashes a multi-hit attack in a cone-shaped arc that can clear grouped opponents, but it is notorious for targeting lone units or firing away from the main battle if not properly managed in your formation. She further enhances her tactical damage with Weapon Upgrade, a passive bonus that significantly boosts her base attack stat.\n\nWhile she may have lower base attack stats than archer heroes like Quinn, her reliable AoE damage and easily farmed shards make her a solid top-priority choice for tactical formations until she is eventually outclassed by later generation arena powerhouses like Marlin or Margot.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Amazing joiner ability for Bear Hunt and increasing damage output of rallies in general",
+      "Effective in early game Conquest and Arena, especially for free-to-play players",
+      "Conquest signature ability area of effect can be finicky and not always target opponent optimally",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 3,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Howard",
+    "one_line_strategy": "Ubiquitous early game F2P infantry hero for expedition and arena",
+    "flavor_text": "His job description was brief: survive.",
+    "youtube_link": "https://youtu.be/s9rLOjV291g",
+    "strategic_summary": "Howard is a foundational infantry hero for Expedition mode, primarily serving as a defensive specialist for your Kingshot army. His priority expedition skill, Defender’s Edge, provides a consistent army-wide 20% damage reduction, which makes him a decent early game choice for the first hero slot when joining defensive rallies or conducting solo wilderness marches. While he is often the best infantry option for free-to-play rally leaders during the early game, his damage reduction is to be considered secondary to Gordon’s health-improving bonus in highly coordinated alliance garrisons.\n\nThis is confirmed by more recent research and testing of Kingshot's combat formula which has shown that 20% bonus is treated the same way as Gordon's 25% bonus, making it provably inferior. Nevertheless, Howard is still considered a mandatory build for being the best free-to-play infantry available at the game start and for adding some degree of versatility in protecting your troops from significant losses during Castle Battles and Kingdom versus Kingdom events as a joiner, until more hero options arrive later in the game.\n\nFor Conquest and Arena mode, Howard is widely regarded as the premier purple rarity infantry hero due to his elite damage mitigation and crowd control capabilities. His signature ability, Shielded Strike, deals area damage and provides a crucial knockback effect that physically displaces the opposing front line, briefly interrupting their attacks and increasing Howard’s own uptime as a tank. He further empowers the entire team through Joint Defense, which is the only passive stat buff among purple heroes that increases the defense of every hero on your field.\n\nBecause he excels at the most important function of an infantry hero, which is keeping your backline damage dealers alive, Howard remains a staple in tactical formations for most players until at least the arrival of Generation 3 heroes.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Early game Conquest core hero, among free-to-play and spenders",
+      "Remains Conquest-relevant for many players for multiple generations due to limited F2P-accessible infantry",
+      "Good PvP Joiner ability, but frequently overrated",
+      "Will be your main infantry rally hero until replaced by Gen 2 Zoe if you are free-to-play",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Gordon",
+    "one_line_strategy": "Joiner hero for alliance PvP content (especially Garrisons) and potential second tank in early game Arena",
+    "flavor_text": "Every great defense begins with a balanced meal.",
+    "youtube_link": "https://youtu.be/s9rLOjV291g",
+    "strategic_summary": "Gordon is billed as a premier Kingshot defensive specialist for Expedition mode (although under-the-hood, the game rewards offense and defense symmetrically in battles). He is widely recognized for providing the single best early-game defensive buff available to free-to-play players. His priority expedition skill, Super Nutrients, grants a massive 25% army-wide health increase that is essential for holding key PvP targets like castles, outposts, and sanctuaries. This ability is superior to the 20% damage reduction skills we see from heroes like Howard or Quinn, allowing a well-coordinated alliance to achieve incredible survivability by sending multiple Gordons in the lead joiner position.\n\nResults improve as later hero generations bring additional 25%-equivalent defensive bonuses with different skillcodes that have a multiplicative effect. Governors should prioritize building Gordon's star level to at least four stars to unlock the max level of this skill, ensuring they can contribute to the defensive formations required by their alliance for Castle Battle and Kingdom versus Kingdom success.\n\nFor Conquest and Arena mode, Gordon is a situational support tank who offers the unique utility of being the only hero with a healing ability available at the game's start. His signature skill, BBQ Feast, provides a team-wide heal and a minor attack buff, while his passive skills, Culinary Chaos and Emergency Snack, offer personal damage reduction and self-healing over time. However, Gordon often struggles on the front line because he possesses a smaller health pool than infantry, even falling behind a maxed-out blue hero like Seth. This often causes him to fall before his slow-triggering heals can activate.\n\nTo maximize his effectiveness, Gordon is best positioned on the backline as a support character or used as a \"third tank\" in specialized formations where he can buy enough time for your main damage dealers to cycle their area-of-effect abilities.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Fantastic 25% Health increase joiner ability for PvP content that outperforms 20% damage reduction abilities",
+      "Can be effective in early-game Conquest and Arena, but cavalry stats mean he falls too quickly for his slow heal to trigger",
+      "Best played in Conquest/Arena as \"third tank\" or \"support tank\" in back row",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    },
+    "has_data": true
+  },
+  {
+    "name": "Fahd",
+    "one_line_strategy": "Build him for his unique joiner hero ability for PvP which keeps him relevant in later generations.",
+    "flavor_text": "His opponent never noticed him, but the math did.",
+    "youtube_link": "https://youtu.be/0ZD2r4o4N7k",
+    "strategic_summary": "Fahd is underwhelming in Kingshot's Expedition mode overall, but comes with a saving grace. His first position skill, Desert Eclipse, provides a guaranteed 20% reduction to opponents' damage dealt. While this is statistically inferior to the 25% stat-boosting benefits provided by Gordon due to how the combat formula works, this is a very uncommon skill code which increases its likelihood of having a multiplicative relationship with other skills in a large rally, thus increasing the overall effective multiplier for alliances that coordinate joiners well. His Pathfinder skill, which increases march speed strictly for solo wilderness marches, has limited utility.\n\nThere are very few uses for this beyond minor quality of life improvements for free-to-play players who are not buying the monthly card with auto-march bonuses. Frequently, this ability will be used when coupled with Diana in the archer slot of the march in order for her to return quicker for subsequent use of her stamina saving ability. This has some practical use cases when trying to score points quickly in e.g. a Beast Slay event or Alliance Brawl, but it is not enough to make him a priority to build before other early-game heroes.\n\nFor Conquest and Arena mode, Fahd is a relatively weak choice among the purple rarity roster. His signature ability, Sandstorm, attempts to debuff the entire opposing field by reducing attack, but its effectiveness is crippled by a mere 2-second uptime and a slow 7-second initial cast delay, which falls after most opponents have launched their initial signature abilities. While his second ability offers a significant 35% area attack buff, most of your damage dealers will have already cycled their signature moves before it triggers and they might not be in the effect range anyway. Furthermore, his third skill provides a personal attack speed increase that clashes with his intended role as a team-wide support character and limited attack stat.\n\nGovernors are advised to avoid including Fahd in tactical formations in favor of heroes with higher uptime and more consistent impact, only investing in his Conquest skills for completionist purposes once all other primary purple heroes are maxed.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Unique joiner skill code for PvP rally situations which is his primary use in game",
+      "Some limited utility in speeding up Diana marches for better cycle time of stamina saving skill",
+      "Skill kit not competitive for Conquest and Arena, even during early days of the game",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 2
+    },
+    "has_data": true
+  },
+  {
+    "name": "Amane",
+    "one_line_strategy": "A growth hero whose best ability is actually a combat skill",
+    "flavor_text": "The Kingdom had her working at the Infirmary until the day the Bear arrived.",
+    "youtube_link": "https://youtu.be/0ZD2r4o4N7k",
+    "strategic_summary": "Amane’s primary function is in Expedition mode, where she is categorized by Kingshot as a growth hero designed to accelerate your city's recovery and account tech. Her signature growth skill, Exorcism, provides an additive 50% boost to troop healing speed, which is valuable for sustaining your army during high-intensity PvP combat. That said, it is probably the least valuable of the Generation 1 hero growth abilities given the variety of ways you can improve troop healing speed and it's limited impact on building your account tempo. However, her primary expedition skill, Tri-Phalanx, offers a 25% army-wide attack buff.\n\nGiven what we now know about the damage formula, this is an equivalently valuable ability as the 25% lethality bonus provided by Chenko or Yeonwoo. In fact, it has a multiplicative relationship in enhancing damage whereas simply stacking lethality bonuses on their own is only additive. This means strategic players can mix and match her ability with the other joiner heroes to maximize damage in Bear Hunt. This gives her long-term usefulness not only in Bear Hunt, but also in supporting attacking rallies in Castle Battle that try to dislodge opponents from the garrison.\n\nFor Conquest and Arena mode, Amane is a lower-priority archer hero who struggles to find a meaningful place in most tactical formations. Her signature ability, Sakura Blossom, attempts to serve a support role by providing a small attack and attack speed buff to all allies, but its frustrating 7-second cast time often delays the benefit until after the most decisive ultimate abilities have already fired.\n\nWhile her Divine Melody passive allows her to scale her personal attack speed as a battle progresses, she ultimately lacks the burst potential of single-target specialists like Quinn or the impact of area-of-effect damage dealers like Diana and Yeonwoo to make good use of it. Consequently, governors should focus their Conquest skill books on more influential damage dealers, only investing in Amane once their primary hero roster is fully established.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Global bonus to Infirmary Healing Speed is welcome, but lower priority than some other starter hero growth abilities",
+      "25% attack joiner skill makes her an amazing Bear Hunt joiner and rally joiner",
+      "Mix and match her 25% attack bonus with Chenko or Yeonwoo's 25% lethality joiner abilities to optimize rally damage output",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 3
+    },
+    "has_data": true
+  },
+  {
+    "name": "Yeonwoo",
+    "one_line_strategy": "Amazing research-boosting growth skill, Bear Hunt joiner ability, and early arena AoE dealer in one package",
+    "flavor_text": "Finally there was proof that free-to-play players get nice things... occasionally...",
+    "youtube_link": "https://youtu.be/0ZD2r4o4N7k",
+    "strategic_summary": "The main function of Yeonwoo is in Expedition mode, where she is categorized by Kingshot as an elite growth hero, providing an essential permanent buff to accelerate your account’s tech research speed by up to 15% (additive) with Well-Traveled. As if that wasn't enough, her primary expedition skill, On Guard, grants a massive 25% army-wide lethality buff, which identical to Chenko’s first skill. This makes her an absolute staple for any alliance member to build, as she is one of the few heroes who can provide this lethality boost in rallies to increase damage during Bear Hunt as well as offensive PvP content. All of this is available in a free-to-play farmable hero.\n\nStrategic players should prioritize Yeonwoo with their epic general shards to reach at least 4 stars to max her abilities, especially since she requires 30 fewer shards to unlock than Chenko while providing more total utility. She will lose out to Chenko is solo march combat, however, since Chenko has 2 combat skills to Yeonwoo's single combat skill.\n\nFor Conquest and Arena mode, Yeonwoo is a premier archer class hero who excels as a powerful area-of-effect (AoE) damage dealer, acting as a superior choice to Diana for clearing out opposing fields when her star level is fully built. Her signature ability, Petalbloom, utilizes a multi-phase sequence that delivers two single-target strikes followed by a significant 210% AoE blast that reliably wipes out opposing escort troops. She further enhances her tactical performance with a passive 24% attack buff, allowing her to outclass just about every other starter purple hero in field-wide damage dealing potential.\n\nBecause players will naturally prioritize her development for research and lethality benefits, she often reaches competitive power levels faster than other Conquest damage dealers as well. Savvy players should position her in the backline to maximize her uptime and ability cycles, where she will remain a cornerstone of free-to-play tactical formations through at least the first few generations of heroes.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Amazing 15% (additive) boost to Research Speed is an early game priority",
+      "Priority expedition skill that adds 25% lethality is amazing for Joining Bear Hunt and PvP rallies",
+      "Mix and match her 25% lethality bonus with Amane's 25% attack joiner ability",
+      "AoE damage dealer in early game Conquest/Arena for free-to-play players",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Jabel",
+    "one_line_strategy": "Everyone's favorite early game cavalry, and the only true F2P mythic hero in Generation 1",
+    "flavor_text": "She was not overpowered. She was just earliest to battle",
+    "youtube_link": "https://youtu.be/_2z2X3FgIYk",
+    "strategic_summary": "Jabel is Kingshot's foundational cavalry hero for Expedition mode and is widely considered the best-in-slot choice for players at the game's launch due to the extreme accessibility of her shards via intel missions and recruitment plus lack of other mythic cavalry heroes. Her priority expedition skill, Rally Flag, provides a 40% chance to reduce damage taken by 50%, which is a solid defensive utility for rallies in theory. However, because this is a percentage-based chance skill, it does not stack if multiple alliance members send Jabel as a joiner, making her strategically inferior to health-stacking heroes like Gordon for coordinated defensive garrisons.\n\nWhere Jabel truly shines is as an early game rally leader, utilizing three combat skills, including Hero’s Domain (a 50% chance for 50% extra damage) and Youthful Rage (a massive 25% lethality bonus) to maximize damage output. While her exclusive gear provides a defensive lethality bonus which is multiplicative, most low-spending players should be careful not to over-invest in her widgets as they likely won't be leading garrison defense anyway. She remains viable through multiple hero generations due to her ease of building to full strength compared to Hilde and Generation 2 and the slow acquisition rate of shards from Petra in Generation 3.\n\nFor Conquest and Arena mode, Jabel is a premier damage dealer and crowd control specialist who remains a staple in top-tier formations through the first three generations of hero releases. This, coupled with her ease of building for free-to-play players makes her a \"must-build\" hero for everyone. Her signature ability, Gallant Throw, delivers significant area-of-effect (AoE) damage across the battlefield and includes a crowd control component that can effectively disrupt opposing formations. She further contributes steady pressure through Brave the Storm, which is not a passive buff but rather a specialized auto-attack with a built-in damage boost and its own unique cooldown.\n\nTo maximize her effectiveness, Jabel is best positioned where she can avoid becoming the primary target of the opponent's damage focus so she can trigger her attacks in peace. If you already have another hero on the back left slot, she will benefit from her third skill, Persistence, which increases her attack speed by 60% when her health is below 50%. Do not intentionally position her to take damage for this, since her signature AoE is where most of her impact will come from, and it is not worth the risk of losing her early int he match. Her strong offensive kit, combined with high mythic-tier base stats, secures her place in competitive Arena meta teams alongside other early game powerhouses like Amadeus and Marlin.",
+    "acquisition_source": "Farmable",
+    "key_details": [
+      "Best early game cavalry for both free-to-play players and spenders",
+      "Excels in defensive garrison situations but also used for offense during in Generation 1",
+      "Caution using her as a joiner hero due to lack of stacking with similarly coded % chance skills",
+      "Great source of AoE damage during early game Conquest and Arena",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Saul",
+    "one_line_strategy": "Somewhat F2P-friendly early game growth hero with a surprising resurgence in Generation 4",
+    "flavor_text": "Despite all the odds, he somehow delivered every project on time and under budget.",
+    "youtube_link": "https://youtu.be/_2z2X3FgIYk",
+    "strategic_summary": "The main function of Saul is in Expedition mode, where he is strictly categorized by Kingshot as a growth hero, providing an essential permanent account-wide reduction of up to 15% construction time and cost that accelerates your account’s tempo. This is tied to the ability Resourceful, which is one of the best growth skills in the game for early players. This skill pays massive compounding dividends as it allows you to build your town quicker to unlock additional growth bonuses. This makes it a priority to build Saul to at least two or three stars early on to unlock higher levels of his ability. The value of this skill does slightly diminish in the later game where you are more likely to be bottlenecked by Truegold/Tempered Truegold (which is not reduced by his skill) than time to build. However, you will have plenty of time to reap the benefits before that happens, and even then, his skill is still useful.\n\nWhile he offers a solid 25% lethality bonus via Position Battler, its placement in the third skill slot means he cannot contribute it as a rally joiner to early game Bear Hunts. Fortunately, his actual joiner skill, Taskforce Training, is incredibly useful in PvP settings since it splits two different skill codes to increase their multiplicative relationships with other present hero abilities. Most players should avoid investing many rare widgets into Saul’s exclusive gear, as Generation 1 is short and he begins to be outclassed on offense in Generation 2 and on defense in Generation 3. The notable exception to this investment advice is top-tier spending players who want to maximize his combat ability in Generation 1 and/or look forward to his renewed use in the 60/40 Garrison lead team in Generations 4 through 6.\n\nFor Conquest and Arena mode, Saul is a fantastic archer for early-game players willing to invest in building him. He boasts the highest base attack stat of all heroes available at the game's launch. His kit is designed for steady damage output and disruption, led by his signature Rapid Fire ability which deals area damage and provides a crucial stun to interrupt opposing heroes. He further boosts his impact with Superior Techniques, granting a 30% attack speed increase that allows him to burn through opposing front lines quickly. While his Final Prayer skill significantly increases his personal defense when his health is low, his small health pool usually makes him a poor choice for a primary tank, and he is typically best positioned on the backline to maximize his uptime.\n\nIn some very specialized early-game formations, Saul can occasionally be used in the front row, but his fundamental role is a damage dealer who will most likely be replaced by Marlin in Generation 2.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Best starting archer for Expedition mode, but F2P players won't have time to fully build from gems",
+      "Amazing growth ability that reduces construction time and cost",
+      "Good mixed skill code joiner ability",
+      "Renewed use in Gen 4 through 6 as 60/40 meta becomes more viable",
+      "Part of top tier Gen 1 Conquest and Arena teams, but gets edged out in Gen 2",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    },
+    "has_data": true
+  },
+  {
+    "name": "Helga",
+    "one_line_strategy": "Short-term pay-to-win hero with minor enduring value due to global troop stat bonus and second best in slot infantry Bear Hunt leader",
+    "flavor_text": "For a few brief days, Helga was a symbol of wealth and power. Then came Amadeus.",
+    "youtube_link": "https://youtu.be/_2z2X3FgIYk",
+    "strategic_summary": "In expedition mode, Helga provides a unique specialized account-wide bonus to global attack and defense, simply for increasing her star levels. This helps spending Kingshot players ensuring her value persists even after she is cycled out of active marches. As a rally leader, Helga excels by bringing 3 combat skills compared to Howard's 2 combat skills. She contributes a massive 25% attack and lethality buff through the skills Echoes of Valhalla and Nature’s Balance, respectively. However, her first position skill, Oath of Guardian, is a percentage-based chance to reduce damage taken, which means it does not stack if multiple joiners send her (or others with similarly coded abilities) to a rally. Consequently, she is a suboptimal choice for rally joining compared to stat-stacking heroes like Gordon (25% health bonus).\n\nWhile she is a powerhouse rally lead in the first 40 days, high-spending players will eventually find her outclassed in raw stats and utility by Amadeus or the more accessible Generation 2 infantry hero, Zoe. This means she has a limited window to provide a return on value to spenders who chose to build her. Perhaps the most sustainable long-term advantage she can provide (besides her global bonus) is that she is the only other infantry hero besides Amadeus with a damage-dealing offensive widget (multiplicative bonus). So players who do not intend to max out Amadeus can still use Helga in Bear Hunt rally leading to similar effect for generations to come, if they can be comfortable with her having only 2 offensive abilities compared to Amadeus's 3 offensive skills.\n\nFor Conquest and Arena mode, Helga is a top-tier starting infantry hero who defines the early-game \"whale\" meta through elite crowd control and survivability. Her signature ability, Antler Assault, is the premier tactical move at launch, delivering area-of-effect (AoE) damage coupled with a knockback and stun that physically disrupts the opposing front line and protects your backline damage dealers. It also seems to annoyingly coincide with the timing that other heroes are about to use their ultimate abilities, which may cause them to fail entirely. With base health and attack stats significantly higher than any purple rarity hero, a well-built Helga acts as a formidable \"meat shield\" and damage-dealing hybrid, especially once her widget unlocks Valiant Fury for a 30% damage boost.\n\nTo maximize her impact, she should be positioned in the front row alongside other tanks like Howard to capitalize on her disruptive stuns. Especially try to position her across from an opposing hero whose signature move you hope to disrupt. Despite her early dominance, she is typically one of the first orange heroes to be replaced as players transition into Generation 2 and 3, where stat creep (especially on defense) and more specialized tanking kits make her hybrid design less effective.",
+    "acquisition_source": "Pack Purchase Only",
+    "key_details": [
+      "Comes with permenant global bonus to attack and defense based on star level",
+      "#2 Bear Hunt infantry rally lead across all generations (behind Amadeus)",
+      "Cheaper Amadeus alternative for spenders OK with earlier drop-off",
+      "Part of all top arena teams in Gen 1, but absent from all top arena teams by Gen 3",
+      "Early-gen frontline tank; stun can skip opponents' ultimates",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Amadeus",
+    "one_line_strategy": "Wildly pay-to-win hero with global troop stat bonus, unique Bear Hunt kit, and offensive rally and Conquest dominance for 4 generations",
+    "flavor_text": "The battlefield was simple in those days. Whoever had Amadeus, won.",
+    "youtube_link": "https://youtu.be/_2z2X3FgIYk",
+    "strategic_summary": "Amadeus is the ultimate infantry hero for Expedition mode in the early game of Kingshot, defined by his status as the premier pay-to-win global health and lethality bonus as well as amazing skill kit. In addition, he has an amazing priority expedition skill with Battle Ready. It provides a massive 25% army-wide lethality buff identical to Chenko’s and Yeonwoo's; however, you will almost never use him as a rally joiner in Bear. This is because he is the only infantry hero in the game for all hero generations released that has an offensive widget and 3 offensive damage-boosting skills. Due to the low proportion of infantry used in Bear Hunt formations, stat creep from newer heroes will not really have any impact. This makes him the premier Bear Hunt rally leader for the game, with Helga coming in distant second due to only 2 offensive abilities.\n\nOn top of that, his high level of base troop stat contribution (260.2% infantry attack and defense) remains unchallenged until the arrival of later hero generations. While he is more easily replaced on defensive garrisons due to the lack of appropriate widget type, the reverse is also true. It is very hard for him to be replaced in offensive rallies by later generation heroes. It is not until around generation 5's Long Fei where the difference in hero base stats begins to fully offset the loss of Amadeus's offensive widget multiplicative bonus. (The exact inflection point is different for each player depending on how many stats from other domains like pets, hero gear, governor gear and charms, etc. you have to receive that multiplicative bonus.) In any case, the developers made quite an effort to ensure Amadeus's longevity matches his price tag!\n\nFor Conquest and Arena mode, Amadeus functions as a strong melee DPS and tank hybrid, perhaps the only viable one in the game, who sets the competitive meta for high-spending players. Despite his infantry classification, his kit is optimized for massive damage output through Combo Slash and Arcane Swordship, which powerful area-of-effect (AoE) strikes.\n\nStrategic players should avoid the game's default front-line positioning for infantry and instead place Amadeus in the backline to leverage his Onslaught passive, which grants a significant attack buff as long as his health remains above 50%. When equipped with his exclusive gear, Double Parry further increases his survivability by reducing damage taken by up to 30%, allowing him to act as a formidable \"meat shield\" that can outlast nearly all other heroes. While he eventually faces competition from Generation 3 tanks on the frontline, Amadeus remains a cornerstone of S-tier formation damage-dealing well into Generation 4 or 5.",
+    "acquisition_source": "Pack Purchase Only, Featured Hero",
+    "key_details": [
+      "Comes with permenant global bonus to health and lethality based on star level",
+      "Great expedition joiner, but you'll almost always run him as rally lead",
+      "Unchallenged Bear Hunt rally lead meta by all future hero generations thus far",
+      "Displaced by Zoe (Gen 2) for garrison; holds offensive rally through Gen 4/5",
+      "Part of top arena teams until Gen 4 or 5; use him in the backline",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Zoe",
+    "one_line_strategy": "F2P infantry staple from Generation 2 that excels in garrison defense and has a quirky expedition ability on Bear Hunt",
+    "flavor_text": "The Kingdom cheered the day Zoe arrived... especially the poorest.",
+    "youtube_link": "https://youtu.be/milU4pHj5-4",
+    "strategic_summary": "In Expedition mode, Zoe is a highly accessible Generation 2 infantry hero for free-to-play Kingshot players. Her position on the Generation 2 Hero Roulette wheel will be cheered by anyone who hasn't spent on Helga or Amadeus, and thus has no mythic infantry hero. Her strategic value centers on high-upside, probability-based skills that allow marches to punch significantly above their weight class in PvE content. Key abilities include \"Sundering Wound,\" which provides a 20% chance for troops to deal 40% additional damage for three turns, and \"Infinite Arsenal,\" which offers a 50% chance for opponents to receive 50% more damage. While she provides a flat 25% attack boost via her \"Charisma\" skill, players must use her cautiously in large-scale rallies, as her chance-based abilities like \"Sundering Wound\" do not stack if multiple players send her.\n\nAdditionally, her Sundering Wound ability does not work in Bear Hunt due to a quirk in how the Bear Hunt combat is coded, so definitely do not send her as a bear joiner. Still, unless you have either of the pay-to-win heroes from Generation 1, she will be your only infantry hero with 2 other damage-dealing skills, which makes her still a decent Bear Hunt leader despite having the wrong widget type alignment. Where she really excels is in garrison defense, where her exclusive gear ability, \"Dark Lady,\" specifically enhances her performance in defensive rallies by providing a 15% special (multiplicative) attack bonus. This, along with her with her generation 2 stats, allows her to surpass even Amadeus in garrison defense when both are fully built.\n\nFor Conquest and Arena modes, Zoe is the standout Generation 2 infantry tank designed to withstand immense pressure on the front line. Statistically, she is the first hero in the game to exceed the standard 2,220 base defense, and her massive health pool of 39,960 makes her one of the most resilient anchors for any formation. Her tactical utility is defined by \"Shield Strike,\" which increases opponents' damage taken by up to 30%, effectively helping back-line damage dealers shred through the opponent's front line. Additionally, her \"Agony Rush\" ability provides a critical one-time 40% health restoration when she drops below half-health, significantly extending her combat uptime.\n\nBecause she outclasses previous infantry options like Helga and provides a team-wide 7% speed buff, she is considered a \"no regrets\" investment for players looking to dominate the Generation 2 Arena. Furthermore, there are some niche arena formations that place Zoe in the back right position of arena to time her opponent damage taken debuff with Marlin's AoE. This usage helps extend her usefulness in top teams into Generation 3 when all new heroes start getting large defense increases over prior generations.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "First mythic infantry hero available to free-to-play players",
+      "Outperforms Amadeus on defensive garrison when fully built due to widget type",
+      "1st Expedition skill does not work on bear (as joiner or rally lead)",
+      "Part of top arena teams in Generation 2 and 3",
+      "Usually front row tank, but niche formations have her in back",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Hilde",
+    "one_line_strategy": "Defensive cavalry that slightly improves on Jabel but is much harder to build",
+    "flavor_text": "The gods took her sight in exchange for perception.",
+    "youtube_link": "https://youtu.be/milU4pHj5-4",
+    "strategic_summary": "In Expedition mode, Hilde is a Generation 2 mythic cavalry hero meant to be Kingshot's improvement over Jabel, but is only slightly so. Like for like, her abilities come out to the same roughly 25% expected value as Jabels, albeit on a different combination of skill codes. This means most of her benefit comes from the increased cavalry stats that the second generation brings. Given that she is much harder to build than Jabel, she frequently is skipped by free-to-play players, which is a shame considering the adversity she overcame in her backstory.\n\nFor spenders, she remains a slight overall upgrade for those expecting to lead garrison defense, and her joiner ability remains highly useful for PvP formations due to its unique mix of skill codes. It can also be somewhat helpful as a bear joiner if your alliance lacks alternatives that exceed the 15% attack bonus, but be sure it does not bump out the 25% bonus brought by other heroes.\n\nFor Conquest and Arena modes, Hilde serves as the game’s first truly impactful support and healing character. Her tactical value is defined by her signature ability, \"Rejuvenating Plea,\" which delivers an instant heal to all five heroes equal to 280% of her attack value. It's a boost that can be increased by 70% via her exclusive gear ability \"Holy Invocation\". This healing triggers approximately six seconds into combat, allowing her to neutralize the damage from opponents' ultimate abilities and significantly extend her team's frontline uptime. Additionally, her \"Intimidation\" skill provides a one-second stun, offering critical crowd control that can disrupt dangerous backline damage dealers or interrupt hero abilities.\n\nWhen integrated into a top-tier formation with tanks like Zoe and Amadeus, Hilde provides the sustainability and disruption necessary to dominate the Generation 2 arena meta. The defensive stat increase starting in Generation 3 pushes her out of meta quickly, but she remains in at least one of the top team formations then before disappearing from top teams altogether in Generation 4.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Solid expedition skill kit for PvP solo marches (all 25% effective value)",
+      "Defensive widget makes her upgrade over Jabel on Garrison lead, but she is much harder to build",
+      "Can be an OK Bear Hunt joiner, but be careful not to displace better heroes",
+      "Amazing Arena hero, but her reign is cut short by the change to defensive stats starting in Generation 3",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Marlin",
+    "one_line_strategy": "Amazing Bear Hunt and Arena damage-dealing specialist",
+    "flavor_text": "Marlin showed surprisingly good aim given the amount of rum he carried.",
+    "youtube_link": "https://youtu.be/milU4pHj5-4",
+    "strategic_summary": "In Expedition mode, Marlin is an amazing Generation 2 mythic archer hero in Kingshot and is widely considered the best-in-slot leader for offensive rallies due to his great abilities and offensive widget. His strategic utility centers on heavy damage amplification through skills like \"Dynamo\" and \"Wild Card,\" which both offer massive damage boosts, alongside \"Rumhead,\" which introduces a powerful lethality debuff to opposing squads. His exclusive gear ability, \"Admiral of the Line,\" is a critical upgrade because it provides the 15% lethality bonus (multiplicative) that enables his superiority in offensive rallies.\n\nHe provides a compelling return on investment (particularly in Bear Hunt) for free-to-play and low-spending players compared to Saul. However, his first-position skill, \"Wild Card,\" has an effective value of 20% (which is below the 25% target benchmark) and does not stack when multiple players send him as a joiner. This means his maximum potential is unlocked when leading the rally instead of joining, and causes him to drop out of use in later Generations when free-to-play players have the opportunity to buil Generation 4's Rosa of the Hero Roulette wheel.\n\nFor Conquest and Arena modes, Marlin serves as a leading disruptor specialized in dealing substantial area-of-effect (AoE) damage and stuns. His signature ability, \"Tidal Rush,\" utilizes the highest attack stat in Generation 2 to deal 280% damage to the entire opposing field while applying a 1.5-second stun that can interrupt opponent ultimate abilities.\n\nStrategically, Marlin should be positioned in the back-left safety slot to maximize his uptime, where he also provides incidental support through his exclusive gear skill, \"Servant of Wine,\" which heals the team’s weakest hero during his basic attacks. He has exceptional synergy with Zoe; by placing her in the backline or back-right position, her \"Shield Strike\" debuff often triggers immediately before Marlin’s AoE volleys, allowing your team to cut down the opposing front row with efficiency. With or without Zoe present, however, Marlin will stay relevant in Arena teams until near the end of Generation 4.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "The first true offensive rally archer available to players",
+      "Will significantly increase your Bear Hunt score when transitioning to him",
+      "Amazing AoE damage dealer and crowd controller in Arena and Conquest mode",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Eric",
+    "one_line_strategy": "Amazing Arena tank and short-lived garrison infantry leader",
+    "flavor_text": "Every army eventually meets a problem it cannot charge through.",
+    "youtube_link": "https://youtu.be/IRdtVoJ5dSw",
+    "strategic_summary": "In Expedition mode, Eric is a mythic infantry hero who functions as a defensive rally leader, specifically designed by Kingshot for survivability. In practice, PvP battles are fought symmetrically on offense and defense, so the defense-oriented skill kit is largely cosmetic in nature. His primary expedition skill, \"Holy Warrior,\" introduces a unique mechanic to the joiner hero meta by reducing opponents' attack by up to 20%. Because this ability uses a unique skill code without a percentage-based chance, it frequently finds its way into rally joiner formations where it can have a multiplicative effect with the more common hero skills. The high likelihood of having a multiplicative relationship helps offset the fact that it is only a 20% skill and preserves its long-term use in later generations. For garrison leading, his additional skills, \"Conviction\" and \"Exhortation,\" provide army-wide damage reduction and health increases, respectively, while his exclusive gear adds a 15% defense buff (multiplicative) to the entire formation.\n\nWhile 2 of his abilities are 20% capped abilities, they have less common skill codes. This coupled with his higher base infantry stats than Zoe makes him the best choice for holding garrisons in player-versus-player content like castle battles or Swordland Showdown during Generation 3. Because Generation 4 introduces and even more superior defensive widget infantry hero, his reign as best-in-slot will be short lived. Therefore, top competitive players will build him while lower spenders will likely stay away given Zoe is \"good enough\" for their use cases.\n\nIn Conquest and Arena modes, Eric serves as an elite front-line tank, made more impressive from a massive 50% increase in base defense over the standard baseline for earlier generations. (This is the first generation where new heroes reliably receive defense stat increases in Arena.) His signature ability, \"Ground Shock,\" provides critical crowd control by reducing opponents' attack speed by 50% for four seconds. He gains further resilience through his \"Veterancy\" skill, which has a chance to stack defense buffs when hit by opposing escorts, and his \"Hammer of Justice\" ability, which can apply a one-second area-of-effect stun.\n\nWhile his exclusive gear skill offers an attack boost that feels like a design mismatch for his tanking role, his overall high health and defense make him a staple in top-tier arena formations alongside other resilient heroes like Zoe or Amadeus. He will stay in top Arena formations through Generation 4, and even into a good chunk of Generation 5 while players slow-build Long Fei off of the Hero Roulette wheel to replace him.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Best-in-slot infantry garrison leader during Generation 3, but replaced by Alcar in Generation 4",
+      "Unique joiner hero skill code keeps him relevant in PvP despite the 20% ability cap",
+      "Big step up in frontline tanking capabilities in Arena due to hero skills and Gen 3 defense stat increase",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Jaeger",
+    "one_line_strategy": "Elite garrison archer hero and Arena crowd control specialist",
+    "flavor_text": "By the time the song ended, so too did his opponent.",
+    "youtube_link": "https://youtu.be/IRdtVoJ5dSw",
+    "strategic_summary": "In Kingshot expedition mode, Jaeger is the generation three mythic archer designed to function as a premier defensive garrison leader. His priority expedition skill, \"The Tempest,\" provides a 20% chance to increase army damage by 40% for three turns, which converges to an effective value of 24% increase. This makes it slightly short of our 25% benchmark, but it runs the risk of not stacking in a rally due to being a chance-based skill. This means you should try to avoid sending him as a joiner to rallies. Meanwhile his \"The Resistance\" ability delivers a lethality reduction against opponents and \"The Celebration\" boosts squads' health. The former ability works out to an expected value of 20%, so it is below benchmark.\n\nStill, his defensive widget type coupled with a significant increase in archer stats over Saul makes him the best-in-class archer garrison leader during Generation 3. (This assumes you are running a garrison with a high fraction of archers, which you likely will be at this point in the game since 60/40 formations are not yet meta). While his high archer base stats can contribute to Bear Hunt rallies as a lead, you will generally get better results with Marlin due to the lack of appropriate widget and only one damage-boosting skill. Players should also be cautious about using him as a Bear Joiner because his probability-based damage skills do not stack with other copies of the same ability.\n\nFor Conquest and Arena modes, Jaeger serves as a dominant back-row disruptor who possesses the highest base attack stat of all Generation 3 heroes. Think of a typical bard class in role playing games. His signature ability provides critical area-of-effect stuns, while his exclusive gear ability, \"Sound of Silence,\" can prevent opponents from casting skills for up to five seconds. Strategic depth is provided by his Rumormonger skill, which applies a field-wide debuff that increases the damage taken by all opposing units by 30%.\n\nAlthough his \"Game of Chance\" ability is considered a drawback due to its potential to heal the opponent, his other skills are potent enough to secure him a spot in best-in-class arena teams. When properly geared, Jaeger excels at delaying opponents' ultimate moves and amplifying the damage of your entire formation.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Best-in-slot archer garrison leader during Gen 3 (assuming not using 60/40)",
+      "Garrison duty replaced by Vivian in Gen 5",
+      "Joiner ability slightly subpar and does not stack, so ideally avoid using",
+      "Can lead Bear Hunt rallies due to archer stats, but worse than Marlin due to only a single damage skill and wrong widget type",
+      "Part of top Arena teams due to high stats despite potential opponent heal",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Petra",
+    "one_line_strategy": "F2P-friendly bear hunt cavalry hero with hidden skills",
+    "flavor_text": "Her battle plan consisted of two steps: get lucky, then pretend it was skill.",
+    "youtube_link": "https://youtu.be/IRdtVoJ5dSw",
+    "strategic_summary": "Petra is Generation 3's roulette wheel cavalry hero in Kingshot and occupies a unique niche as the first truly offensive-oriented cavalry hero across the first four hero generations. In Conquest and Arena, Petra is a high-risk, high-reward damage dealer whose entire kit revolves around random chance. Her abilities can produce substantial burst damage, massive healing, or crowd control effects, but their inconsistency makes her far less reliable than other heroes without significant widget investment. Her exclusive equipment dramatically raises the minimum outcome of her random abilities, transforming her from a volatile gamble into a legitimate carry hero capable of excelling in Arena and difficult Conquest stages.\n\nBecause challenging Conquest levels allow unlimited retries, Petra's randomness can actually become an advantage by enabling lucky runs against stronger opponents, and the Generation 3 stat jump even makes her a viable frontline option in a pinch. However, free-to-play players should carefully consider the substantial widget investment required to unlock her full potential, as she performs much more consistently once her exclusive equipment reaches higher levels.\n\nOn the Expedition side, Petra is a bit more challenging to understand. On paper, her skill descriptions don't seem like anything exciting, and do to the random chance effect, it can be hard to see her noticeably improve upon a well-built Jabel for many low-spending or free-to-play players who have not invested heavily in her widget, especially due to the randomness associated with both heroes' skill sets. But our intensive testing has revealed a huge advantage for Petra: her \"Evil Eye\" skill effectively triggers on every troop attack within a turn, giving it an effective 87.5% chance to activate each turn!\n\nThis makes opponents take significantly more damage overall, and when combined with her offensive-oriented widget ability, Petra becomes the strongest cavalry choices availablefor Bear Hunt rally leading. This is true for not only her generation, but even all the way up until Generation 7 (when Ava is introduced). She surpasses even the Generation 5 offensive cavalry hero (Thrud) due to a superior move kit and typically low proportion of infantry fraction in Bear Hunt formations. This makes Petra a good candidate for player investment that will be longer lasting than most heroes in the game. Be aware that \"Evil Eye\" does not stack with multiple copies, which limits Petra's value as a joiner hero. However, for PvP formations in later generations where she is not a rally lead, it can be helpful to send one (and only one) copy of Petra as a joiner hero to incorporate this statistically superior joiner ability.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Evil Eye rolls each attack (not each turn) for ~87.5% effective proc rate per turn",
+      "Petra is the only offensive cavalry hero in the first 4 hero generations",
+      "Her skillset outperforms all cavalry joiners on bear through generation 6",
+      "Random-chance kit is not great in Arena but a retry-friendly conquest tool",
+      "Can cover Conquest frontline due to gen 3 defense stat jump",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Alcar",
+    "one_line_strategy": "Unique Gen 4 hero that makes infantry into damage dealers and sets a new standard for Arena combat",
+    "flavor_text": "The opponent waited for him to fall. Alcar waited for them to get tired.",
+    "youtube_link": "https://youtu.be/xNbGnQFhiWs",
+    "strategic_summary": "In Expedition mode, Alcar is the generation four featured infantry hero in Kingshot, serving as a defensive garrison leader designed to change the role of infantry to damage dealers. As a result, he helps anchor the highly effective 60/40 formation in Generation 4 (along with the cavalry hero Margot). His kit transforms infantry into viable damage dealers through abilities like \"Praetorian Will\" and \"Carpe Diem\", which greatly amplify infantry damage while increasing the damage taken by opposing squads. His priority expedition skill, \"Rescuing Hands\", provides a massive 70% damage reduction for infantry and archers, though players should note it only activates after a five-turn cooldown and fails if all infantry are defeated.\n\nWhen combined with his exclusive gear that grants a multiplicative defender health bonus, Alcar establishes a new standard for holding high-value targets like the castle or turrets during player-versus-player events, whatever formation you are using. As a Bear Hunt leader, he is a step up from Eric since his abilities provide some damage enhancement to archers as well (whereas Eric has none), but the low fraction of infantry in formation mean his enhanced stats don't help really. However, given the high relative share of infantry in PvP formations, Alcar may start to outperform Amadeus in offensive marches for players who maybe cut back on spending and don't have as many aggregate stats in governor gear/charms, research, etc. to take advantage of Amadeus's 15% offensive widget bonus.\n\nFor Conquest and Arena modes, Alcar functions as an elite front-line tank, boasting the highest base defense and health stats of any hero in Kingshot during Generation 4. His tactical dominance stems from his signature \"Glorious Mark\" ability, which delivers a team-wide 70% damage reduction for two seconds; since this triggers five seconds into the match, it perfectly neutralizes most opposing ultimate abilities. He maintains exceptional uptime through his \"Second Wind\" self-healing and his exclusive gear ability, \"Praetorian Guard,\" which grants a staggering 42% attack boost to all heroes and escort troops on the field while \"Glorious Mark\" is active, further increasing his own heal rate.\n\nBecause Alcar possesses almost double the defense of Generation 2 heroes and offers significantly more utility than past tanks like Eric or Zoe, he is a best-in-slot anchor for any competitive Arena formation through at least Generation 5.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Unique ability kit that turns infantry into viable damage dealers",
+      "Core enabler (along with Margot) of 60/40 formation in Generation 4",
+      "Best in slot defensive garrison infantry hero during Generation 4",
+      "Stat creep means he may perform better on offensive rallies for some players than Amadeus despite lack of offensive widget",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Rosa",
+    "one_line_strategy": "Free-to-play friendly Bear Hunt rally leader that underwhelms in Arena despite her high stats",
+    "flavor_text": "Every step was part of the dance. Every blade in the fan was part of the lesson.",
+    "youtube_link": "https://youtu.be/xNbGnQFhiWs",
+    "strategic_summary": "In Expedition mode, Rosa is the Generation 4 mythic archer hero and is highly accessible to free-to-play players via the Hero Roulette in Kingshot. She is most effective as a Bear Hunt hero due her widget type and ability setup. \"Chaos Gambit\" provides a 40% chance for the whole army to deal 50% additional damage (20% effective increase), while \"Golden Rhythm\" targets archer attack specifically with a 30% boost (above the 25% benchmark!) This means Rosa's abilities will have a greater effect on archers (who make up the vast majority of Bear Hunt formations) than Marlin's. Meanwhile, her exclusive gear offers a multiplicative 15% lethality bonus in offensive rallies, just like Marlin.\n\nInterestingly, her \"Chaos Gambit\" move is coded in game as a Lethality Up skill code despite the skill description (same as Chenko's first ability; confirmed through testing to stack additively with similarly coded abilities). Unlike other percent-chance based abilities, it also stacks if multiple people send Rosa to a rally. Therefore, she can technically be used as a Bear Hunt rally joiner, with an expected value superior to that of Hilde (+15% attack). However, in practice, you would use her as a Bear Hunt rally leader until Yang comes in Generation 6 anyway, and by that point there is an abundance of +25% skill heroes which you should prioritize for Bear Hunt joiner.\n\nBecause her base stats are so much higher than previous generations, she outperforms a fully-built Marlin in Bear Hunt when she is fully-built, making her a mandatory upgrade for most players in Generation 4. Outside of Bear Hunt, she is a bit lackluster since PvP formations may have a lower share of archers (especially in Generation 4!), and her \"Rose of War\" ability is only a 20%-capped ability, not 25%. She is mostly not suitable for 60/40 formations popular in Generation 4 because she lacks a defensive widget to support Alcar/Margot formations and provides minimal benefits to infantry or cavalry troops. Since the archer stats don't matter, you would be better off using Saul or Jaeger for those rallies.\n\nFor Conquest and Arena modes, Rosa serves as a high-attack disruptor, although her skill kit is considered the weakest among Generation 4 heroes due to a lack of AoEs or any synergy with her high base attack. Her primary utility comes from \"Battle Focus,\" which removes all debuffs and grants 5 seconds of debuff immunity to your entire field. While her \"Flutter Fang\" ability is marketed as a line-piercing attack, it often functions as a single-target move in the arena because the targeting logic selects the closest opposing hero. She provides incidental utility through \"Swoon Chakra,\" which reduces opponents' healing and attack speed, but her true value in the meta is simply her massive base stat advantage over previous generations.\n\nThis is still enough for her to find a place in top teams, but she is short-lived in them, unless there is specific need for her utility in countering significant opposing crowd control. Also, you should not position her in the back-left safety slot in Conquest/Arena and instead give it to an AoE damage dealer like Margot, or even Marlin. Ultimately, she is a \"no regrets\" investment for those needing to anchor their backline with Generation 4 power, even if her individual abilities are underwhelming, simply due to her ease of building and value in Expedition mode.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Best in slot Bear Hunt rally leader in Generation 4 (replacing Marlin)",
+      "Can be used for offensive rallies in general, but skills asymmetrically buff archers",
+      "Highest Conquest/Arena stats in the game during Generation 4, but skill kit does not make good use of it due to lack of AoEs",
+      "Do not use her for Gen 4's 60/40 formations, instead choose Saul or Marlin",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 2,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Margot",
+    "one_line_strategy": "Strong enough to make cavalry part of the meta and even stronger AoEs in Arena combat",
+    "flavor_text": "The wall was imaginary. The casualties were not.",
+    "youtube_link": "https://youtu.be/xNbGnQFhiWs",
+    "strategic_summary": "In Expedition mode, Margot is a Generation 4 mythic cavalry hero obtained through Hall of Heroes ticket redemption in Kingshot. Her strategic importance centers on defensive garrison leadership, where she serves as a cornerstone for the dominant 60/40 formation (alongside the Generation 4 infantry hero Alcar). Her priority expedition skill, \"Warbringer,\" provides a stackable 25% army-wide attack increase, which makes her an excellent joiner hero for Bear Hunt as well. Her \"Subterfuge\" ability offers a 20% chance to avoid damage, significantly extending the uptime of the army. Unlike other 20% damage reduction skill codes, this does not simply put 1.2 in the damage denominator. If it triggers, it actually nullifies all damage dealt during that attack (essentially infinite defense).\n\nA 60/40 formation makes this skill even more valuable given the high native defense of the infantry and cavalry troops, but it can also potentially protect you archers from an early opposing cavalry attack if you do not use 60/40. Another standout feature of her kit is Sleight of Hand, which gives cavalry a 25% chance to perform an extra 200% damage strike, effectively allowing them to shred opposing archers, especially if it combos with the native cavalry ability \"Ambusher\". Finally, her exclusive gear provides a multiplicative defender lethality bonus, which again helps offset the natively lower damage of infantry and cavalry in a 60/40 formation.\n\nThis all combines to make her the top choice in garrison defense for KvK, Swordland, and any other rally-based PvP content during Generation 4, whether you use 60/40 or not. She doesn't boost archer damage enough or have the right widget type to be a viable Bear Hunt leader over Gen 3's Petra, but that's OK given how effective she is in other parts of Kingshot.\n\nFor Conquest and Arena modes, Margot is an elite AoE damage dealer who possesses the second-highest base attack in the game during Generation 4 (even exceeding Gen 3 archer Jaeger thanks to Gen 4's stat creep). Her signature move, Ambush, delivers a massive 420% area-of-effect damage multiplier, which is considerably higher than the signature moves of previous favorites like Marlin or Jabel. It's a potent combination with her high attack. Although it features an 8-second delay before its first cast, this timing often allows her to avoid early-match stuns from other heroes you will likely encounter in Arena during this era of the game, ensuring her ultimate ability hits the field reliably.\n\nShe further maintains high uptime through a passive 25% chance to avoid damage entirely, balancing her high offensive potential with surprising resilience. With a widget ability that offers a 40% chance for follow-up attacks and a 1.5-second immobilization skill, Margot is considered the best AoE specialist for competitive arena teams since Generation 2.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Core enabler (along with Alcar) of 60/40 formation in Generation 4",
+      "Extremely unique (and powerful) 2nd skill that nullifies damage for an attack in expedition combat",
+      "Great joiner ability (25% attack up) for Bear Hunt and PvP content ensures some long-term utility",
+      "Top AoE damager in Arena mode due to high multiplier skills and Gen 4 stat creep",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Long Fei",
+    "one_line_strategy": "Gen 5 infantry hero that does everything except Bear Hunt",
+    "flavor_text": "The harder the fight became, the healthier he looked.",
+    "youtube_link": "https://youtu.be/tamg6W2DSGA",
+    "strategic_summary": "In Expedition mode, Long Fei is the Generation 5 mythic infantry hero and is highly accessible to free-to-play players via the Hero Roulette in Kingshot. He is primarily designed as a defensive garrison leader and serves as the definitive free-to-play upgrade to Zoe. His first position skill provides a 40% chance to reduce damage taken by 50% (20% effective increase), while his second skill provides a 25% defense boost (25% is our usual benchmark for good skills). His third skill provides a 25% chance for a 200% damage strike. (That is an increase of 100% which means it again has an expected value of 25% increase long-term.) Interestingly, the ability chance rolls independently for each troop type; this mechanics narrows the distribution of outcomes versus 1 roll for all troops in a single turn. Therefore, this skill reduces the potential for a catastrophically bad roll. That's better when trying to hold a garrison, where you just need to survive and can send reinforcements.\n\nHis exclusive gear provides a multiplicative 15% special attack bonus only on defense, similar to Zoe, meaning he is not built for Bear Hunt rally leading where offensive lethality is the priority. Still, if you don't have access to Helga or Amadeus, then you will be using a defensive widget hero anyway. But Long Fei only has one offensive skill compared to 2 on Zoe or Alcar, which make either of them a better choice for Bear Hunt rally leaders than Long Fei since his infantry stats don't really help. Long Fei is mostly suited for the defensive garrisons popular in Generation 5 because he provides a standard of stats that allows him to replace prior Generation heroes in main marches for player-versus-player content. Also given the compounded stat growth from generation to generation, Long Fei's base infantry stats are likely enough to offset Amadeus's offensive widget in offensive PvP rallies, and many whales start to drop Amadeus from their offensive formations (if they hadn't already done it with Alcar in Gen 4).\n\nFor Conquest and Arena modes, Long Fei functions as an elite front-line tank defined by his control immunity and damage-based self-healing. His signature ability, \"Ambrosia,\" provides 4 seconds of immunity to control effects and an attack speed buff, which is significantly enhanced by his exclusive gear, \"Strong Brew,\" to restore health based on a percentage of damage dealt. He maintains high uptime by combining a passive 48% attack buff from \"Mounted Mover\" with damage reduction skills that trigger once his health drops below 50%.\n\nNormally I am against tank heroes with skills that improve damage-dealing capabilities since it is frequently a waste, but the linkage to self-healing makes it work. However, because his survivability mechanic relies on dealing damage back to opponents to heal, Long Fei is bit of a \"win more\" hero who performs best when he has a stat advantage to be able to deal that damage. So he will anchor top-tier teams in the front row alongside another tank, but this limits his longevity in Arena. Ultimately, he is still a \"no regrets\" investment for Generation 5 due to his ease of building and utility in multi-team modes like Mystic Trials and Tri Alliance Clash, even if he is eventually outclassed by later generations in Conquest mode with higher defensive baselines.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Defensive infantry hero with enough stats to replace Amadeus (Gen 1) on offense",
+      "Second infantry hero on the Hero Roulette wheel (will upgrade Zoe for many F2P)",
+      "Underperforms Zoe & Alcar on Bear Hunt rally leading and should never be a joiner",
+      "Strong frontline Arena tank in Gen 5",
+      "Reliance on attack-to-heal design makes him less effective in later Arena generations with higher defenses",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Vivian",
+    "one_line_strategy": "Gen 5 defensive archer hero with unique Expedition and Arena move set that changes typical targeting sequence of opponents",
+    "flavor_text": "When every shot is this expensive, Vivian learned to never miss.",
+    "youtube_link": "https://youtu.be/tamg6W2DSGA",
+    "strategic_summary": "In Expedition mode, Vivian is Kingshot's Generation 5 mythic archer hero primarily available to spenders through the Hall of Heroes or Daily Packs (unless you plan to use orange hero shards). She is designed as a defensive specialist, with the game's third defensive archer widget, providing a 15% multiplicative defense bonus to garrisons she leads. Her priority skill, \"Crouching Tiger,\" provides a 25% increase to opponents' damage taken; this is an elite ability because it uses a rare skill code that multiplies with standard attack and lethality buffs from other joiners rather than simply adding to them.\n\nHer second and third skills are extremely complex, and I recommend watching the video linked below for the full understanding. The short version of \"Focus Fire,\" is that it requires a four-turn counter that advances fastest when all three troop types are present, but it contains a hidden drawback where one of the bonuses overrides her first skill's 25% debuff with a weaker 15% version for that specific turn when rally leading. Her 3rd skill \"Trap of Greed\" attacks all opposing troop types at once, but again has some weird interactions where the bonuses can overwrite Vivian's 1st skill the turn after.\n\nOverall, Vivian is a poor choice for Bear Hunt rally leading because her defensive widget and turn-counter-reliant skills are inefficient for the 10-turn simulation, plus her \"Trap of Greed\" skill is neutralized by the bear being coded as infantry-only. Conversely, she is a strong joiner for Bear Hunt specifically for her unique priority skill code, and she excels in alliance garrisons that do not utilize the 60/40 formation.\n\nFor Conquest and Arena modes, Vivian serves as the premier back-row sniper, leveraging the highest base attack in the game upon her release. She introduces a meta-shifting mechanic with her signature move, \"Gilded Barrage,\" which bypasses the front-line meat shields to strike her opponent's back-row damage dealers with a 252% AoE attack and a 50% attack speed reduction. Additionally, her widget ability, \"Refined Gunplay,\" which deals an additional 70% damage to a random opposing hero every time she casts another skill, which can mildly support the early backline targeting. She also gets \"Lucky Strike,\" a single-target hero-prioritizing move with a 50% chance to deal double damage.\n\nBecause she can systematically dismantle an opponent's most lethal threats while their frontline tanks are still standing, Vivian changes the way Conquest matches are played and joins the top-tier Generation 5 Arena teams.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Unique priority Expedition skill code makes her ideal joiner hero for Bear Hunt and PvP",
+      "Extremely complex skill interactions that make her well suited for PvP rallies",
+      "Avoid using her over Rosa for Bear Hunt rally lead",
+      "Potent AoE attacks in Arena that consistently target backline before opposing tanks fall",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Thrud",
+    "one_line_strategy": "Gen 5 offensive cavalry hero with unique Expedition and Arena move set that changes typical targeting sequence of opponents",
+    "flavor_text": "One axe starts a fight. Five end it.",
+    "youtube_link": "https://youtu.be/tamg6W2DSGA",
+    "strategic_summary": "In Expedition mode, Thrud is a Generation 5 mythic cavalry hero primarily available as rewards for Strongest Governor and Kingdom of Power/KvK (what Kingshot calls the \"Featured Hero\"), unless you plan to use orange hero shards. She is most designed as an offensive specialist for attack rally leaders, by virtue of the game's second offensive cavalry widget to provide a multiplicative 15% lethality bonus. The value of her priority skill \"Battle Hunger\" depends somewhat on the type of formation you are running. The fewer cavalry you have in formation, the better. However, \"Reckless Charge\" provides a 20% chance to deal 100% extra damage (a 20% effective increase) for cavalry only, which feels like a bit of a mismatch with her first ability. However, she still ends up being an exceptional hero since this skill features a unique targeting mechanic that strikes ALL THREE opposing troop types simultaneously. Not only does it make the ability 3 times stronger, but this allows her to damage opposing cavalry and archers before the infantry line falls, which is a significant strategic shift in PvP Expedition combat. Her third skill, \"Ancestral Guidance,\" again relies on cavalry being present to advance the turn counter. It offers a 25% damage increase and damage received reduction bonus for two turns, but requires advancing the counter 4 turns first, making it less effective in the early turns of battle.\n\nThrud is a poor choice for Bear Hunt compared to Petra, as the bear is coded as 10 turns against 5,000 infantry only, which neutralizes her multi-target advantage of \"Reckless Charge\" and dampens the value of \"Ancestral Guidance\" due to the turn counter wait. This combined with the low fraction of cavalry in Bear Hunt formations mean her cavalry stats won't be enough to see her displace Petra as best in slot. Conversely, in the 60/40 garrison formation, she can replace Margot as a high-stat alternative. Although she lacks a defensive widget, her higher cavalry base stats and ability to preemptively shred attacking archers and cavalry can even make her a formidable defensive option, especially against opponents who undervalued building their own cavalry health and defense.\n\nFor Conquest and Arena modes, Thrud serves as an AoE disruptor, leveraging the second highest base attack in her generation. Her signature move \"Axe Flurry\" deals five attacks that target heroes at random, allowing her to bypass the front line and pressure back-row damage dealers early in the match. The random targeting logic means she may not be able to reliably defeat the opposing backline early, but her \"Berserker's Edge,\" ability from her widget upgrades the move to provide a chance to stun opponents. If times well, it can negate an opposing hero's ultimate ability, which can change the course of battle.\n\nHer tactical utility is further enhanced by \"Brutal Throw,\" which provides a guaranteed 1.5-second stun on top of more AoE damage. On top of the crowd control abilities, \"Feast of the Pack\" provides a team-wide active attack buff. Its 6-second delay means faster heroes may trigger their ultimates before receiving the bonus, but it is still a good move given its broad impact. Overall, her great skill kit makes her an instant part of any top team during Generation 5.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Odd skill split with abilities that focus on cavalry and others that ignore them",
+      "2nd ability changes Expedition combat by allowing earlier targeting of Cavalry and Archers",
+      "Despite offensive widget, Petra still gets better results on Bear Hunt",
+      "Multiple AoE damage and stun abilities in Conquest and Arena",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Yang",
+    "one_line_strategy": "Gen 6 archer hero defined by a perfectly aligned skill kit for Bear Hunt and for Arena AoE",
+    "flavor_text": "She enjoys carving opposing formations as much as carving slopes.",
+    "youtube_link": "https://youtu.be/Lo9OA9pbrS0",
+    "strategic_summary": "In Expedition mode, Yang is the Generation 6 mythic archer hero and represents the most impactful offensive investment of her generation in Kingshot. She is primarily an offensive specialist for Bear Hunt and PvP rallies, utilizing a 15% offensive lethality widget that follows the archetypal design of Rosa and Marlin. Her kit is built around high-multiplier damage skills: her priority skill grants a 100% damage boost every four turns (averaging a 25% increase), while her second ability provides an effective 40% average damage boost specifically for archers. While these two skills share a \"damage up\" code and stack additively, her third ability, \"Ambush,\" utilizes a separate skill code that stacks multiplicatively, leading to a massive 25-30% increase in Bear Hunt scores over a fully-built Rosa.\n\nBecause the Generation 7 archer hero (Wee & Woo) is a defensive widget hero and takes time to build on the Roulette Wheel for max stats anyway, Yang’s position as the premier damage dealer for Bear Hunt is virtually guaranteed through the end of Generation 7, making her a high-value investment for those with stored legendary shards.\n\nFor Conquest and Arena modes, Yang functions as a premier backline damage dealer, leveraging the highest base attack stat in the game for her generation. Her primary utility comes from her signature snowboard / shuriken attack, which can deal double its 140% damage by hitting the opponent's formation on both its journey out and its return. She possesses unique synergy for clearing opposing escorts through her 15% critical hit rate and her widget’s knockdown effect, both of which act as \"fatal blows\" that instantly defeat non-hero units.\n\nThis ability to rapidly neutralize the field, combined with her massive base stat advantage, gives her significantly more longevity in top teams than frontline heroes like Triton. While she lacks the pure crowd-control utility of Sophia, her raw damage output and \"instant defeat\" mechanics make her a mandatory anchor for any high-level backline during Generation 6 and a \"standout hero\" for immediate return on investment.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Premier offensive archer pick for Bear Hunt in Generation 6",
+      "Meta-relevant through Gen 7 due to slow build of Wee & Woo on Hero Roulette",
+      "Dominates Arena backline role using highest base attack and multi-hit AoE",
+      "Stronger long-term Arena relevance due to critical hit mechanic",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Triton",
+    "one_line_strategy": "Gen 6 infantry hero whose description sounds great but is underwhelming in practice",
+    "flavor_text": "Like a tidal wave, he rushed into battle with the confidence of someone who had never reviewed his own abilities.",
+    "youtube_link": "https://youtu.be/Kx1u3AS1B5w",
+    "strategic_summary": "In Kingshot's Expedition mode, Triton is the Generation 6 mythic infantry hero available in Kingshot's Hall of Heroes and Daily Deals. Triton is positioned as a primary defensive hero with a defensive widget and 2 defensive skills. Thus, he is most effective in defensive garrison formations where the high share of infantry receive a significant improvement from his base stats. His priority skill, \"Command of Power,\" provides a **25% Defense increase, making him the first hero to offer a dedicated defense-only rally joiner ability. This provides some mild long-term utility as a PvP joiner hero.\n\nHowever, his other skills are a mixed bag; \"Warfare of Power\" is a misleading red herring that seemingly offers a multiplicative 30% skill damage boost based on the description. Unfortunately our testing reveals it only affects \"active\" damage-dealing hero abilities and ignores \"passive\" bonuses like Chenko’s lethality. This severely undercuts its value. Furthermore, \"Oath of Power\" is poorly optimized, granting a 30% health boost to cavalry and archers while only giving 20% to infantry, which are the very troops that need it most. His exclusive gear, the \"Tidal Scepter,\" follows the trend of five consecutive generations of defensive infantry widgets, providing a multiplicative 15% defense bonus.\n\nWhile his massive base stat advantage allows him to outperform a fully-built Long Fei in offensive and defensive rallies, he offers almost no value for Bear Hunt due to his defensive widget and limited offensive skills to contribute to the non-infantry troops that are actually dealing the majority of damage. Still, he does well in solo marches due to the diversity of his skill codes in his kit and the symmetric nature of the battle in rewarding both offensive and defensive skills.\n\nFor Conquest and Arena modes, Triton is designed as a damage-dealing melee hero, though this role is fundamentally flawed within Kingshot's current mechanics. His kit includes \"Tidewill,\" which grants 2 seconds of invulnerability followed by a low-multiplier AoE, and \"Regal Wrath,\" which provides a 50% uptime buff to attack (24%) and defense (48%). He also utilizes \"Striking Hit\" to pressure the backline with random 28% damage procs on normal attacks. Despite these offensive leanings, Triton suffers because his base attack is only slightly higher than Gen 4 cavalry Margot, and the Arena does not reward the high risk of placing a damage dealer on the frontline.\n\nHis true utility remains his massive health and defense stats, which guarantee him a spot in top Gen 6 teams, even if his skills mistakenly try to bolster his weakest stats rather than his strongest. He is may have poor longevity in the meta compared to Sophia or Yang and will likely be quickly replaced by future infantry tanks like Charles. The potential thing that could save him from this fate is the 2 second invulnerability from \"Tidewill\" which may still have good use as a stalling tactic until it appears in a future generation infantry hero. Ultimately, Triton is a necessary investment only for high-spending players responsible for holding defensive garrisons; free-to-play players who have already built Long Fei can safely pass on him.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Unique joiner ability for PvP",
+      "High base stats make up for ability weakness and displace Long Fei",
+      "Mismatch of skills and stats in Arena, but again, high stats put him in top formations",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Sophia",
+    "one_line_strategy": "Gen 6 defensive cavalry hero with complex Expedition skillset and Arena crowd control specialist",
+    "flavor_text": "She doesn't need an army when yours will do just fine.",
+    "youtube_link": "https://youtu.be/whfROU_D3wM",
+    "strategic_summary": "In Expedition mode, Sophia is the Generation 6 mythic cavalry hero and serves as the Roulette Wheel hero in Kingshot, making her the most accessible option for free-to-play players in her generation. In fact, she is positioned as the first free-to-play friendly defensive cavalry since Generation 1's Jabel. Her priority skill provides a 40% chance to reduce damage taken by 50%, a powerful defensive staple from past cavalry heroes, though it shares a skill code with Long Fei, which limits their synergy if used together.\n\nHer unique value comes from the interaction between \"Terror - Deathblow\" and \"Terror - Annihilation\"; the former applies a \"terror\" status and grants a massive 200% extra damage boost specifically to cavalry, while the latter adds a 75% damage bonus for all troop types against terrified targets. There are also some quirks with how these abilities are coded under-the-hood that I go into more in my video guide. Despite these high multipliers, Sophia is unsuitable for Bear Hunt because she possesses a defensive-activating widget (15% lethality) and a kit that requires longer battles to reach its average 37.5% damage increase.\n\nAdditionally, one of her skills does not interact with the bear given the way both are coded. However, for spenders managing 60/40 garrison defenses, she is best-in-slot, easily outperforming Margot due to her superior base stats and cavalry-specific buffs. With Thrud, the competition is a little closer. In general, Sophia will give you better overall results, but Thrud will likely give you a better distribution of opposition troop loses among archers and cavalry, which may be more beneficial depending on your specific combat setting.\n\nFor Conquest and Arena modes, Sophia acts as a high-attack crowd-control disruptor, boasting a base attack stat nearly equal to the top Gen 5 archer, Vivian. Her defining mechanic is the \"confused\" status effect introduced by \"Puppet Master,\" which forces opponents to attack their own allies; when this triggers on the opposing backline, it causes them to effectively destroy themselves. This utility is enhanced by her widget, which grants a confusion chance on every normal attack, and \"Scalding Mark,\" which increases the damage targets take (from all your heroes and escort troops) for 4 seconds. Her \"Lash\" modifier skill to \"Scalding Mark\" is somewhat selfish as it only boosts her own damage dealt to marked targets, but her overall kit is still effective.\n\nHer Arena kit should have more longevity than e.g. Triton’s because her crowd control and damage-amplification abilities scale with the power of future heroes on your side and the opposing heroes. Similar to Petra in Generation 3, her ability to introduce randomness into combat also makes her a decent choice for trying to progress on tricky Conquest Stages.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Strong defensive cavalry hero who fits well into 60/40 garrison",
+      "Unique skill mechanics require battle modes with many turns (e.g. PvP rallies) to shine",
+      "Weak choice for bear hunt due to mechanisms of skill coding",
+      "Arena skill kit scales well as other heroes become more powerful",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Ava",
+    "one_line_strategy": "Get her for Bear Hunt and never look back",
+    "flavor_text": "Not all artists are used to painting on a canvas that is screaming.",
+    "youtube_link": "https://youtu.be/rSx7Kn9br8A",
+    "strategic_summary": "In Expedition mode, Ava is the Generation 7 mythic cavalry hero and stands out as the premier long-term offensive investment of her generation in Kingshot. She is the very first cavalry hero to feature straight offense across the board by pairing a 15% offensive lethality widget with three damage-enhancing Expedition skills. Her priority skill, \"Dissolution,\" reduces opposing squad defense by 25%. Under the hood, this acts as a 25% damage increase under a unique Opponent Squad Defense Down skill code that does not appear on any other hero, guaranteeing it multiplies cleanly for its full value both as a rally leader and as an S-tier Bear Hunt joiner.\n\nHer second skill, \"Chiaroscuro,\" applies an Opponent Damage Taken Up debuff of 50% for half the turns it is active. Our testing confirmed it functions as written: in Bear Hunt’s 10-turn format, it activates on 4 turns for an effective 20% offensive boost (still highly valuable thanks to its rarer skill code), while converging toward its full 25% value in longer PvP battles. Her kit is rounded out by \"Light and Cold\", a reliable, though more common, 25% lethality buff. As such, Ava delivers near-maximum offensive efficiency. In our Expedition simulator, she begins outperforming a maxed-out Petra in Bear Hunt at just 4 stars with a Level 4 widget. Because cavalry make up a small fraction of Bear formations and rely far more on skills than base stats, Ava should remain a top-tier Bear Hunt staple for multiple generations, making her the best stretch pickup for free-to-play and low-spending players beyond the Roulette Wheel.\n\nFor Conquest and Arena modes, Ava’s stat sheet is a bit deceptive. Her base attack (7,126) sits just 74 points shy of Generation 6 archer Yang, while her base health (71,262) nearly matches Generation 5 infantry tank Long Fei. Despite that high attack, our Conquest Simulator shows that neither her \"Color Bomb\" AoE nor her \"Corruption Bomb\" debuff are major drivers of battle outcomes. Instead, her third skill, \"Disguise Pigment\" (+75% defense), is by far her most impactful ability, complemented by her widget skill, \"Radiance,\" which reduces the attack of poisoned targets by 15%.\n\nRather than acting as a primary damage carry, Ava functions in Generation 7 Conquest as a defensive, uptime-oriented support hero whose job is to keep Wee & Woo alive. While she slots nicely into Generation 7 Arena lineups (especially if you are already building her for Bear Hunt) defensively slanted Conquest heroes age poorly against 20% generation-over-generation stat jumps, unless they have a unique defensive ability. In Ava's case, she does not have one. With Generation 8’s Liz outclassing her across the board in Conquest and bringing such skills, Ava’s true value remains firmly anchored in Expedition mode.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Pure offensive design of skills and widget suggests new top-tier investment for Bear hunt",
+      "Unusual skillcode first skill makes her a great joiner for offensive and defensive rallies",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Charles",
+    "one_line_strategy": "Gen 7 defensive infantry hero with potentially poor skill design; use caution when investing",
+    "flavor_text": "Only one kingdom heir ever came with a maintenance manual.",
+    "youtube_link": "https://youtu.be/RoULreCxx58",
+    "strategic_summary": "In Kingshot’s Expedition mode, Charles is the Generation 7 mythic infantry hero and continues the streak of six consecutive generations of defensive-widget infantry, providing a multiplicative 15% defender squad health bonus alongside three defensive skills. On the surface, his kit looks underwhelming because his first two skills cap at 20%. And under Kingshot’s combat formula, a 20% defensive reduction sits in the denominator, acting just the same as a 20% health boost rather than the usual 25% benchmark. However, the rarity of his skill codes become a redeeming quality, and it is only apparent once you do the skill-code math.\n\nHis priority skill, \"Intimidation,\" applies a 20% Opponent Lethality Down debuff, which is a rare skill code that multiplies cleanly.  Although by Generation 7 it is crowded out of optimal rally-joiner slots by a wide range 25% alternatives (leaving him roughly alongside Fahd or Eric with their rare 20% skill codes that have fallen out of meta byt his point). His second skill, \"Iron Body,\" grants 20% Damage Taken Down skill code. While the pool of heroes with that skill code looks crowded on paper (Long Fei, Sophia, Thrud, Howard, Chenko), those particular heroes's skills rarely appear alongside Charles in a rally, allowing Iron Body to stay nicely multiplicative in rallies and solo marches. Paired with a straightforward 25% Health Up on his third skill, Charles pulls his effective value surprisingly close to standard 25% kits in well-planned rallies as well as solo march matchups. He offers zero value in Bear Hunt, so never use him as a leader or joiner there. However in PvP he outperforms Generation 6’s Triton across 50/20/30, 60/40, and 50/0/50 garrisons, and even serves as best-in-slot offensive PvP infantry in Generation 7 simply because raw stats have outpaced older offensive infantry widgets like Amadeus.\n\nFor Conquest and Arena modes, Charles becomes the first hero in the game to break 100,000 base health (106,892 at 5-stars), though his kit suffers from a familiar infantry mismatch of attack-oriented mechanics on a lower-attack troop type. His first skill, \"Vengeance,\" fires at most once per match (and often not at all against Generation 8 teams), with our Conquest Simulator showing almost no change in win rates when it is toggled off. Similarly, \"Nimble Soul\" (a 50% dodge chance) sounds strong on paper and plays into traditional tank infantry conquest builts, but similar testing in our Conquest Simulator confirms it does not meaningfully shift battle outcomes.\n\nAlmost all of Charles’s Conquest value comes from just two uptime-extending abilities: \"Parting Gift,\" which grants an unlisted brief invulnerability window while dealing his biggest damage to enemies bunched up on the frontline, and his widget skill, \"Mechanic,\" which restores health and boosts defense by 30% when below half health. That makes him a solid frontline tank (or occasional backline wall) in Generation 7 and into Generation 8, sitting well behind Wee & Woo and roughly on par with Ava in the uptime-protection role. By Comparison, Charles’s Expedition shelf life is sharply limited by Generation 8’s Diego arriving on the Roulette Wheel, where Diego outperforms Charles across the board, particulalry in defensive rallies. Free-to-play, low, and even mid-spending players stretching widgets for Ava and Wee & Woo can safely skip Charles; he is primarily a pickup for dedicated spenders and rally leaders who want top PvP infantry specifically during Generation 7.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "Designed as defensive garrison hero, but suffers from two 20%-capped defensive skills",
+      "Potentially strong joiner ability for PvP garrisons, but need more testing to confirm",
+      "Mismatch of offensive skills and defensive stats in Arena; needs more testing to understand impact",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Wee & Woo",
+    "one_line_strategy": "Mandatory archer hero pickup from Hero Roulette for Expedition and Arena",
+    "flavor_text": "Two riders. One hero. No regrets.",
+    "youtube_link": "https://youtu.be/HYWIJ3hPZ84",
+    "strategic_summary": "In Expedition mode, Wee & Woo are the Generation 7 mythic archer hero pair and serve as the Roulette Wheel hero, making them the most accessible pickup of the generation for free-to-play and low-spending players. They carry a defensive widget granting up to 15% defender attack. This makes them the first defensive archer since Generation 5’s Vivian and the first defensive wheel archer since Generation 1’s Saul. Their priority skill, \"Artillerymen,\" splits its bonus across two offensive skill codes: 15% Attack Up and 10% Lethality Up. In a solo march, those two codes multiply together for an effective 26.5% boost, and in rallies they add valuable skill-code diversity, immediately making Wee & Woo one of the strongest rally joiners in the game.\nTheir second skill, \"Chain Shelling,\" deals 30% extra damage to archers, 25% to infantry, and 0% to cavalry. This means its PvP value swings depending on whether you face a 60/40 or a 50/0/50 formation, while functioning as a clean 25% damage boost on Bear Hunt since the Bear is coded as all infantry in Kingshot. Their third skill, \"Boom Boom,\" mirrors Generation 2 Marlin’s \"Dynamo\" with a 50% chance for 50% extra damage (25% expected value). For garrison leaders, Wee & Woo are a major milestone: they are the first defensive archer to dethrone Saul in 60/40 garrisons, with our Combat Simulator showing Saul needs roughly 8% more troops to match them. Even without an offensive widget, their massive Generation 7 archer base stats make them a strong Bear Hunt fallback for players who skipped Yang. They can even outperform Yang on accounts below roughly 700–750% average non-hero archer offensive stats. In this situation, the additive base stats outweigh Yang’s multiplicative widget.\nFor Conquest and Arena modes, Wee & Woo are in a league of their own. They boast the highest base attack in the game at release (8,656) and are the first hero in Kingshot whose basic auto-attack is an Area of Effect attack. That foundation is stacked with \"High Ground\" (a massive 420% AoE multiplier that devastates grouped-up enemies), \"Incendiaries\" (another AoE with a 2-second residual burn), and \"Frontal Support\" (+26% attack). Their widget skill, \"Zero Sympathy,\" adds up to 14% attack speed to all heroes and escorts. While extra attack speed can occasionally shift skill-timing cadences in specific hero matchups, the raw attack and stat gains from leveling the widget easily outweigh that quirk.\nAcross our Conquest simulator testing, Wee & Woo are the single best Conquest hero in both Generation 7 and Generation 8 rosters, roughly as impactful as Ava and Charles combined! While I rarely recommend investing in heroes for Conquest, Wee & Woo’s outsized impact challenges that rule. Every player should build them on the wheel, though free-to-play and low spenders should be intentional if pushing past 4 stars or leveling their widget, since a defensive widget does little for Bear Hunt, extra investment is primarily a play for Conquest dominance, solo-march modes like Mystic Trials and Tri-Alliance Clash, or (for spenders) top-tier garrison defense that stays relevant even after Generation 8’s Luna takes over Bear Hunt.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "First defensive widget archer Hero Roulette option since Saul in Gen 1",
+      "Gen 7 stat creep and 3 offensive skills make him viable for Bear Hunt rally lead in a pinch",
+      "Unique joiner ability with a mix of offensive skill codes is ideal for Bear Joiner",
+      "Wildly strong Arena hero with AoE basic attack",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Diego",
+    "one_line_strategy": "Hero Roulette infantry hero with exceptional skill kit",
+    "flavor_text": "The hardest part of Diego's every duel was finding one worth having.",
+    "youtube_link": "",
+    "strategic_summary": "**PRELIMINARY OUTLOOK WHILE TESTING UNDERWAY**\nDespite being yet another defensive widget infantry hero (adding Defense stats to Garrisons), there is a lot to like about Diego, especially compared to the previous infantry generations. This is great news for free-to-play players as well, since he is on the Hero Roulette wheel this generation. To start, his \"Defensive Guidance\" ability is a fantastic joiner ability. It's a 15% Defense up and 10% Health up ability, basically the inverse of Saul's joiner ability. These split skills tend to make some of the best joiner skills in the game, and they are also helpful in solo marches as well given the multiplicative relationship of the two skill code components create an effective value greater than the usual 25% benchmark. This is followed by two further skills that both have 25% effective values: Piercing Aura (50% chance of 50% damage up) and Cold Frost (25% Lethality up).\n\nThis makes him the first infantry hero since arguably Zoe with all three Expedition skills having an effective value of 25%. Given that two of his skills are offensive in nature, we expect that this will lead to him getting higher Bear Hunt damage contributions than either Alcar or Zoe (although he will still fall behind the pay-to-win heroes Amadeus and Helga). This needs to be further confirmed via testing. However, in PvP setting (both rallies and solo marches) this superiority of skills and enhanced infantry stats gives an even clearer path to him making an impactful contribution on any team.\n\nDiego's skill kit in Conquest appears to be a bit harder to parse and will require extensive testing. There is a potential mismatch between his \"Undefendable\" skill being based on Attack stat and the generally lower Attack values that infantry get in Kingshot; however, the multiplier is big enough that it could make up for it. His 2nd ability may also be impactful depending on their range of effect, particularly if it allows him to stack many attack bonuses simultaneously. The \"Shadow Flicker\" ability's high Crit Rate (Kingshot code for instant defeat of opposing troop) and the \"Doomblade\" ability's damage reflection enhancement to his shield may all combine to make him one of the few viable damage-dealing infantry in game. Still, the lack of AoE damage dealing potential may make him less of a threat than his Gen 8 counterparts. Provided players are able to stack enough Attack to boost his shield and give him some uptime, he could be a well-balanced off-tank alongside Charles in top teams.",
+    "acquisition_source": "Hero Roulette",
+    "key_details": [
+      "Amazing split skill code joiner ability",
+      "Finally an infantry with 3 skills with 25% expected value",
+      "Can be a bear leader in a pinch; never send as a joiner",
+      "Intruiging offensive infantry Conquest skill kit",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "has_data": true
+  },
+  {
+    "name": "Liz",
+    "one_line_strategy": "Build her if you run high-Cavalry formations or want to win in Arena",
+    "flavor_text": "Liz solved her Kingdom's greatest problems. Unfortunately, she also created several new ones.",
+    "youtube_link": "",
+    "strategic_summary": "**PRELIMINARY OUTLOOK WHILE TESTING UNDERWAY**\nLiz comes with an interesting Expedition skill kit that sets her up well to be a great 60/40 garrison leader. Her widget ability, \"Power Mix\", is a defensive activation one, but provides a multiplicative lethality bonus to all troops. This positions her to be more effective in garrison formations. Her joiner ability is \"Alloyed Agent\", which provides a 50% chance to provide 50% lethality to all troops every turn. Generally these percent chance-based abilities do not stack with themselves (although we have confirmed exceptions to Kingshot Support's official position, such as Rosa). In any case, there is no shortage of constant 25% Lethality joiners that don't carry this risk, which makes this a common skill code for another joiner. Still, it will be great for solo marches or rallies that she leads due to the 25% expected value.\n\nHer \"Vitalist Potion\" ability provides a flat 25% Health bonus to all troops, which is right on the benchmark for a top skill. However, the most interesting skill she brings is \"Horsemaster\". A 50% chance of 150% extra damage is an expected value of 75%, well above the 25% benchmark, but the catch is it only works for Cavalry troops. If the three troop fractions were always evenly split and had the same base offensive factor, then this would be like a 25% bonus, but the reality is that they are not. Still, this might tip the balance for Cavalry-heavy formations like 60/40 and give them an advantage in the Gen 8 meta\n\nIn Conquest mode, Liz is positioned as a high threat AoE damage dealer, especially through her main skill, \"Bubbletopia\", which gets further enhanced by her Conquest widget ability. She also comes with a self attack speed bonus as well as some mild crowd control in the form of an AoE slowing effect. These skills, along with the increased stats from Generation 8, will likely position her on top competitive arena teams.",
+    "acquisition_source": "Featured Hero",
+    "key_details": [
+      "High skill values, but one of them is Cavalry-only",
+      "Well-positioned for 60/40 Garrison leading",
+      "High AoE threat with slight crowd control in Arena",
+      "",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  },
+  {
+    "name": "Luna",
+    "one_line_strategy": "Amazing PvP Archer hero in Arena and PvP offensive formations",
+    "flavor_text": "Every victory sharpens the arrow that follows.",
+    "youtube_link": "",
+    "strategic_summary": "**PRELIMINARY OUTLOOK WHILE TESTING UNDERWAY**\nLuna looks set to be the offensive PvP counter to a 60/40 Garrison formation with Liz. She comes with an offensive-activated widget that provides a (multiplicative) bonus to Attack. Similar to Liz, she has two Expedition skills that impact all troops and one skill that impacts only her own troop type (Archers). Her primary Expedition skill, \"Driving Light\", is a flat 25% bonus to Attack, which makes her an excellent rally joiner for PvP or Bear Hunt, identical to Amane or Margot. Although at this point in the game and the number of accessible joiner options, it doesn't contribute much to Luna's investment case. Her \"Woodland Vengeance\" skill is a 50% opponent attack down skill that is up 50% of the time (provided testing proves it works as described), giving it an effective value of 25%. This is only the second instance of this skill code in game (after Eric's joiner ability), which means it will likely have a multiplicative effect with all other hero skill codes in a rally (or solo march), enhancing its value further.\n\nThis brings us to her final skill, \"Arrowflash\". On paper, it sounds like an always-active 50% damage boost to Archers, which would be an amazing skill for high-Archer formations. However, in past generations, there have been edge cases with similar skills that make them not work as expected, so it needs to be tested if this skill applies to Archer Volley and Howling Wind skills, since sometimes these troop-abilities get excluded from such calculations. Assuming it does indeed work this way, we expect to see her used extensively in PvP offensive formations and possibly Bear Hunt. The Bear Hunt case is a little more challenging to lay out because despite the offensive-activated widget, only 2 of Luna's three skills are offensive (reducing opponent attack doesn't help the bear). Still, if we consider how high of a fraction Archers make in Bear Hunt formations, the Arrowflash skill almost counts as 2 skills, and she is bringing increased archer base stats. So she will likely be superior in Bear Hunt to Yang as well as Wee & Woo, but testing will be required to see how much better and if it makes a reasonable investment case for a player considering what to do with their orange hero shards.\n\nIn Conquest mode, the case is much more clear cut on how effective she will be. She comes with two Area of Effect damage abilities, \"Starfall\" and \"Arrowstorm\", the former of which also provides an AoE stun to opponents. These make excellent use of her highest-in-the-game Hero Attack stat, but her \"One Hunt\" skill pushes it even further! Every opponent she defeats improves her attack by an additional 2.5% (up to 15 stacks, or 30%). Finally, her widget ability, \"Stars' Glory\", gives her essentially a body double that will last for 5 seconds, or until a certain percentage of her Health is depleted (whichever comes first). This will be especially helpful for those close matches where she is the last hero standing in the back left Arena slot.",
+    "acquisition_source": "Hall of Heroes",
+    "key_details": [
+      "Abilities complement high-archer formations",
+      "Set to be a great 50/0/50 counter to Liz 60/40 Garrisons",
+      "Offensive widget and high archer stats will be strong for Bear Hunt, despite having a defensive skill",
+      "Great rally joiner ability, but commonly found in other heroes",
+      "",
+      ""
+    ],
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "has_data": true
+  }
+]

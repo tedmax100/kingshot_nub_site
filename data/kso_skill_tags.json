@@ -1,0 +1,3100 @@
+[
+  {
+    "id": "olive",
+    "name": "Olive",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Rare",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 3
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Rain of Arrows",
+        "description": "Olive launches a hail of arrows, dealing Attack*%{n1}% Area of Effect Damage around the target.",
+        "upgrades": [
+          180,
+          198,
+          216,
+          234,
+          252
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Target Lock",
+        "description": "Olive paints a bullseye on a target, raising damage inflicted on the target by %{n1}% for this attack.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "forrest",
+    "name": "Forrest",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Rare",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Axe Whirl",
+        "description": "Forrest's axe pirouette deals damage of Attack*%{n1}% per 0.5s to nearby enemies for 3s.",
+        "upgrades": [
+          80,
+          88,
+          96,
+          104,
+          110
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Razor Sharp",
+        "description": "Forrest's sharpened axe deals %{n1}% more damage per second.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "edwin",
+    "name": "Edwin",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Rare",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 1
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Shrapnel Load",
+        "description": "Edwin throws out a homemade explosive, dealing Attack *%{n1}% Area of Effect Damage to the target and its nearby enemies.",
+        "upgrades": [
+          140,
+          154,
+          168,
+          182,
+          196
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Detonate",
+        "description": "Edwin's explosives have a %{n1}% chance of stunning the targets for %{n2}s.",
+        "upgrades": [
+          10,
+          15,
+          15,
+          20,
+          20
+        ],
+        "tags": [
+          "stun_cc",
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "seth",
+    "name": "Seth",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Rare",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 1,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Hammer Burn",
+        "description": "Seth swings his hammer forward in a devastating arc, dealing Attack*%{n1}% damage.",
+        "upgrades": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Armor Enhancement",
+        "description": "Seth upgrades his armor to reduce damage taken by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "diana",
+    "name": "Diana",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1,
+      "pvp_garrison_lead": 1,
+      "pvp_joiner": 1,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Incendiary Arrows",
+        "description": "Diana fires an Incendiary Shot, dealing Attack*%{n1}% damage to the target and Attack*%{n2}% damage to nearby enemies.",
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Sharpshooter",
+        "description": "Increases Attack Speed by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Deadly Strike",
+        "description": "With a sharp eye for vulnerabilities, Diana increases her Crit Rate by %{n1}%.",
+        "upgrades": [
+          7,
+          10,
+          13,
+          16,
+          20
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "quinn",
+    "name": "Quinn",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Headshot",
+        "description": "The upgraded Crossbow deals Attack *%{n1}% damage.",
+        "upgrades": [
+          400,
+          440,
+          480,
+          520,
+          560
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Quick Shot",
+        "description": "Years of training increases Quinn's Attack Speed by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Natural Selection",
+        "description": "Quinn's expert survival skills increase his damage dealt by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "chenko",
+    "name": "Chenko",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 3,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Burst Fire",
+        "description": "Unleashes a rapid barrage, dealing Attack*%{n1}% damage to enemies in front every 0.5s for 2s.",
+        "upgrades": [
+          55,
+          60,
+          65,
+          70,
+          75
+        ],
+        "tags": [
+          "aoe",
+          "frontal"
+        ],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Defense Upgrade",
+        "description": "Chenko upgrades her armor, increasing Defense by %{n1}%.",
+        "upgrades": [
+          25,
+          37.5,
+          50,
+          62.5,
+          70
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Weapon Upgrade",
+        "description": "Chenko's upgraded weapon boosts Attack by %{n1}%.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "howard",
+    "name": "Howard",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Shielded Strike",
+        "description": "Howard gives an enemy a solid whack with his heavy shield, knocking the target back while dealing Attack*%{n1}% Area of Effect damage.",
+        "upgrades": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc",
+          "shield_invuln"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Joint Defense",
+        "description": "Howard leads the effort to fortify defenses, increasing Defense by %{n1}% for all heroes.",
+        "upgrades": [
+          5,
+          7.5,
+          10,
+          12.5,
+          15
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Shield Block",
+        "description": "Howard trades in his shield for an upgraded model, reducing damage taken by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [
+          "shield_invuln"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "gordon",
+    "name": "Gordon",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "BBQ Feast",
+        "description": "Gordon prepares a lavish feast, restoring Health by Attack*%{n1}% to all troops and increasing Attack by %{n2}% for all troops for 4s.",
+        "tags": [
+          "heal"
+        ],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Culinary Chaos",
+        "description": "Gordon's life in a chaotic kitchen reduces his damage taken by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Emergency Snack",
+        "description": "Gordon's regular snacking restores Health equal to Attack*%{n1}% every 5s.",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {
+          "tick_interval_s": 5
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "fahd",
+    "name": "Fahd",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 2
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Sandstorm",
+        "description": "The blinding sandstorm reduces all Enemy Squads' Attack by %{n1}% for 2s.",
+        "upgrades": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Eagle Wings",
+        "description": "After unleashing the \"Sandstorm\", Fahd's eagle directs allies' attack, increasing his and nearby friendly Squads' Attack by %{n1}% for 2s.",
+        "upgrades": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Dune General",
+        "description": "The harsh desert has given Fahd a strong sense for when to pounce, increasing his Attack Speed by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "amane",
+    "name": "Amane",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 3
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Sakura Blossom",
+        "description": "Amane summons a protective enchantment, increasing all Hero and Escorts' Attack by %{n1}% and Attack Speed by %{n2}% for 4s.",
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Fire Sigil",
+        "description": "Amane lobs a fiery sigil against the enemy, dealing Attack*%{n1}% damage.",
+        "upgrades": [
+          150,
+          165,
+          180,
+          195,
+          210
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Divine Melody",
+        "description": "The dance of the umbrella is the dance of the Blade. Every 3 basic attacks increases Amane's Attack Speed by %{n1}% until the end of the battle.",
+        "upgrades": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "yeonwoo",
+    "name": "Yeonwoo",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Epic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 2,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 5,
+      "solo_march_combat": 2,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Petalbloom",
+        "description": "Yeonwoo arcs Petalbloom outward in three waves, dealing Attack *100%, Attack *%{n1}%, and Attack *%{n2}% damage respectively, with the third being area of effect damage.",
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Falling Swallow",
+        "description": "The Falling Swallow technique weaves confusion in enemy ranks, dealing Attack*%{n1}% damage and reducing target Attack Speed by %{n2}% for 2s.",
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Twin Fangs",
+        "description": "Yeonwoo's unusual duel form is devilishly difficult to defend against, increasing Attack by %{n1}%.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "jabel",
+    "name": "Jabel",
+    "type": "Cavalry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Gallant Throw",
+        "description": "Throws a spear that pierces defenses, dealing Attack*%{n1}% area of effect damage and pinning the targets for 1.5s.",
+        "upgrades": [
+          180,
+          198,
+          216,
+          234,
+          252
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Brave the Storm",
+        "description": "A true knight bravely confronts enemies, dealing Attack*%{n1}% damage to the target.",
+        "upgrades": [
+          150,
+          165,
+          180,
+          195,
+          210
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Persistence",
+        "description": "Adversity ignites endless potential, increasing Attack Speed by %{n1}% when Health is below 50%.",
+        "upgrades": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "tags": [
+          "heal",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Crimson Spirit",
+        "description": "Jabel's will to win helps to breakthrough her limitations, increasing damage dealt by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "saul",
+    "name": "Saul",
+    "type": "Archer",
+    "generation": 1,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 3
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Rapid Fire",
+        "description": "Delivers multiple hits, each dealing Attack*%{n1}% damage each and stunning the target for 2s.",
+        "upgrades": [
+          55,
+          60,
+          65,
+          70,
+          75
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Final Prayer",
+        "description": "When Health is below 50%, Saul's Defense is increased by %{n1}%.",
+        "upgrades": [
+          50,
+          75,
+          100,
+          125,
+          150
+        ],
+        "tags": [
+          "heal",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Superior Techniques",
+        "description": "Increases Attack Speed by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Fearless Advance",
+        "description": "Saul's burst of strong determination under extreme situation increases his attack by %{n1}%.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "helga",
+    "name": "Helga",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Antler Assault",
+        "description": "Performs an antler charge, dealing Attack*%{n1}% area of effect damage, knocking the targets back, and stunning them for 1s.",
+        "upgrades": [
+          160,
+          176,
+          192,
+          208,
+          224
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Spear Charge",
+        "description": "Deals Attack*%{n1}% damage to the target.",
+        "upgrades": [
+          150,
+          165,
+          180,
+          195,
+          210
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Fury",
+        "description": "When taking damage, there is a 10% chance of increasing Attack by %{n1}% for 3s. Stacks up to 5 times.",
+        "upgrades": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Valiant Fury",
+        "description": "Fueled by fury, Helga increases her damage dealt by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "amadeus",
+    "name": "Amadeus",
+    "type": "Infantry",
+    "generation": 1,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Combo Slash",
+        "description": "Amadeus casts enemies in the target area upward followed by three powerful slashes, each dealing Attack*%{n1}% damage.",
+        "upgrades": [
+          160,
+          176,
+          192,
+          208,
+          224
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Arcane Swordship",
+        "description": "Amadeus releases a burst of arcane energy with each sword slash, dealing Attack*%{n1}% damage to frontal foes.",
+        "upgrades": [
+          15,
+          17,
+          19,
+          21,
+          23
+        ],
+        "tags": [
+          "frontal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "notes": "Hits frontline only.",
+        "source_note": "override"
+      },
+      {
+        "mode": "conquest",
+        "name": "Onslaught",
+        "description": "Amadeus is a master at pressing his advantage, increasing Attack by %{n1}% when Health is above 50%.",
+        "upgrades": [
+          16,
+          24,
+          32,
+          40,
+          48
+        ],
+        "tags": [
+          "heal",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Double Parry",
+        "description": "Amadeus is a skillful parrier, reducing damage taken by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "zoe",
+    "name": "Zoe",
+    "type": "Infantry",
+    "generation": 2,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Shield Strike",
+        "description": "Zoe's unpredictable attacks easily enweb foes, dealing Attack*%{n1}% damage every 0.5s and amplifying damage taken by the target by %{n2}% for 2s.",
+        "tags": [],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Agony Rush",
+        "description": "Zoe requires pain to reach peak physical performance. Zoe immediately regains %{n1}% of max Health under 50% Health. Can only activate once per battle.",
+        "upgrades": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "tags": [
+          "heal",
+          "once_per_battle",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "notes": "Heals 40% max HP once per battle below 50% HP (self only).",
+        "source_note": "override"
+      },
+      {
+        "mode": "conquest",
+        "name": "Holy Might",
+        "description": "Zoe inspires her fellow warriors to battle, boosting your heroes' Attack Speed by %{n1}%.",
+        "upgrades": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Death Or Glory",
+        "description": "Zoe's inner demon is awakened only by pain. Gaining %{n1}% increased Attack until the end of battle once \"Agony Rush\" is triggered.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "hilde",
+    "name": "Hilde",
+    "type": "Cavalry",
+    "generation": 2,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Rejuvenating Plea",
+        "description": "Immediately restores Health equal to her Attack*%{n1}% to all friendly heroes.",
+        "upgrades": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Redeemer",
+        "description": "Injury is no match for Hilde's redeeming invocations. Immediately restores Health equal to her Attack*%{n1}% to the weakest friendly hero.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Intimidation",
+        "description": "Psychological warfare is an age-old tactic. Disables the enemy target for 1s while dealing Attack*%{n1}% damage.",
+        "upgrades": [
+          140,
+          154,
+          168,
+          182,
+          196
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Holy Invocation",
+        "description": "Soldiers swear by Hilde's everyday miracles, increasing her healing effects by %{n1}%.",
+        "upgrades": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "marlin",
+    "name": "Marlin",
+    "type": "Archer",
+    "generation": 2,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Tidal Rush",
+        "description": "Marlin is a tidal force on the battlefield, literally and figuratively, when he unleashes a pulse dealing %{n1}% Area of Effect damage and immobilizing the enemy for 1.5s.",
+        "upgrades": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Fermented Blow",
+        "description": "Marlin's deadly airborne concoction deals Attack*%{n1}% Area of Effect damage.",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Lucky Hit",
+        "description": "Good fortune inevitably follows bad. Marlin stuns targets for %{n2}s after every %{n1} strikes.",
+        "upgrades": [
+          8,
+          7,
+          7,
+          6,
+          5
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Servant of Wine",
+        "description": "There's no battlefield pick-me-up like Marlin's special brew, healing your weakest hero by Attack*%{n1}% with each basic attack.",
+        "upgrades": [
+          5,
+          7.5,
+          10,
+          12.5,
+          15
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "eric",
+    "name": "Eric",
+    "type": "Infantry",
+    "generation": 3,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Ground Shock",
+        "description": "Eric imperils the ground with an almighty smash of his blessed hammer, dealing Attack* %{n1}% damage to the target ahead while reducing targets' Attack Speed by 50% for 4s.",
+        "upgrades": [
+          120,
+          132,
+          144,
+          156,
+          168
+        ],
+        "tags": [
+          "frontal",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Veterancy",
+        "description": "Battle blows and armor scars are naught but glory for a paladin. Attacks against Eric have a %{n1}% chance of increasing Defense by %{n2}% for 2s. Max 5 stacks.",
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Hammer of Justice",
+        "description": "Eric casts his warhammer into the ground, dealing Attack* %{n1}% damage in a fan-shaped arc with a 30% chance of stunning the targets for 1s.",
+        "upgrades": [
+          80,
+          88,
+          96,
+          104,
+          112
+        ],
+        "tags": [
+          "aoe",
+          "frontal",
+          "stun_cc",
+          "proc_chance"
+        ],
+        "timing": {
+          "durations_s": [
+            1
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Blessed Hammer",
+        "description": "Eric trusts not himself but his blessed warhammer, increasing damage by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "jaeger",
+    "name": "Jaeger",
+    "type": "Archer",
+    "generation": 3,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 3,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Fatal Attraction",
+        "description": "Like a siren's deadly song, Jaeger deals Attack* %{n1}% damage to enemies in the target area and stuns them for 2s.",
+        "upgrades": [
+          160,
+          176,
+          192,
+          208,
+          224
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Game of Chance",
+        "description": "Jaeger's deadliest performances are also his most unpredictable. If successful, Jaeger deals Attack* %{n1}% damage or else restores target's Health equal to his Attack* 50%.",
+        "upgrades": [
+          220,
+          240,
+          260,
+          280,
+          300
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Rumormonger",
+        "description": "A wandering bard's knows how to take advantage of loose lips, increasing Enemy Damage Taken by %{n1}% for 3s.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Sound of Silence",
+        "description": "\"Hush now and watch the master work\".\nJaeger silences and prevents the target from using skills for %{n1}s (skills already cast are not affected), dealing Attack* %{n2}% damage.",
+        "upgrades": [
+          3,
+          3.5,
+          4,
+          4.5,
+          5
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "type": "Cavalry",
+    "generation": 3,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Dichotomy",
+        "description": "Petra throws a tarot card at an enemy, dealing Attack* %{n1}% damage and inflicting one of the following effects: reducing the target's Attack by 20% for 2s or stunning the target for 1.5s.",
+        "upgrades": [
+          270,
+          297,
+          324,
+          351,
+          378
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            2,
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Change of Fate",
+        "description": "Petra curses an enemy, dealing floating damage based on a base value of Petra's Attack* %{n1}%. The final damage is a random amount between 5% and 600% of that base value.",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "random_target"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Turn Card",
+        "description": "Petra reverses misfortune by healing a friendly hero with the lowest percentage of Health remaining based on a base value of Petra's Attack* %{n1}%. The final Health restored is a random amount ranging between 5% and 400% of that base value.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "random_target",
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Weighted Deck",
+        "description": "Petra has become more skilled at weighting the cards of fate in her favor, increasing the upper and lower limit of her fluctuating skills by %{n1}%.",
+        "upgrades": [
+          30,
+          60,
+          90,
+          120,
+          150
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "alcar",
+    "name": "Alcar",
+    "type": "Infantry",
+    "generation": 4,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Glorious Mark",
+        "description": "A Praetorian's glory is his strength. Alcar enters an invulnerable state (unable to move or cast skills, immune to control effects) and reduces Damage Taken by %{n1}% for nearby friendly squads for 2s.",
+        "upgrades": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "tags": [
+          "aoe",
+          "shield_invuln"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Boneshatter",
+        "description": "Alcar spears a line of enemies, dealing Attack*%{n1}% damage and increases the Damage Taken for enemies hit by 20% for 2s.",
+        "upgrades": [
+          70,
+          77,
+          84,
+          91,
+          98
+        ],
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Second Wind",
+        "description": "Alcar's loyalty to the old ways give him strength. \"Glorious Mark\" restores Attack*%{n1}% Health every second for 5s.",
+        "upgrades": [
+          30,
+          33,
+          36,
+          39,
+          42
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {
+          "durations_s": [
+            5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Flagbearer",
+        "description": "Glory is best shared. Glory Mark increases friendly Squads' Attack by %{n1}% for 2.5s.",
+        "upgrades": [
+          30,
+          33,
+          36,
+          39,
+          42
+        ],
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            2.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "rosa",
+    "name": "Rosa",
+    "type": "Archer",
+    "generation": 4,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 2,
+      "pvp_joiner": 2,
+      "solo_march_combat": 4,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Battle Focus",
+        "description": "A voluptuous figure, Rosa is used to drawing battlefield attention. Rosa clears all debuffs (control effects, etc.) for all squads and increases their Attack by %{n1}% for %{n2}s, during which they remain immune to debuffs.",
+        "upgrades": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "tags": [
+          "shield_invuln"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Flutterfang",
+        "description": "Rosa spins her fan blade out with dazzling ferocity, dealing Attack*%{n1}% damage to enemies in its path.",
+        "upgrades": [
+          220,
+          240,
+          260,
+          280,
+          300
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Swoon Chakra",
+        "description": "Rosa's dancing is a wonderful distraction from the tyranny of the battlefield, reducing' Attack Speed by %{n1}% and healing effects by %{n2}% for all enemy squads.",
+        "tags": [
+          "stun_cc",
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Night Reverie",
+        "description": "Upon casting Battle Focus, Rosa increases her Attack by %{n1}% until the end of the battle.",
+        "upgrades": [
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "margot",
+    "name": "Margot",
+    "type": "Cavalry",
+    "generation": 4,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Ambush",
+        "description": "Margot ambushes an enemy with bombs, dealing Attack*%{n1}% Area of Effect damage.",
+        "upgrades": [
+          300,
+          330,
+          360,
+          390,
+          420
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Parry",
+        "description": "Swords can be used offensively and defensively. Margot has %{n1}% chance of parrying, avoiding all damage from enemy attacks.",
+        "upgrades": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Stiletto",
+        "description": "Margot head-gouges the enemy (heroes first), dealing Attack*%{n1}% damage and immobilizing them for 1.5s.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "prioritizes_heroes",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "notes": "Targets enemy heroes first; immobilize 1.5s.",
+        "source_note": "override"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Indefensible",
+        "description": "\"You can't duck both blades\". Margot has a 40% chance of launching a second attack with each Normal Attack, dealing Attack*%{n1} damage.",
+        "upgrades": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "long-fei",
+    "name": "Long Fei",
+    "type": "Infantry",
+    "generation": 5,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Ambrosia",
+        "description": "Long Fei becomes one with the battlefield upon drinking his signature ambrosia, gaining %{n1}% Attack Speed and Immunity to control effects for 4s.",
+        "upgrades": [
+          80,
+          90,
+          100,
+          110,
+          120
+        ],
+        "tags": [
+          "shield_invuln"
+        ],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Above And Beyond",
+        "description": "The overconfidence of Long Fei's enemies is their weakness. Damage taken by Long Fei reduces by %{n1}% when under 50% health.",
+        "upgrades": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "tags": [
+          "heal",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Mountain Mover",
+        "description": "The warriors of the ancient way have taught Long Fei many secrets to survival. Long Fei gains %{n1}% Attack when under 50% health.",
+        "upgrades": [
+          16,
+          24,
+          32,
+          40,
+          48
+        ],
+        "tags": [
+          "heal",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Strong Brew",
+        "description": "Extends Ambrosia by 1.5s and restores Long Fei's health by %{n1}% of damage dealt.",
+        "upgrades": [
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "vivian",
+    "name": "Vivian",
+    "type": "Archer",
+    "generation": 5,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Gilded Barrage",
+        "description": "Vivian fires a coin bullet at the enemy back row (heroes first), dealing Attack*%{n1}% Area of Effect damage and reducing the targets' Attack Speed by 50% for 2 seconds.",
+        "upgrades": [
+          180,
+          198,
+          216,
+          234,
+          252
+        ],
+        "tags": [
+          "aoe",
+          "targets_backline",
+          "prioritizes_heroes",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "notes": "Skips front row; -50% attack speed 2s. Confirmed by 4 sources.",
+        "source_note": "override"
+      },
+      {
+        "mode": "conquest",
+        "name": "Lucky Strike",
+        "description": "Luck can turn the tide. Vivian fires at an enemy (heroes first), dealing Attack*%{n1}% damage with a 50% chance of dealing double damage.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "prioritizes_heroes",
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "notes": "50% chance double damage; heroes first.",
+        "source_note": "override"
+      },
+      {
+        "mode": "conquest",
+        "name": "Priceless Shot",
+        "description": "Vivian unleashes a devastating hail of massive coin bullets, dealing Attack*%{n1}% damage per second to enemies within range for 3s.",
+        "upgrades": [
+          35,
+          38.5,
+          42,
+          45.5,
+          49
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Refined Gunplay",
+        "description": "Vivian's refined shooting style lets her deal Attack*%{n1}% damage to a random enemy each time she casts a skill (heroes first).",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "prioritizes_heroes",
+          "random_target"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "thrud",
+    "name": "Thrud",
+    "type": "Cavalry",
+    "generation": 5,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Axe Flurry",
+        "description": "Thrud hurls five axes at random targets (heroes first), dealing Attack*%{n1}% Area of Effect damage.",
+        "upgrades": [
+          60,
+          66,
+          72,
+          78,
+          84
+        ],
+        "tags": [
+          "aoe",
+          "prioritizes_heroes",
+          "random_target"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Brutal Throw",
+        "description": "Thrud throws a spinning axe, dealing Attack*%{n1}% damage to enemies within range and stunning them for 1.5s.",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Feast of the Pack",
+        "description": "Thrud lets out a primal howl, increasing all squads' attack by %{n1}%.",
+        "upgrades": [
+          3,
+          3.5,
+          4,
+          4.5,
+          5
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Berserker's Edge",
+        "description": "While releasing Axe Flurry, Thrud has a %{n1}% chance of stunning the targets for %{n2}s.",
+        "upgrades": [
+          25,
+          27.5,
+          30,
+          32.5,
+          35
+        ],
+        "tags": [
+          "stun_cc",
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "yang",
+    "name": "Yang",
+    "type": "Archer",
+    "generation": 6,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 3,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 3,
+      "pvp_joiner": 3,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Kin Throw",
+        "description": "Yang delivers a rip-roaring Frostkin in a straight line against enemies, dealing Attack *%{n1}% area of effect damage plus the same amount on its return path.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Combo",
+        "description": "Yang's special firearm has a %{n1}% chance of inflicting a combo shot, dealing another round of damage to enemies.",
+        "upgrades": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "tags": [
+          "aoe",
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Deadshot",
+        "description": "Any bullet can inflict the critical blow to a hunter's prey when aimed just right. Yang enjoys a %{n1}% Crit Rate when dealing damage.",
+        "upgrades": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Quick Draw",
+        "description": "Yang's impressive muscle memory enables a five-shot barrage, dealing Attack *%{n1}% damage to a random enemy. If the target is an Escort, there is a %{n2}% chance of instantly knocking them down.",
+        "upgrades": [
+          40,
+          44,
+          48,
+          52,
+          56
+        ],
+        "tags": [
+          "random_target",
+          "stun_cc",
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "triton",
+    "name": "Triton",
+    "type": "Infantry",
+    "generation": 6,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Tidewill",
+        "description": "Triton surrounds himself with a barrier of waves that surges forward, gaining invulnerability for 2s before dealing Attack *%{n1}% Area of Effect damage.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe",
+          "shield_invuln"
+        ],
+        "timing": {
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Regal Wrath",
+        "description": "Triton channels the rage of the ruler within, increasing Attack by %{n1}% and Defense by %{n2}% for 4s.",
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Striking Hit",
+        "description": "Triton lashes the disobedient with shattering violence, dealing Attack *%{n1}% damage to a random enemy with every normal attack.",
+        "upgrades": [
+          20,
+          22,
+          24,
+          26,
+          28
+        ],
+        "tags": [
+          "random_target"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Magnetic Reformation",
+        "description": "An artifice of ancient modification, the scepter grants Triton %{n1}% increased damage.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "sophia",
+    "name": "Sophia",
+    "type": "Cavalry",
+    "generation": 6,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 2,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Puppet Master",
+        "description": "Sophia's subtle rose-magic saps enemy soldiers' resolve, dealing Attack *%{n1}% Area of Effect damage to enemies and confuses them for 1s. Confused enemies attacks all surrounding targets, friend and foe.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Scalding Mark",
+        "description": "Sophia attacks with her enchanted rose, dealing Attack *%{n1}% damage to targets and applies Scalding Mark, increasing target's damage taken by %{n2}% for 4s.",
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            4
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Scalding Mark - Lash",
+        "description": "Scalding Marks boost Sophia's Attack by %{n1}% and allows her to Lash afflicted targets, dealing %{n2}% increased damage.",
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Eyes of Obedience",
+        "description": "\"Loyalty to your Queen is your one and only purpose.\" Sophia's attacks have a %{n1}% chance of confusing the target for 1s. Confused enemies attacks all surrounding targets, friend and foe.",
+        "upgrades": [
+          2,
+          3.5,
+          5,
+          6.5,
+          8
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc",
+          "proc_chance"
+        ],
+        "timing": {
+          "durations_s": [
+            1
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "ava",
+    "name": "Ava",
+    "type": "Cavalry",
+    "generation": 7,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Color Bomb",
+        "description": "Some of the most visible colors can be the most poisonous. Ava's color bomb envelops an area, dealing Attack*%{n1}% damage to nearby enemies every 0.5s for 3s.",
+        "upgrades": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Corruption Bomb",
+        "description": "Ava's pigment poisons the target, dealing Attack*%{n1}% damage every 0.5s and increasing the target's damage taken by %{n2}% for 2s.",
+        "tags": [],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Disguise Pigment",
+        "description": "The right color combo will confuse enemies, granting Ava %{n1}% increased Defense.",
+        "upgrades": [
+          25,
+          37.5,
+          50,
+          62.5,
+          75
+        ],
+        "tags": [
+          "stun_cc"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Irradiance",
+        "description": "Ava's pigment arsenal increases her damage dealt by %{n1}% and reduces the Attack of poisoned targets by 15%.",
+        "upgrades": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "charles",
+    "name": "Charles",
+    "type": "Infantry",
+    "generation": 7,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 1,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 4,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Vengeance",
+        "description": "Charles unleashes a Vengeance strike from the Angel of Justice against enemies in a fan-shaped area ahead, dealing Attack*%{n1}% damage and stunning targets for 1s while increasing his own Attack by %{n2}% for 2s.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe",
+          "frontal",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1,
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Parting Gift",
+        "description": "Charles minefields the area after his mech's destruction, dealing Attack*%{n1}% Area of Effect damage to nearby enemies as a parting gift.",
+        "upgrades": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Nimble Soul",
+        "description": "Charles has always been gifted with lightning-fast reactions, granting a %{n1}% chance of reducing damage taken by 50%.",
+        "upgrades": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Mechanic",
+        "description": "Charles takes good care of Angel and restores a certain amount of health (%{n1}% of Max Health) when first under 50% Health while increasing Defense by %{n2}% until the end of battle. This skill can only be triggered once per battle.",
+        "tags": [
+          "heal",
+          "once_per_battle",
+          "hp_conditional"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "wee-and-woo",
+    "name": "Wee & Woo",
+    "type": "Archer",
+    "generation": 7,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "High Ground",
+        "description": "Wee & Woo follow the artillery principle of \"high ground, long shots\" to the letter, dealing Attack*%{n1}% Area of Effect damage.",
+        "upgrades": [
+          300,
+          330,
+          360,
+          390,
+          420
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Incendiaries",
+        "description": "Wee & Woo fire a special incendiary round from the Royal Foundry, dealing Attack*%{n1}% Area of Effect damage. The flaming crater in its wake also deals Attack*%{n2}% damage to nearby enemies every 0.5s for 2s.",
+        "upgrades": [
+          60,
+          66,
+          72,
+          78,
+          84
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "tick_interval_s": 0.5,
+          "durations_s": [
+            2
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Frontal Support",
+        "description": "Article 30 of the artilleryman's code provides a role for non-essential personnel at the front when necessary, increasing Attack by %{n1}%.",
+        "upgrades": [
+          10,
+          14,
+          18,
+          22,
+          26
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Zero Sympathy",
+        "description": "Truly, Wee & Woo's knowledge of modern ranged techniques has boosted morale. Wee & Woo also increase the Attack Speeds by %{n1}% for Heroes and Escorts for 5s.",
+        "upgrades": [
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "tags": [],
+        "timing": {
+          "durations_s": [
+            5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "diego",
+    "name": "Diego",
+    "type": "Infantry",
+    "generation": 8,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 4,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 4,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 4
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Undefendable",
+        "description": "Diego the swordmaster is an expert in the \"sword-shield\" technique, a physical barrier with protection equal to Attack*%{n1}%. The shield suffers damage before he does and lasts for 5s.",
+        "upgrades": [
+          220,
+          260,
+          300,
+          340,
+          380
+        ],
+        "tags": [
+          "shield_invuln"
+        ],
+        "timing": {
+          "durations_s": [
+            5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Blade Soul",
+        "description": "Diego's reputation on the battlefield precedes him, particularly amongst enemy heroes with the effect of reducing their Attack by %{n1}% while increasing his own (by %{n2}%*number of intimidated heroes) for 3s.",
+        "upgrades": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "tags": [
+          "prioritizes_heroes"
+        ],
+        "timing": {
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Shadow Flicker",
+        "description": "A swordmaster knows how an enemy is going to act even before they do. Diego has a %{n1}% chance of dodging normal attacks with a %{n2}% chance of dealing a critical with his own attacks.",
+        "upgrades": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "tags": [
+          "proc_chance"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Doomblade",
+        "description": "Diego's meteor blade is a pathway to new abilities, granting extra shield protection equal to Attach*%{n1}% to \"Undefendable\" which reflects %{n2}% of damage received throughout.",
+        "upgrades": [
+          55,
+          65,
+          75,
+          85,
+          95
+        ],
+        "tags": [
+          "shield_invuln"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "liz",
+    "name": "Liz",
+    "type": "Cavalry",
+    "generation": 8,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 3,
+      "bear_joiner": 2,
+      "pvp_rally_lead": 3,
+      "pvp_garrison_lead": 5,
+      "pvp_joiner": 2,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Bubbletopia",
+        "description": "Liz flings a great gaseous bubble toward the enemy, disabling the target for 1.5s and dealing Attack*%{n1}% Area Damage to the target and nearby enemies.",
+        "upgrades": [
+          220,
+          240,
+          260,
+          280,
+          300
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Slow Medicine",
+        "description": "Liz launches an extremely special slowing concoction dealing Attack*%{n1}% damage to an enemy and reducing the Attack Speed of its surrounding enemies by 50% for 3s.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            3
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Quick Brew",
+        "description": "Liz drinks her own nimble potion, increasing her Attack Speed by %{n1}%.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Bubble Splash",
+        "description": "Liz has improved bubble reactivity, increasing her Attack by %{n1}%. Bubbletopia now deals Attack*%{n2}% splash damage to nearby enemies when the control effect ends.",
+        "upgrades": [
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  },
+  {
+    "id": "luna",
+    "name": "Luna",
+    "type": "Archer",
+    "generation": 8,
+    "rarity": "Mythic",
+    "ratings": {
+      "bear_lead": 5,
+      "bear_joiner": 5,
+      "pvp_rally_lead": 5,
+      "pvp_garrison_lead": 4,
+      "pvp_joiner": 5,
+      "solo_march_combat": 5,
+      "arena_conquest": 5
+    },
+    "skills": [
+      {
+        "mode": "conquest",
+        "name": "Starfall",
+        "description": "Luna channels the stars of heaven against a wicked enemy, dealing Attack*%{n1}% damage to enemies within range and stunning them for 1.5s.",
+        "upgrades": [
+          220,
+          240,
+          260,
+          280,
+          300
+        ],
+        "tags": [
+          "aoe",
+          "stun_cc"
+        ],
+        "timing": {
+          "durations_s": [
+            1.5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "Arrow Storm",
+        "description": "Luna looses a particularly brutal arrow against an enemy, dealing Attack*%{n1}% damage to enemies within range.",
+        "upgrades": [
+          100,
+          110,
+          120,
+          130,
+          140
+        ],
+        "tags": [
+          "aoe"
+        ],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest",
+        "name": "One Hunt",
+        "description": "Luna's career exterminating the \"disciples of evil\" has done wonders for her skills, increasing her Attack by %{n1}% for each enemy defeated (max 15 stacks).",
+        "upgrades": [
+          0.5,
+          1,
+          1.5,
+          2,
+          2.5
+        ],
+        "tags": [],
+        "timing": {},
+        "cooldown_s": null,
+        "source_note": "derived"
+      },
+      {
+        "mode": "conquest_exclusive",
+        "name": "Stars' Glory",
+        "description": "The crashing wrath of stars summoned in time of need can be used to draw enemy fire. The resulting spirit has %{n1}% of Luna's initial Health and exists for 5s.",
+        "upgrades": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "tags": [
+          "heal"
+        ],
+        "timing": {
+          "durations_s": [
+            5
+          ]
+        },
+        "cooldown_s": null,
+        "source_note": "derived"
+      }
+    ]
+  }
+]

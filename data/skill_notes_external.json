@@ -1,0 +1,21 @@
+{
+  "_comment": "Manual overrides keyed '<hero_id>:<Skill Name>'. Verified against external guides (see sources). cooldown_s stays null: no public CD data found (Dec 2026).",
+  "sources": [
+    "https://kingshotmastery.com/guides/kingshot-arena-guide",
+    "https://kingshotmastery.com/guides/kingshot-conquest-guide",
+    "https://kingshot.net/heroes/vivian",
+    "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50026_kingshot_end/"
+  ],
+  "overrides": {
+    "vivian:Gilded Barrage": { "tags": ["aoe", "targets_backline", "prioritizes_heroes", "stun_cc"], "notes": "Skips front row; -50% attack speed 2s. Confirmed by 4 sources." },
+    "vivian:Lucky Strike": { "tags": ["prioritizes_heroes", "proc_chance"], "notes": "50% chance double damage; heroes first." },
+    "margot:Stiletto": { "tags": ["prioritizes_heroes", "stun_cc"], "notes": "Targets enemy heroes first; immobilize 1.5s." },
+    "zoe:Agony Rush": { "tags": ["heal", "once_per_battle", "hp_conditional"], "notes": "Heals 40% max HP once per battle below 50% HP (self only)." },
+    "amadeus:Arcane Swordship": { "tags": ["frontal"], "notes": "Hits frontline only." }
+  },
+  "arena_rules": {
+    "team": "5 heroes: 2 front row, 3 back row",
+    "skill_set": "Only Conquest skills (+ exclusive-gear conquest skill) apply in Arena; Expedition skills do not",
+    "conquest_skill_level_gate": "Level 5 requires 4 stars"
+  }
+}
