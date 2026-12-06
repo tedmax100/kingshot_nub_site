@@ -2,7 +2,9 @@
 // Markers: <!-- AUTO:hero-traits:start --> ... <!-- AUTO:hero-traits:end -->  (replaced on every run)
 // Usage: node scripts/build_hero_tables.mjs   (after scripts/update_heroes.sh)
 import fs from 'node:fs';
-const H = JSON.parse(fs.readFileSync('data/kso_heroes_merged.json'));
+const KSO = JSON.parse(fs.readFileSync('data/kso_heroes_merged.json'));
+const PREVIEW = fs.existsSync('data/gen9_preview_heroes.json') ? JSON.parse(fs.readFileSync('data/gen9_preview_heroes.json')).heroes : []; // kingshotguide.com preview (no site ratings)
+const H = [...KSO, ...PREVIEW];
 const T = JSON.parse(fs.readFileSync('data/hero_traits_curated.json'));
 const ZD = JSON.parse(fs.readFileSync('data/skill_desc_zh.json'));
 const ZH = { Amadeus:'阿瑪迪斯', Jabel:'潔貝爾', Helga:'海爾嘉', Saul:'索爾', Zoe:'佐伊', Hilde:'希爾德', Marlin:'瑪琳', Petra:'佩特拉', Jaeger:'耶格', Eric:'艾瑞克', Alcar:'阿爾卡', Rosa:'羅莎', Margot:'瑪歌', Vivian:'薇薇安', Thrud:'瑟魯德', 'Long Fei':'龍飛', Yang:'陽', Triton:'崔頓', Sophia:'索菲亞', 'Wee & Woo':'嗶嗶', Charles:'查爾斯', Ava:'艾娃' };
@@ -21,7 +23,7 @@ const RK = ['bear_lead','bear_joiner','pvp_rally_lead','pvp_garrison_lead','aren
 const nameOf = (h, lang) => lang === 'zh' && ZH[h.name] ? `${ZH[h.name]} ${esc(h.name)}` : esc(h.name);
 const cell = (arr, i) => (arr || []).map(e => `<span class="skill-name">${esc(i === 1 ? e[0] : e[0].replace('（專武）', ''))}</span>${i === 1 ? '：' : ': '}${esc(e[i])}`).join('<br>') || '—';
 const RS = { zh: ['熊頭', '熊身', '集頭', '駐防', '競技'], en: ['Bear', 'BearJ', 'Rally', 'Garr', 'Arena'] };
-const rate = (h, lang) => RK.map((k, i) => `<span style="white-space:nowrap">${RS[lang][i]}<strong>${h.ratings?.[k] ?? '–'}</strong></span>`).join(' ');
+const rate = (h, lang) => !h.ratings ? (lang === 'zh' ? '預覽・無站方評分' : 'preview · no site rating') : RK.map((k, i) => `<span style="white-space:nowrap">${RS[lang][i]}<strong>${h.ratings?.[k] ?? '–'}</strong></span>`).join(' ');
 const skillText = (s, nums, lang) => fill(lang === 'zh' && ZD[s.name] ? ZD[s.name] : s.description, nums);
 function fill(desc, nums) { return desc.replace(/%\{n(\d)\}/g, (_, i) => nums[i - 1] ?? '?').replace(/\s+/g, ' '); }
 const expNums = s => { const v = []; for (const e of s.effects ?? []) { const a = e.proc_chance_upgrades ?? e.upgrades; if (a) v.push(last(a)); } return v; };
@@ -42,7 +44,7 @@ function traitsBlock(lang) {
   </table></div>`;
 }
 function laterBlock(lang) {
-  const l = L[lang]; const later = H.filter(h => h.generation >= 9 && h.rarity === 'Mythic'); // Gen 8 is hand-written in the pages
+  const l = L[lang]; const later = H.filter(h => h.generation >= 10 && h.rarity === 'Mythic'); // Gen 8 and 9 are hand-written in the pages
   if (!later.length) return '';
   const gens = [...new Set(later.map(h => h.generation))].sort();
   const rows = later.map(h => { const g = h.exclusive_gear;

@@ -19,3 +19,9 @@ so these are guesses (`CFG`, `cd` fields). `calibrate.mjs` sweeps them: ranking 
 Scores a whole 3-hero march (one Infantry + one Cavalry + one Archer; skills of all three combined: same kind adds, different kinds multiply).
 Use only for LARGE gaps. Check against the community-tested picks on the page: the model prefers Zoe over Alcar as Bear infantry,
 while community testing says Alcar is better, so differences under ~10% are within model error. Gen 8 picks on the page were only changed where the gap was large AND the site's own outlook agreed (Luna > Yang). NOTE: an earlier version claimed Diego > Long Fei for Bear using the wrong baseline - the F2P Bear infantry is Zoe, and the model rates Zoe above Diego (9.25 vs 8.04 with Yang + Ava).
+
+## Model fixes (2026-12-06)
+- `lethality_down` (Charles' Intimidation) was not counted at all, and `enemy_lethality_down` (Marlin, Jaeger) was wrongly counted as an
+  OFFENSE bonus. Both are defensive only now. Effect: Charles' garrison score 2.20 -> 2.57. Correlations vs the site are unchanged or better.
+- `on_attack` skills are assumed always active, except Terror-conditional ones.
+- `data/gen9_preview_heroes.json` holds Gen 9 PREVIEW data transcribed from kingshotguide.com (unverified, not part of the kso scrape).

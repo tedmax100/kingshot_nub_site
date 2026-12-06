@@ -418,10 +418,10 @@
     "gen": 2,
     "rarity": "Mythic",
     "expedition": {
-      "bear_lead": 2.275,
+      "bear_lead": 2.068,
       "bear_joiner": 1.2,
-      "pvp_rally_lead": 1.999,
-      "pvp_garrison_lead": 1.276,
+      "pvp_rally_lead": 1.818,
+      "pvp_garrison_lead": 1.24,
       "pvp_joiner": 1.2
     },
     "conquest": {
@@ -468,10 +468,10 @@
     "gen": 3,
     "rarity": "Mythic",
     "expedition": {
-      "bear_lead": 1.533,
+      "bear_lead": 1.393,
       "bear_joiner": 1.08,
-      "pvp_rally_lead": 1.317,
-      "pvp_garrison_lead": 1.487,
+      "pvp_rally_lead": 1.198,
+      "pvp_garrison_lead": 1.445,
       "pvp_joiner": 1.08
     },
     "conquest": {
@@ -771,8 +771,8 @@
       "bear_lead": 1.081,
       "bear_joiner": 1,
       "pvp_rally_lead": 1.407,
-      "pvp_garrison_lead": 2.201,
-      "pvp_joiner": 1
+      "pvp_garrison_lead": 2.574,
+      "pvp_joiner": 1.25
     },
     "conquest": {
       "win_era": 0.877,
@@ -887,5 +887,50 @@
       "solo_march_combat": 5,
       "arena_conquest": 5
     }
+  },
+  "lotte": {
+    "name": "Lotte",
+    "gen": 9,
+    "rarity": "Mythic",
+    "preview": true,
+    "expedition": {
+      "bear_lead": 1.848,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2.625,
+      "pvp_garrison_lead": 2.675,
+      "pvp_joiner": 1.333
+    },
+    "conquest": null,
+    "site_rating": null
+  },
+  "bayar": {
+    "name": "Bayar",
+    "gen": 9,
+    "rarity": "Mythic",
+    "preview": true,
+    "expedition": {
+      "bear_lead": 2.172,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 2.124,
+      "pvp_garrison_lead": 1.867,
+      "pvp_joiner": 1.333
+    },
+    "conquest": null,
+    "site_rating": null
+  },
+  "theia": {
+    "name": "Theia",
+    "gen": 9,
+    "rarity": "Mythic",
+    "preview": true,
+    "expedition": {
+      "bear_lead": 2.426,
+      "bear_joiner": 1,
+      "pvp_rally_lead": 1.691,
+      "pvp_garrison_lead": 1.682,
+      "pvp_joiner": 1.087
+    },
+    "conquest": null,
+    "site_rating": null
   }
 }

@@ -1,0 +1,50 @@
+{
+  "_comment": "Gen 9 PREVIEW data transcribed from https://www.kingshotguide.com/heroes/{lotte,bayar,theia} on 2026-12-06. The source labels it 'Upcoming reference - confirm availability and final values in your kingdom before spending'; acquisition not live-verified. Stats are exactly x1.2021 of Gen 8 on every field, consistent with the game's pattern (may be extrapolated). Same schema as kso_heroes_merged.json; expedition effect types follow that schema. NOT part of the kso scrape: update_heroes.sh does not touch this file.",
+  "heroes": [
+    {
+      "id": "lotte", "name": "Lotte", "type": "Infantry", "generation": 9, "rarity": "Mythic", "acquisition_source": "Hall of Heroes",
+      "conquest": { "attack": 7901, "defense": 10300, "health": 154511, "skills": [
+        { "name": "Whirlwind of Fury", "description": "Taunts nearby enemies for 3 seconds and deals %{n1}% Attack damage every half-second.", "upgrades": [60,66,72,78,84], "unit": "%" },
+        { "name": "Might Throw", "description": "Hits one hero for %{n1}% Attack, then deals %{n2}% Attack as bleeding damage each second for 3 seconds.", "upgrades": [100,110,120,130,140], "secondary": { "upgrades": [50,55,60,65,70] } },
+        { "name": "Sunder", "description": "Normal attacks have a 30% chance to deal an extra %{n1}% Attack damage and reduce the target's Defense by %{n2}% for 2 seconds.", "upgrades": [50,55,60,65,70], "secondary": { "upgrades": [5,10,15,20,25] } } ] },
+      "expedition_stats": [940.75],
+      "expedition_skills": [
+        { "name": "Indefatigable", "description": "Reduces damage received by all squads by %{n1}%.", "trigger": { "type": "passive" }, "effects": [ { "type": "damage_taken_down", "targets": ["all"], "upgrades": [5,10,15,20,25], "unit": "%" } ] },
+        { "name": "Way of the Blades", "description": "An Infantry attack grants all squads %{n1}% Attack and raises damage received by all enemy squads by %{n2}% for one turn.", "trigger": { "type": "on_attack" }, "effects": [ { "type": "attack_up", "targets": ["all"], "upgrades": [3,6,9,12,15], "unit": "%" }, { "type": "enemy_damage_taken_up", "targets": ["all"], "upgrades": [3,6,9,12,15], "unit": "%" } ] },
+        { "name": "Martial Inspiration", "description": "Grants all squads %{n1}% Lethality.", "trigger": { "type": "passive" }, "effects": [ { "type": "lethality_up", "targets": ["all"], "upgrades": [5,10,15,20,25], "unit": "%" } ] } ],
+      "exclusive_gear": { "name": "Obsidian Blades", "stats": { "hero_attack": 1600, "hero_defense": 2088, "hero_health": 31319, "troop_lethality": 232, "troop_health": 232 },
+        "conquest_skill": { "name": "Whirring Steel", "description": "During Whirlwind of Fury, Lotte takes %{n1}% less damage and gains %{n2}% Defense.", "upgrades": [5,7.5,10,12.5,15], "secondary": { "upgrades": [25,37.5,50,62.5,75] } },
+        "expedition_skill": { "name": "Living Resolve", "description": "Grants garrisoned squads %{n1}% Health.", "trigger": { "type": "passive", "context": "defender" }, "effects": [ { "type": "health_up", "targets": ["all"], "context": "defender_only", "upgrades": [5,7.5,10,12.5,15], "unit": "%" } ] } }
+    },
+    {
+      "id": "bayar", "name": "Bayar", "type": "Cavalry", "generation": 9, "rarity": "Mythic", "acquisition_source": "Hero Roulette",
+      "conquest": { "attack": 10300, "defense": 10300, "health": 103008, "skills": [
+        { "name": "Judgment of Heaven", "description": "Deals %{n1}% Attack damage to an area every half-second for 3 seconds. Affected targets take 15% more damage during that period.", "upgrades": [60,66,72,78,84], "unit": "%" },
+        { "name": "Purifying Flail", "description": "Deals %{n1}% Attack damage to the target and removes its buffs.", "upgrades": [200,220,240,260,280], "unit": "%" },
+        { "name": "Spirit of Resistance", "description": "Below half Health, Bayar gains %{n1}% Attack and %{n2}% Defense.", "upgrades": [8,12,16,20,24], "secondary": { "upgrades": [25,37.5,50,62.5,75] } } ] },
+      "expedition_stats": [940.75],
+      "expedition_skills": [
+        { "name": "Verdict of Sin", "description": "Reduces all enemy squads' Lethality by %{n1}%.", "trigger": { "type": "passive" }, "effects": [ { "type": "lethality_down", "targets": ["enemy_squad"], "upgrades": [5,10,15,20,25], "unit": "%" } ] },
+        { "name": "Rallying Cry", "description": "Every two turns, grants all squads %{n1}% additional damage for one turn.", "trigger": { "type": "periodic", "every_turns": 2, "duration_turns": 1 }, "effects": [ { "type": "damage_up", "targets": ["all"], "upgrades": [12,24,36,48,60], "unit": "%" } ] },
+        { "name": "Breaker Flail", "description": "Raises damage received by enemy Infantry by %{n1}%.", "trigger": { "type": "passive" }, "effects": [ { "type": "enemy_damage_taken_up", "targets": ["enemy_infantry"], "upgrades": [6,12,18,24,30], "unit": "%" } ] } ],
+      "exclusive_gear": { "name": "Flail of Judgment", "stats": { "hero_attack": 2088, "hero_defense": 2088, "hero_health": 20880, "troop_lethality": 232, "troop_health": 232 },
+        "conquest_skill": { "name": "Righteous Momentum", "description": "Grants Bayar %{n1}% Attack. Each buff removed adds %{n2}% Defense, up to five stacks lasting until the battle ends.", "upgrades": [8,12,16,20,24], "secondary": { "upgrades": [2,4,6,8,10] } },
+        "expedition_skill": { "name": "Call to the Pious", "description": "When Bayar initiates a rally, allied squads gain %{n1}% Attack.", "trigger": { "type": "passive", "context": "rally" }, "effects": [ { "type": "attack_up", "targets": ["all"], "context": "rally_initiator", "upgrades": [5,7.5,10,12.5,15], "unit": "%" } ] } }
+    },
+    {
+      "id": "theia", "name": "Theia", "type": "Archer", "generation": 9, "rarity": "Mythic", "acquisition_source": "Strongest Governor / Kingdom of Power preview (unverified)",
+      "conquest": { "attack": 12513, "defense": 10300, "health": 77255, "skills": [
+        { "name": "Forest Guardian", "description": "Heals all heroes for %{n1}% of Theia's Attack each second for 3 seconds and reduces their damage received by 50%. Theia is immune to control during the effect.", "upgrades": [20,40,60,80,100], "unit": "%" },
+        { "name": "Seeds of Denial", "description": "For 3 seconds, the affected enemy takes damage equal to %{n1}% of Theia's Attack whenever it attacks.", "upgrades": [100,110,120,130,140], "unit": "%" },
+        { "name": "Paralysis Ointment", "description": "Grants Theia %{n1}% Attack. Her attacks have a 20% chance to immobilize a target for one second.", "upgrades": [4,6,8,10,12], "unit": "%" } ] },
+      "expedition_stats": [940.75],
+      "expedition_skills": [
+        { "name": "Forest Snare", "description": "Each turn has a 20% chance to reduce all enemy squads' damage by %{n1}% for three turns.", "trigger": { "type": "proc", "per_round": true, "duration_turns": 3 }, "effects": [ { "type": "enemy_damage_down", "targets": ["all"], "upgrades": [8,16,24,32,40], "unit": "%" } ] },
+        { "name": "Warding Wood", "description": "Grants all squads %{n1}% Attack.", "trigger": { "type": "passive" }, "effects": [ { "type": "attack_up", "targets": ["all"], "upgrades": [5,10,15,20,25], "unit": "%" } ] },
+        { "name": "Green Rage", "description": "Each turn has a 50% chance to reduce all enemy squads' Attack by %{n1}%.", "trigger": { "type": "proc", "per_round": true }, "effects": [ { "type": "enemy_attack_down", "targets": ["all"], "upgrades": [12,24,36,48,60], "unit": "%" } ] } ],
+      "exclusive_gear": { "name": "Soulforest Scepter", "stats": { "hero_attack": 2533, "hero_defense": 2088, "hero_health": 15659, "troop_lethality": 232, "troop_health": 232 },
+        "conquest_skill": { "name": "Primeval Blessing", "description": "The ally with the highest Attack deals %{n1}% more damage for four seconds.", "upgrades": [20,30,40,50,60] },
+        "expedition_skill": { "name": "Gift of the Guardian", "description": "Grants garrisoned squads %{n1}% Attack.", "trigger": { "type": "passive", "context": "defender" }, "effects": [ { "type": "attack_up", "targets": ["all"], "context": "defender_only", "upgrades": [5,7.5,10,12.5,15], "unit": "%" } ] } }
+    }
+  ]
+}

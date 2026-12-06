@@ -12,8 +12,8 @@ export const CFG = {
 };
 const last = a => (Array.isArray(a) ? a[a.length - 1] : undefined);
 const FAMILY = { attack_up: 'atk', lethality_up: 'leth', damage_up: 'dmg', extra_damage_up: 'xdmg', bonus_damage: 'xdmg', extra_attack_damage: 'xdmg',
-  enemy_damage_taken_up: 'vuln', damage_taken_up: 'vuln', defense_down: 'edef', skill_damage_up: 'skill', dot_damage: 'dot', enemy_lethality_down: 'enemyLeth' };
-const DEF_FAMILY = { health_up: 'hp', defense_up: 'def', damage_taken_down: 'dtd', enemy_damage_down: 'edd', enemy_attack_down: 'ead', enemy_lethality_down: 'elt', dodge_up: 'dodge' };
+  enemy_damage_taken_up: 'vuln', damage_taken_up: 'vuln', defense_down: 'edef', skill_damage_up: 'skill', dot_damage: 'dot' }; // NOTE: enemy lethality/attack/damage DOWN are defensive only (see DEF_FAMILY)
+const DEF_FAMILY = { health_up: 'hp', defense_up: 'def', damage_taken_down: 'dtd', enemy_damage_down: 'edd', enemy_attack_down: 'ead', enemy_lethality_down: 'elt', lethality_down: 'elt', dodge_up: 'dodge' };
 const share = (targets, comp, enemy) => {
   if (!targets?.length || targets.includes('all') || targets.includes('enemy_all') || targets.includes('enemy_squad')) return 1;
   let s = 0;

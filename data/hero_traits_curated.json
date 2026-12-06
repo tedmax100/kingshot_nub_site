@@ -1,28 +1,868 @@
 {
   "_comment": "Hand-verified from kso conquest skill text (Dec 2026, Lv5). Each entry: [skill, zh, en]. Columns: target = AoE/targeting, cc = crowd control, sustain = survive/heal, special = other. Heroes with no entry fall back to auto text. Update when update_heroes.sh reports new heroes.",
-  "jabel": { "target": [["Gallant Throw","範圍（穿透）","AoE (pierce)"]], "cc": [["Gallant Throw","釘住 1.5 秒","pin 1.5s"]], "sustain": [], "special": [["Persistence","HP<50% 攻速 +60%","HP<50%: +60% atk speed"]] },
-  "saul": { "target": [], "cc": [["Rapid Fire","單體連擊＋暈 2 秒","single-target multi-hit + stun 2s"]], "sustain": [["Final Prayer","HP<50% 防禦 +150%","HP<50%: +150% DEF"]], "special": [["Superior Techniques","攻速 +30%","+30% atk speed"]] },
-  "helga": { "target": [["Antler Assault","範圍","AoE"]], "cc": [["Antler Assault","擊退＋暈 1 秒","knockback + stun 1s"]], "sustain": [], "special": [["Fury","受傷時 10% 機率攻擊 +12%，最多 5 層","10% on hit: +12% ATK, stacks ×5"]] },
-  "amadeus": { "target": [["Combo Slash","目標區域範圍（3 段）","target-area AoE (3 hits)"],["Arcane Swordship","只打正前方","hits frontal foes only"]], "cc": [], "sustain": [], "special": [["Onslaught","HP>50% 攻擊 +48%","HP>50%: +48% ATK"]] },
-  "zoe": { "target": [["Shield Strike","單體，每 0.5 秒","single target, every 0.5s"]], "cc": [], "sustain": [["Agony Rush","HP<50% 回 40%（每場一次，僅自己）","heal 40% at HP<50% (once per battle, self only)"]], "special": [["Shield Strike","目標受傷 +易傷 2 秒","target takes more damage 2s"],["Holy Might","全隊英雄攻速 +7%","team hero atk speed +7%"]] },
-  "hilde": { "target": [], "cc": [["Intimidation","目標無法行動 1 秒（非沉默）","disable target 1s (not a silence)"]], "sustain": [["Rejuvenating Plea","治療全隊英雄","heal all heroes"],["Redeemer","治療最虛弱友軍","heal weakest ally"]], "special": [] },
-  "marlin": { "target": [["Tidal Rush","範圍","AoE"],["Fermented Blow","範圍","AoE"]], "cc": [["Tidal Rush","定身 1.5 秒","immobilize 1.5s"],["Lucky Hit","每 5 次攻擊暈 0.5 秒","stun 0.5s every 5 hits"]], "sustain": [["Servant of Wine（專武）","普攻治療最虛弱友軍","EW: heals weakest ally on basic attack"]], "special": [] },
-  "eric": { "target": [["Ground Shock","打正前方目標","front target"],["Hammer of Justice","扇形範圍","fan-shaped AoE"]], "cc": [["Ground Shock","目標攻速 -50% 4 秒","target atk speed -50% 4s"],["Hammer of Justice","30% 暈 1 秒","30% stun 1s"]], "sustain": [["Veterancy","被攻擊時機率疊防禦（最多 5 層）","hit-taken chance to stack DEF (max 5)"]], "special": [] },
-  "jaeger": { "target": [["Fatal Attraction","範圍","AoE"]], "cc": [["Fatal Attraction","暈 2 秒","stun 2s"],["Sound of Silence（專武）","沉默 5 秒（單體）","EW: silence 5s (single)"]], "sustain": [["Game of Chance","機率傷害，否則治療目標","damage, or heal the target on fail"]], "special": [["Rumormonger","目標受傷 +30% 3 秒","target takes +30% dmg 3s"]] },
-  "petra": { "target": [["Dichotomy","單體","single target"]], "cc": [["Dichotomy","攻擊 -20% 2 秒 或 暈 1.5 秒（二擇一）","atk -20% 2s OR stun 1.5s"]], "sustain": [["Turn Card","治療血量比例最低友軍（5%–400% 浮動）","heals lowest-% ally (5%–400% variance)"]], "special": [["Change of Fate","隨機傷害 5%–600%","random damage 5%–600%"]] },
-  "alcar": { "target": [["Boneshatter","直線穿刺","line pierce"],["Glorious Mark","保護周圍友軍","covers nearby allies"]], "cc": [], "sustain": [["Glorious Mark","無敵 2 秒＋周圍友軍減傷 70%（免控）","invulnerable 2s + nearby allies -70% dmg (CC-immune)"],["Second Wind","5 秒內每秒回血","regen every second for 5s"]], "special": [["Boneshatter","目標受傷 +20% 2 秒","target takes +20% dmg 2s"]] },
-  "rosa": { "target": [["Flutterfang","路徑範圍","AoE along path"]], "cc": [["Swoon Chakra","敵全隊攻速下降＋治療效果下降","enemy squads: atk speed down, healing down"]], "sustain": [["Battle Focus","清除全隊減益＋免疫 5 秒（僅征服）","cleanse all debuffs + immune 5s (Conquest only)"]], "special": [["Battle Focus","全隊攻擊 +7%","team ATK +7%"]] },
-  "margot": { "target": [["Ambush","範圍 420%（Mythic 最高係數）","AoE 420% (highest Mythic multiplier)"],["Stiletto","優先打英雄","heroes first"]], "cc": [["Stiletto","定身 1.5 秒","immobilize 1.5s"]], "sustain": [["Parry","25% 閃避全部傷害","25% to avoid all damage"]], "special": [["Indefensible（專武）","40% 追加一次攻擊","EW: 40% second attack"]] },
-  "long-fei": { "target": [], "cc": [], "sustain": [["Ambrosia","免控＋攻速 +120% 4 秒","CC-immune + 120% atk speed 4s"],["Above And Beyond","HP<50% 減傷 60%","HP<50%: -60% dmg taken"],["Strong Brew（專武）","免控 +1.5 秒、傷害 15% 轉治療","EW: +1.5s immunity, 15% lifesteal"]], "special": [["Mountain Mover","HP<50% 攻擊 +48%","HP<50%: +48% ATK"]] },
-  "vivian": { "target": [["Gilded Barrage","範圍・專打敵方後排（英雄優先）","AoE · enemy BACK ROW (heroes first)"],["Lucky Strike","優先打英雄","heroes first"],["Priceless Shot","範圍持續 3 秒（49%/秒）","range DoT 3s (49%/s)"],["Refined Gunplay（專武）","每施放技能隨機打一名英雄","EW: random hero hit per cast"]], "cc": [["Gilded Barrage","後排攻速 -50% 2 秒","back row atk speed -50% 2s"]], "sustain": [], "special": [["Lucky Strike","50% 雙倍傷害","50% double damage"]] },
-  "thrud": { "target": [["Axe Flurry","範圍・5 把斧隨機打（英雄優先）","AoE · 5 axes at random targets (heroes first)"],["Brutal Throw","範圍內敵人","enemies in range"]], "cc": [["Brutal Throw","暈 1.5 秒","stun 1.5s"],["Berserker's Edge（專武）","大招 35% 附暈 1 秒","EW: Axe Flurry 35% stun 1s"]], "sustain": [], "special": [["Feast of the Pack","全隊（含護衛）攻擊 +5%","team (incl. escorts) ATK +5%"]] },
-  "yang": { "target": [["Kin Throw","直線範圍，回程再打一次","line AoE, hits again on return"],["Quick Draw（專武）","5 連射隨機敵人","EW: 5-shot barrage at random enemy"]], "cc": [["Quick Draw（專武）","擊倒護衛 100%","EW: 100% knockdown on escorts"]], "sustain": [], "special": [["Combo","35% 追加傷害","35% extra hit"],["Deadshot","暴擊率 +15%","+15% crit"]] },
-  "triton": { "target": [["Tidewill","範圍","AoE"],["Striking Hit","普攻隨機敵人 +28%","basic attack random enemy +28%"]], "cc": [], "sustain": [["Tidewill","無敵 2 秒後衝撞","invulnerable 2s, then charges"]], "special": [["Regal Wrath","攻擊 +24%／防禦 +48% 4 秒","ATK +24% / DEF +48% 4s"]] },
-  "sophia": { "target": [["Puppet Master","範圍","AoE"]], "cc": [["Puppet Master","迷惑 1 秒（敵人互相攻擊）","confuse 1s (enemies hit each other)"],["Eyes of Obedience（專武）","8% 機率迷惑 1 秒","EW: 8% confuse 1s"]], "sustain": [], "special": [["Scalding Mark","標記：目標受傷 +6% 4 秒","mark: target takes +6% dmg 4s"]] },
-  "ava": { "target": [["Color Bomb","範圍持續 3 秒（每 0.5 秒 70%）","AoE DoT 3s (70% every 0.5s)"],["Corruption Bomb","單體持續傷害","single-target DoT"]], "cc": [], "sustain": [["Disguise Pigment","防禦 +75%","DEF +75%"]], "special": [["Corruption Bomb","目標受傷 +25% 2 秒","target takes +25% dmg 2s"]] },
-  "charles": { "target": [["Vengeance","扇形範圍（正前方）","fan AoE (frontal)"],["Parting Gift","機甲被毀時 280% 範圍爆炸","280% AoE blast when mech is destroyed"]], "cc": [["Vengeance","暈 1 秒","stun 1s"]], "sustain": [["Nimble Soul","50% 機率減傷 50%","50% chance: -50% dmg"],["Mechanic（專武）","HP<50% 回 35%＋防禦 +30%（每場一次）","EW: heal 35% + DEF +30% at HP<50% (once per battle)"]], "special": [["Vengeance","自身攻擊 +100% 2 秒","self ATK +100% 2s"]] },
-  "wee-and-woo": { "target": [["High Ground","範圍 420%（Mythic 最高係數）","AoE 420% (highest Mythic multiplier)"],["Incendiaries","範圍＋燃燒坑 2 秒","AoE + burning crater 2s"]], "cc": [], "sustain": [], "special": [["Zero Sympathy（專武）","英雄與護衛攻速 +14% 5 秒","EW: hero+escort atk speed +14% 5s"]] },
-  "diego": { "target": [], "cc": [], "sustain": [["Undefendable","護盾（攻擊 380%）5 秒","shield (380% ATK) 5s"],["Shadow Flicker","15% 閃避普攻","15% dodge basic attacks"]], "special": [["Blade Soul","削弱敵方英雄攻擊、強化自己","weakens enemy heroes' ATK, buffs self"]] },
-  "liz": { "target": [["Bubbletopia","範圍 300%","AoE 300%"],["Slow Medicine","範圍","AoE"]], "cc": [["Bubbletopia","癱瘓 1.5 秒","disable 1.5s"],["Slow Medicine","周圍敵人攻速 -50% 3 秒","nearby enemies atk speed -50% 3s"]], "sustain": [], "special": [["Bubble Splash（專武）","癱瘓結束時濺射","EW: splash when disable ends"]] },
-  "luna": { "target": [["Starfall","範圍內全部敵人 300%","all enemies in range 300%"],["Arrow Storm","範圍內敵人","enemies in range"]], "cc": [["Starfall","暈 1.5 秒","stun 1.5s"]], "sustain": [["Stars' Glory（專武）","召喚吸引火力的星靈 5 秒","EW: decoy spirit draws fire 5s"]], "special": [["One Hunt","每擊殺攻擊 +2.5%（最多 15 層）","+2.5% ATK per kill (max 15)"]] }
+  "jabel": {
+    "target": [
+      [
+        "Gallant Throw",
+        "範圍（穿透）",
+        "AoE (pierce)"
+      ]
+    ],
+    "cc": [
+      [
+        "Gallant Throw",
+        "釘住 1.5 秒",
+        "pin 1.5s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Persistence",
+        "HP<50% 攻速 +60%",
+        "HP<50%: +60% atk speed"
+      ]
+    ]
+  },
+  "saul": {
+    "target": [],
+    "cc": [
+      [
+        "Rapid Fire",
+        "單體連擊＋暈 2 秒",
+        "single-target multi-hit + stun 2s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Final Prayer",
+        "HP<50% 防禦 +150%",
+        "HP<50%: +150% DEF"
+      ]
+    ],
+    "special": [
+      [
+        "Superior Techniques",
+        "攻速 +30%",
+        "+30% atk speed"
+      ]
+    ]
+  },
+  "helga": {
+    "target": [
+      [
+        "Antler Assault",
+        "範圍",
+        "AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Antler Assault",
+        "擊退＋暈 1 秒",
+        "knockback + stun 1s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Fury",
+        "受傷時 10% 機率攻擊 +12%，最多 5 層",
+        "10% on hit: +12% ATK, stacks ×5"
+      ]
+    ]
+  },
+  "amadeus": {
+    "target": [
+      [
+        "Combo Slash",
+        "目標區域範圍（3 段）",
+        "target-area AoE (3 hits)"
+      ],
+      [
+        "Arcane Swordship",
+        "只打正前方",
+        "hits frontal foes only"
+      ]
+    ],
+    "cc": [],
+    "sustain": [],
+    "special": [
+      [
+        "Onslaught",
+        "HP>50% 攻擊 +48%",
+        "HP>50%: +48% ATK"
+      ]
+    ]
+  },
+  "zoe": {
+    "target": [
+      [
+        "Shield Strike",
+        "單體，每 0.5 秒",
+        "single target, every 0.5s"
+      ]
+    ],
+    "cc": [],
+    "sustain": [
+      [
+        "Agony Rush",
+        "HP<50% 回 40%（每場一次，僅自己）",
+        "heal 40% at HP<50% (once per battle, self only)"
+      ]
+    ],
+    "special": [
+      [
+        "Shield Strike",
+        "目標受傷 +易傷 2 秒",
+        "target takes more damage 2s"
+      ],
+      [
+        "Holy Might",
+        "全隊英雄攻速 +7%",
+        "team hero atk speed +7%"
+      ]
+    ]
+  },
+  "hilde": {
+    "target": [],
+    "cc": [
+      [
+        "Intimidation",
+        "目標無法行動 1 秒（非沉默）",
+        "disable target 1s (not a silence)"
+      ]
+    ],
+    "sustain": [
+      [
+        "Rejuvenating Plea",
+        "治療全隊英雄",
+        "heal all heroes"
+      ],
+      [
+        "Redeemer",
+        "治療最虛弱友軍",
+        "heal weakest ally"
+      ]
+    ],
+    "special": []
+  },
+  "marlin": {
+    "target": [
+      [
+        "Tidal Rush",
+        "範圍",
+        "AoE"
+      ],
+      [
+        "Fermented Blow",
+        "範圍",
+        "AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Tidal Rush",
+        "定身 1.5 秒",
+        "immobilize 1.5s"
+      ],
+      [
+        "Lucky Hit",
+        "每 5 次攻擊暈 0.5 秒",
+        "stun 0.5s every 5 hits"
+      ]
+    ],
+    "sustain": [
+      [
+        "Servant of Wine（專武）",
+        "普攻治療最虛弱友軍",
+        "EW: heals weakest ally on basic attack"
+      ]
+    ],
+    "special": []
+  },
+  "eric": {
+    "target": [
+      [
+        "Ground Shock",
+        "打正前方目標",
+        "front target"
+      ],
+      [
+        "Hammer of Justice",
+        "扇形範圍",
+        "fan-shaped AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Ground Shock",
+        "目標攻速 -50% 4 秒",
+        "target atk speed -50% 4s"
+      ],
+      [
+        "Hammer of Justice",
+        "30% 暈 1 秒",
+        "30% stun 1s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Veterancy",
+        "被攻擊時機率疊防禦（最多 5 層）",
+        "hit-taken chance to stack DEF (max 5)"
+      ]
+    ],
+    "special": []
+  },
+  "jaeger": {
+    "target": [
+      [
+        "Fatal Attraction",
+        "範圍",
+        "AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Fatal Attraction",
+        "暈 2 秒",
+        "stun 2s"
+      ],
+      [
+        "Sound of Silence（專武）",
+        "沉默 5 秒（單體）",
+        "EW: silence 5s (single)"
+      ]
+    ],
+    "sustain": [
+      [
+        "Game of Chance",
+        "機率傷害，否則治療目標",
+        "damage, or heal the target on fail"
+      ]
+    ],
+    "special": [
+      [
+        "Rumormonger",
+        "目標受傷 +30% 3 秒",
+        "target takes +30% dmg 3s"
+      ]
+    ]
+  },
+  "petra": {
+    "target": [
+      [
+        "Dichotomy",
+        "單體",
+        "single target"
+      ]
+    ],
+    "cc": [
+      [
+        "Dichotomy",
+        "攻擊 -20% 2 秒 或 暈 1.5 秒（二擇一）",
+        "atk -20% 2s OR stun 1.5s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Turn Card",
+        "治療血量比例最低友軍（5%–400% 浮動）",
+        "heals lowest-% ally (5%–400% variance)"
+      ]
+    ],
+    "special": [
+      [
+        "Change of Fate",
+        "隨機傷害 5%–600%",
+        "random damage 5%–600%"
+      ]
+    ]
+  },
+  "alcar": {
+    "target": [
+      [
+        "Boneshatter",
+        "直線穿刺",
+        "line pierce"
+      ],
+      [
+        "Glorious Mark",
+        "保護周圍友軍",
+        "covers nearby allies"
+      ]
+    ],
+    "cc": [],
+    "sustain": [
+      [
+        "Glorious Mark",
+        "無敵 2 秒＋周圍友軍減傷 70%（免控）",
+        "invulnerable 2s + nearby allies -70% dmg (CC-immune)"
+      ],
+      [
+        "Second Wind",
+        "5 秒內每秒回血",
+        "regen every second for 5s"
+      ]
+    ],
+    "special": [
+      [
+        "Boneshatter",
+        "目標受傷 +20% 2 秒",
+        "target takes +20% dmg 2s"
+      ]
+    ]
+  },
+  "rosa": {
+    "target": [
+      [
+        "Flutterfang",
+        "路徑範圍",
+        "AoE along path"
+      ]
+    ],
+    "cc": [
+      [
+        "Swoon Chakra",
+        "敵全隊攻速下降＋治療效果下降",
+        "enemy squads: atk speed down, healing down"
+      ]
+    ],
+    "sustain": [
+      [
+        "Battle Focus",
+        "清除全隊減益＋免疫 5 秒（僅征服）",
+        "cleanse all debuffs + immune 5s (Conquest only)"
+      ]
+    ],
+    "special": [
+      [
+        "Battle Focus",
+        "全隊攻擊 +7%",
+        "team ATK +7%"
+      ]
+    ]
+  },
+  "margot": {
+    "target": [
+      [
+        "Ambush",
+        "範圍 420%（Mythic 最高係數）",
+        "AoE 420% (highest Mythic multiplier)"
+      ],
+      [
+        "Stiletto",
+        "優先打英雄",
+        "heroes first"
+      ]
+    ],
+    "cc": [
+      [
+        "Stiletto",
+        "定身 1.5 秒",
+        "immobilize 1.5s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Parry",
+        "25% 閃避全部傷害",
+        "25% to avoid all damage"
+      ]
+    ],
+    "special": [
+      [
+        "Indefensible（專武）",
+        "40% 追加一次攻擊",
+        "EW: 40% second attack"
+      ]
+    ]
+  },
+  "long-fei": {
+    "target": [],
+    "cc": [],
+    "sustain": [
+      [
+        "Ambrosia",
+        "免控＋攻速 +120% 4 秒",
+        "CC-immune + 120% atk speed 4s"
+      ],
+      [
+        "Above And Beyond",
+        "HP<50% 減傷 60%",
+        "HP<50%: -60% dmg taken"
+      ],
+      [
+        "Strong Brew（專武）",
+        "免控 +1.5 秒、傷害 15% 轉治療",
+        "EW: +1.5s immunity, 15% lifesteal"
+      ]
+    ],
+    "special": [
+      [
+        "Mountain Mover",
+        "HP<50% 攻擊 +48%",
+        "HP<50%: +48% ATK"
+      ]
+    ]
+  },
+  "vivian": {
+    "target": [
+      [
+        "Gilded Barrage",
+        "範圍・專打敵方後排（英雄優先）",
+        "AoE · enemy BACK ROW (heroes first)"
+      ],
+      [
+        "Lucky Strike",
+        "優先打英雄",
+        "heroes first"
+      ],
+      [
+        "Priceless Shot",
+        "範圍持續 3 秒（49%/秒）",
+        "range DoT 3s (49%/s)"
+      ],
+      [
+        "Refined Gunplay（專武）",
+        "每施放技能隨機打一名英雄",
+        "EW: random hero hit per cast"
+      ]
+    ],
+    "cc": [
+      [
+        "Gilded Barrage",
+        "後排攻速 -50% 2 秒",
+        "back row atk speed -50% 2s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Lucky Strike",
+        "50% 雙倍傷害",
+        "50% double damage"
+      ]
+    ]
+  },
+  "thrud": {
+    "target": [
+      [
+        "Axe Flurry",
+        "範圍・5 把斧隨機打（英雄優先）",
+        "AoE · 5 axes at random targets (heroes first)"
+      ],
+      [
+        "Brutal Throw",
+        "範圍內敵人",
+        "enemies in range"
+      ]
+    ],
+    "cc": [
+      [
+        "Brutal Throw",
+        "暈 1.5 秒",
+        "stun 1.5s"
+      ],
+      [
+        "Berserker's Edge（專武）",
+        "大招 35% 附暈 1 秒",
+        "EW: Axe Flurry 35% stun 1s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Feast of the Pack",
+        "全隊（含護衛）攻擊 +5%",
+        "team (incl. escorts) ATK +5%"
+      ]
+    ]
+  },
+  "yang": {
+    "target": [
+      [
+        "Kin Throw",
+        "直線範圍，回程再打一次",
+        "line AoE, hits again on return"
+      ],
+      [
+        "Quick Draw（專武）",
+        "5 連射隨機敵人",
+        "EW: 5-shot barrage at random enemy"
+      ]
+    ],
+    "cc": [
+      [
+        "Quick Draw（專武）",
+        "擊倒護衛 100%",
+        "EW: 100% knockdown on escorts"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Combo",
+        "35% 追加傷害",
+        "35% extra hit"
+      ],
+      [
+        "Deadshot",
+        "暴擊率 +15%",
+        "+15% crit"
+      ]
+    ]
+  },
+  "triton": {
+    "target": [
+      [
+        "Tidewill",
+        "範圍",
+        "AoE"
+      ],
+      [
+        "Striking Hit",
+        "普攻隨機敵人 +28%",
+        "basic attack random enemy +28%"
+      ]
+    ],
+    "cc": [],
+    "sustain": [
+      [
+        "Tidewill",
+        "無敵 2 秒後衝撞",
+        "invulnerable 2s, then charges"
+      ]
+    ],
+    "special": [
+      [
+        "Regal Wrath",
+        "攻擊 +24%／防禦 +48% 4 秒",
+        "ATK +24% / DEF +48% 4s"
+      ]
+    ]
+  },
+  "sophia": {
+    "target": [
+      [
+        "Puppet Master",
+        "範圍",
+        "AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Puppet Master",
+        "迷惑 1 秒（敵人互相攻擊）",
+        "confuse 1s (enemies hit each other)"
+      ],
+      [
+        "Eyes of Obedience（專武）",
+        "8% 機率迷惑 1 秒",
+        "EW: 8% confuse 1s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Scalding Mark",
+        "標記：目標受傷 +6% 4 秒",
+        "mark: target takes +6% dmg 4s"
+      ]
+    ]
+  },
+  "ava": {
+    "target": [
+      [
+        "Color Bomb",
+        "範圍持續 3 秒（每 0.5 秒 70%）",
+        "AoE DoT 3s (70% every 0.5s)"
+      ],
+      [
+        "Corruption Bomb",
+        "單體持續傷害",
+        "single-target DoT"
+      ]
+    ],
+    "cc": [],
+    "sustain": [
+      [
+        "Disguise Pigment",
+        "防禦 +75%",
+        "DEF +75%"
+      ]
+    ],
+    "special": [
+      [
+        "Corruption Bomb",
+        "目標受傷 +25% 2 秒",
+        "target takes +25% dmg 2s"
+      ]
+    ]
+  },
+  "charles": {
+    "target": [
+      [
+        "Vengeance",
+        "扇形範圍（正前方）",
+        "fan AoE (frontal)"
+      ],
+      [
+        "Parting Gift",
+        "機甲被毀時 280% 範圍爆炸",
+        "280% AoE blast when mech is destroyed"
+      ]
+    ],
+    "cc": [
+      [
+        "Vengeance",
+        "暈 1 秒",
+        "stun 1s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Nimble Soul",
+        "50% 機率減傷 50%",
+        "50% chance: -50% dmg"
+      ],
+      [
+        "Mechanic（專武）",
+        "HP<50% 回 35%＋防禦 +30%（每場一次）",
+        "EW: heal 35% + DEF +30% at HP<50% (once per battle)"
+      ]
+    ],
+    "special": [
+      [
+        "Vengeance",
+        "自身攻擊 +100% 2 秒",
+        "self ATK +100% 2s"
+      ]
+    ]
+  },
+  "wee-and-woo": {
+    "target": [
+      [
+        "High Ground",
+        "範圍 420%（Mythic 最高係數）",
+        "AoE 420% (highest Mythic multiplier)"
+      ],
+      [
+        "Incendiaries",
+        "範圍＋燃燒坑 2 秒",
+        "AoE + burning crater 2s"
+      ]
+    ],
+    "cc": [],
+    "sustain": [],
+    "special": [
+      [
+        "Zero Sympathy（專武）",
+        "英雄與護衛攻速 +14% 5 秒",
+        "EW: hero+escort atk speed +14% 5s"
+      ]
+    ]
+  },
+  "diego": {
+    "target": [],
+    "cc": [],
+    "sustain": [
+      [
+        "Undefendable",
+        "護盾（攻擊 380%）5 秒",
+        "shield (380% ATK) 5s"
+      ],
+      [
+        "Shadow Flicker",
+        "15% 閃避普攻",
+        "15% dodge basic attacks"
+      ]
+    ],
+    "special": [
+      [
+        "Blade Soul",
+        "削弱敵方英雄攻擊、強化自己",
+        "weakens enemy heroes' ATK, buffs self"
+      ]
+    ]
+  },
+  "liz": {
+    "target": [
+      [
+        "Bubbletopia",
+        "範圍 300%",
+        "AoE 300%"
+      ],
+      [
+        "Slow Medicine",
+        "範圍",
+        "AoE"
+      ]
+    ],
+    "cc": [
+      [
+        "Bubbletopia",
+        "癱瘓 1.5 秒",
+        "disable 1.5s"
+      ],
+      [
+        "Slow Medicine",
+        "周圍敵人攻速 -50% 3 秒",
+        "nearby enemies atk speed -50% 3s"
+      ]
+    ],
+    "sustain": [],
+    "special": [
+      [
+        "Bubble Splash（專武）",
+        "癱瘓結束時濺射",
+        "EW: splash when disable ends"
+      ]
+    ]
+  },
+  "luna": {
+    "target": [
+      [
+        "Starfall",
+        "範圍內全部敵人 300%",
+        "all enemies in range 300%"
+      ],
+      [
+        "Arrow Storm",
+        "範圍內敵人",
+        "enemies in range"
+      ]
+    ],
+    "cc": [
+      [
+        "Starfall",
+        "暈 1.5 秒",
+        "stun 1.5s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Stars' Glory（專武）",
+        "召喚吸引火力的星靈 5 秒",
+        "EW: decoy spirit draws fire 5s"
+      ]
+    ],
+    "special": [
+      [
+        "One Hunt",
+        "每擊殺攻擊 +2.5%（最多 15 層）",
+        "+2.5% ATK per kill (max 15)"
+      ]
+    ]
+  },
+  "lotte": {
+    "target": [
+      [
+        "Whirlwind of Fury",
+        "範圍：嘲諷附近敵人 3 秒＋每 0.5 秒 84%",
+        "taunts nearby enemies 3s + 84% every 0.5s"
+      ],
+      [
+        "Might Throw",
+        "單體英雄 140%＋流血 70%/秒 ×3 秒",
+        "one hero 140% + 70%/s bleed for 3s"
+      ],
+      [
+        "Sunder",
+        "普攻 30% 機率額外 70%",
+        "normal attacks 30%: +70% damage"
+      ]
+    ],
+    "cc": [
+      [
+        "Whirlwind of Fury",
+        "嘲諷 3 秒（強迫敵人攻擊她）",
+        "taunt 3s (forces enemies onto her)"
+      ]
+    ],
+    "sustain": [
+      [
+        "Whirring Steel（專武）",
+        "旋風期間減傷 15%、防禦 +75%",
+        "EW: during Whirlwind -15% dmg taken, +75% DEF"
+      ]
+    ],
+    "special": [
+      [
+        "Sunder",
+        "目標防禦 -25% 2 秒",
+        "target DEF -25% for 2s"
+      ]
+    ]
+  },
+  "bayar": {
+    "target": [
+      [
+        "Judgment of Heaven",
+        "範圍每 0.5 秒 84%，持續 3 秒",
+        "AoE 84% every 0.5s for 3s"
+      ],
+      [
+        "Purifying Flail",
+        "單體 280% 並移除目標增益",
+        "single 280% + removes target buffs"
+      ]
+    ],
+    "cc": [],
+    "sustain": [
+      [
+        "Spirit of Resistance",
+        "HP<50% 攻擊 +24%、防禦 +75%",
+        "HP<50%: +24% ATK, +75% DEF"
+      ]
+    ],
+    "special": [
+      [
+        "Judgment of Heaven",
+        "目標受傷 +15%",
+        "targets take +15% dmg"
+      ],
+      [
+        "Righteous Momentum（專武）",
+        "攻擊 +24%，每移除一個增益防禦 +10%（最多 5 層）",
+        "EW: +24% ATK, +10% DEF per buff removed (max 5)"
+      ]
+    ]
+  },
+  "theia": {
+    "target": [
+      [
+        "Seeds of Denial",
+        "目標每次攻擊受 140% 反傷，持續 3 秒",
+        "target takes 140% every time it attacks, 3s"
+      ]
+    ],
+    "cc": [
+      [
+        "Paralysis Ointment",
+        "攻擊 20% 機率定身 1 秒",
+        "attacks 20% immobilize 1s"
+      ]
+    ],
+    "sustain": [
+      [
+        "Forest Guardian",
+        "全隊每秒回復她攻擊的 100%、減傷 50%，3 秒；施放時自身免控",
+        "team heals 100% of her ATK per second + -50% dmg taken for 3s; self CC-immune while casting"
+      ]
+    ],
+    "special": [
+      [
+        "Primeval Blessing（專武）",
+        "攻擊最高的隊友傷害 +60% 4 秒",
+        "EW: highest-ATK ally +60% dmg for 4s"
+      ],
+      [
+        "Paralysis Ointment",
+        "自身攻擊 +12%",
+        "self ATK +12%"
+      ]
+    ]
+  }
 }
