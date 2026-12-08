@@ -506,7 +506,7 @@
         Needs <strong>all three troop types present</strong> and <strong>longer combat</strong> to shine.
         <ul>
           <li><span class="ew-tag">EW</span>Defensive: +15% garrison Defense.</li>
-          <li><span class="skill-name">Skill 1 — Crouching Tiger</span>: Increases enemy damage taken. A rare and powerful <strong>multiplicative</strong> debuff — perfect for rally riders.</li>
+          <li><span class="skill-name">Skill 1 — Crouching Tiger</span>: Increases enemy damage taken. The community reports it shares a group with Chenko's Lethality (they add) — <strong>perfect for rally riders</strong>.</li>
           <li><span class="skill-name">Skill 2 — Focus Fire</span>: Every 4 attacks (shared counter across Inf/Cav/Arc), the next attack deals +100% damage. Usually lands on Inf's 2nd, Cav's 3rd, or Arc's 4th attack in round 1. But when the +100% triggers on the 4th attack, the 5th attack <strong>overwrites Skill 1's debuff</strong>, downgrading it to a weak 15% debuff — feels clunky.</li>
           <li><span class="skill-name">Skill 3 — Trap of Greed</span>: Every 4 archer attacks, next attack deals +60% extra damage. Testing shows the empowered archer attack <strong>hits Inf, Cav, AND Arc simultaneously</strong> (similar to Thrud's Skill 2). Excellent AoE in long PvP, but needs 4 rounds to warm up; if your comp lacks all three troop types (e.g. pure-infantry bear hunt), the value drops sharply.</li>
         </ul>
@@ -1184,6 +1184,7 @@
     <li>Squad 3: Amane <img src="https://hackmd.io/_uploads/ry0xAS_tbg.png" style="height:22px" /> + any + any</li>
     <li>Squad 4: Margot <img src="https://hackmd.io/_uploads/B1YCglBoWg.png" style="height:22px" /> + any + any</li>
     <li>Squad 5: Hilde <img src="https://hackmd.io/_uploads/B1FY0BdFZe.png" style="height:22px" /> + any + any｜<strong>Gen 7+ upgrade: Wee &amp; Woo</strong> <img src="https://www.kingshotguide.com/heroes/wee-woo.webp" style="height:22px" /> (Artillerymen gives squad +15% Atk / +10% Lethality — swaps Hilde's "Defense" for "Lethality", a better fit for pure-DPS Bear Hunt)</li>
+    <li>Squad 6: Vivian <img src="https://www.kingshotguide.com/heroes/vivian-avatar-icon.webp" style="height:22px" /> + any + any (1st Expedition Skill Crouching Tiger raises enemy damage taken; reportedly adds within the same group as Chenko, so it pairs better with Attack joiners like Amane)</li>
     <li>Advanced: Ava <img src="https://www.kingshotguide.com/heroes/ava-avatar-image.webp" style="height:22px" /> is also an elite rider slot (Dissolution gives the whole rally -25% enemy Defense — multiplicative debuff against Bear)</li>
   </ul>
   <blockquote><strong>Squad 5 note (Hilde vs Helga):</strong> If your alliance <strong>allows everyone to join Bear Hunt rallies with no march-count cap</strong>, Hilde is fine in Squad 5. But if your alliance <strong>limits the number of rally marches</strong>, put <strong>Helga</strong> in Squad 5 instead — don't let Hilde's weaker +15% Attack buff occupy one of the precious team-wide skill slots, which should go to the +25% buffs from Chenko / Yeonwoo / Amane (all higher than Hilde's +15%).</blockquote>
@@ -1239,6 +1240,25 @@
     </tbody>
   </table></div>
   <p><strong>Generic ratios by source (Inf / Cav / Arch)</strong>: <a href="https://kingshotmastery.com/guides/kingshot-troop-formations-guide">Kingshot Mastery</a> 6:1.5:2.5 (heavy defense 7:1:2) | <a href="https://kingshotpro.com/meta.html">KingshotPro</a> 6:2:2, plus 4:4:2 from Gen 4 | <a href="https://kingshotwiki.com/events/castle-battle/">Kingshot Wiki</a> 6:4:0. They disagree, so adjust to the attacker and your battle reports.</p>
+
+  <h3>How Joiner Buffs Are Calculated: Lethality, Attack, Damage Taken</h3>
+  <p>Community formula (not published by the game):<br><code>Kills = √Troops × (Attack × Lethality) ÷ (Enemy Defense × Enemy Health) × SkillMod</code></p>
+  <p>Joiner skills go into SkillMod. <strong>Percentages in the same group add; different groups multiply</strong>:</p>
+  <ul>
+    <li><strong>Group 101</strong>: Chenko, Yeonwoo, Amadeus (Lethality up), plus Vivian (enemy damage taken up)</li>
+    <li><strong>Group 102</strong>: Amane, Margot (Attack up)</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Four joiners (+25% each)</th><th>SkillMod</th></tr></thead>
+    <tbody>
+      <tr><td>4 Chenko</td><td>1 + 100% = 2.00</td></tr>
+      <tr><td>3 Chenko + 1 Vivian</td><td>1 + 100% = 2.00 (same as above)</td></tr>
+      <tr><td>2 Chenko + 1 Amane + 1 Vivian</td><td>1.75 × 1.25 ≈ 2.19</td></tr>
+      <tr><td>2 Chenko + 2 Amane</td><td>1.50 × 1.50 = 2.25</td></tr>
+      <tr><td>1 Chenko + 1 Vivian + 2 Amane</td><td>1.50 × 1.50 = 2.25</td></tr>
+    </tbody>
+  </table></div>
+  <blockquote>Source: <a href="https://kingshotguides.com/guide/joiner-hero-mechanics-no-one-told-you-about/">Joiner Hero Mechanics</a>. Vivian's group is only the author's reply in the comments, with no test; the grouping itself was tested with just two battles. Treat as a reference and trust your battle reports.</blockquote>
 
   <h3>Bear Rally Key Mechanics</h3>
   <ul>

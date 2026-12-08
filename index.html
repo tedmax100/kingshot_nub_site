@@ -518,7 +518,7 @@
         需要「全兵種齊全」且「回合數較長」的 PvP 戰鬥才能發揮。
         <ul>
           <li><span class="ew-tag">專武</span>防禦型：駐防軍隊 +15% 防禦力。</li>
-          <li><span class="skill-name">第一技能 Crouching Tiger</span>：增加敵人受到的傷害。非常少見且強大的「乘算」減益，<strong>非常適合當參與集結的車員</strong>。</li>
+          <li><span class="skill-name">第一技能 Crouching Tiger</span>：增加敵人受到的傷害。社群推測它和 Chenko 的致命性屬同一組（彼此加算），<strong>非常適合當參與集結的車員</strong>。</li>
           <li><span class="skill-name">第二技能 Focus Fire</span>：每 4 次攻擊（步騎弓共用計數）給予下一次 +100% 額外傷害。實測通常落在第一回合的步兵第 2 次、騎兵第 3 次或弓兵第 4 次。但第 5 次攻擊觸發時會<strong>覆蓋掉第一技能的減益</strong>，變成只有 15% 減益的弱化版，<strong>略顯笨重</strong>。</li>
           <li><span class="skill-name">第三技能 Trap of Greed</span>：弓兵每攻擊 4 次，下一次 +60% 額外傷害。實測觸發時這次弓兵攻擊會<strong>同時打在步、騎、弓三兵種上</strong>（類似斯露德二技能）。長回合 PvP 中極強，但需 4 回合暖機；若陣型沒有完整三兵種（如打熊純步兵），效果大打折扣。</li>
         </ul>
@@ -1196,6 +1196,7 @@
     <li>編隊 3：Amane <img src="https://hackmd.io/_uploads/ry0xAS_tbg.png" style="height:22px" /> + any + any</li>
     <li>編隊 4：Margot <img src="https://hackmd.io/_uploads/B1YCglBoWg.png" style="height:22px" /> + any + any</li>
     <li>編隊 5：Hilde <img src="https://hackmd.io/_uploads/B1FY0BdFZe.png" style="height:22px" /> + any + any｜<strong>七代後升級為 Wee &amp; Woo</strong> <img src="https://www.kingshotguide.com/heroes/wee-woo.webp" style="height:22px" />（Artillerymen 全隊 +15% 攻 + 10% 致命，把 Hilde 的「防禦」換成「致命性」更貼合打熊純輸出需求）</li>
+    <li>編隊 6：Vivian <img src="https://www.kingshotguide.com/heroes/vivian-avatar-icon.webp" style="height:22px" /> + any + any（第一遠征技能 Crouching Tiger 增加敵人受到的傷害；社群推測和 Chenko 同組加算，搭 Amane 這類攻擊車身效益較高）</li>
     <li>進階：Ava <img src="https://www.kingshotguide.com/heroes/ava-avatar-image.webp" style="height:22px" /> 也是極強的車身首位（Dissolution 全集結對熊防禦 -25%，乘法 Debuff）</li>
   </ul>
   <blockquote><strong>編隊 5 補充（Hilde vs Helga）：</strong>若聯盟<strong>開放全兵、不限隊數</strong>加入打熊集結，第五隊放 <strong>Hilde</strong> 即可；但若聯盟<strong>限制集結隊數</strong>，建議第五隊改放 <strong>Helga</strong>，以免 Hilde 較弱的 +15% 攻擊 Buff 佔用寶貴的全隊技能格——這些全隊技能格應優先留給 Chenko / Yeonwoo / Amane 的 +25% Buff（皆高於 Hilde 的 +15%）。</blockquote>
@@ -1251,6 +1252,25 @@
     </tbody>
   </table></div>
   <p><strong>各家通用比例（步／騎／弓）</strong>：<a href="https://kingshotmastery.com/guides/kingshot-troop-formations-guide">Kingshot Mastery</a> 6:1.5:2.5（重防守 7:1:2）｜<a href="https://kingshotpro.com/meta.html">KingshotPro</a> 6:2:2，第四代起另有 4:4:2｜<a href="https://kingshotwiki.com/events/castle-battle/">Kingshot Wiki</a> 6:4:0。四種說法不一致，請依對方陣型與自己的戰報調整。</p>
+
+  <h3>車身增傷怎麼算？殺傷、攻擊、受到傷害增加</h3>
+  <p>社群整理的公式（官方沒有公開）：<br><code>擊殺 = √兵量 ×（攻擊 × 致命）÷（敵防 × 敵生命）× 技能加成</code></p>
+  <p>車身技能算在最後的「技能加成」。<strong>同一組的百分比先相加，不同組再相乘</strong>：</p>
+  <ul>
+    <li><strong>101 組</strong>：Chenko、Yeonwoo、Amadeus（致命／殺傷提升），以及 Vivian（敵方受到傷害增加）</li>
+    <li><strong>102 組</strong>：Amane、Margot（攻擊提升）</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <thead><tr><th>四個車身（各 +25%）</th><th>技能加成</th></tr></thead>
+    <tbody>
+      <tr><td>4 Chenko</td><td>1 + 100% = 2.00</td></tr>
+      <tr><td>3 Chenko + 1 Vivian</td><td>1 + 100% = 2.00（和上面一樣）</td></tr>
+      <tr><td>2 Chenko + 1 Amane + 1 Vivian</td><td>1.75 × 1.25 ≈ 2.19</td></tr>
+      <tr><td>2 Chenko + 2 Amane</td><td>1.50 × 1.50 = 2.25</td></tr>
+      <tr><td>1 Chenko + 1 Vivian + 2 Amane</td><td>1.50 × 1.50 = 2.25</td></tr>
+    </tbody>
+  </table></div>
+  <blockquote>來源：<a href="https://kingshotguides.com/guide/joiner-hero-mechanics-no-one-told-you-about/">Joiner Hero Mechanics</a>。Vivian 的分組只是作者在留言區的回覆，沒有附測試；整套分組的實測也只有兩場對照。請當參考，以戰報為準。</blockquote>
 
   <h3>打熊集結機制重點</h3>
   <ul>
